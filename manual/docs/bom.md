@@ -13,7 +13,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1540 tank, 4 x 35 mm or 4 x 120 films. The machine takes JOBO 1500 tanks up to 5 films long | 1 | €79.90 | [Fotoimpex](https://www.fotoimpex.com/darkroom/jobo-system-1540-4x35mm-tank.html) |
 | 5 | <img src="https://www.fotoimpex.com/shop/images/products/main/detail/Jobo_Spirale_Duo_set.jpg" width="110" alt="Developing reel" title="Photo: fotoimpex.com"> | Developing reel | JOBO 1501 reel, 35 mm or 120 film | 4 | €19.90 each | [Fotoimpex](https://www.fotoimpex.com/darkroom/jobo-1501-reel-duo-set-reel-only.html) |
 | 6 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310 scale bottle, 600 ml, white: one pack of 4 plus 2 single bottles | 6 | €43.87 (pack €26.91 + 2 × €8.48) | [Fotoimpex, pack of 4](https://www.fotoimpex.com/darkroom/jobo-3310-skalenflaschen-pack-of-4-600-ml-white.html), [single](https://www.fotoimpex.com/darkroom/jobo-skalenflaschensingle-bottle-600-ml-white.html) |
-| 7 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 | ≈ €8 | [Amazon.de](https://www.amazon.de/dp/B0FPQS2H8F) |
+| 7 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 | €9.79 (both) | [Amazon.de](https://www.amazon.de/dp/B0FPQS2H8F) |
 | | | **Drive and electronics** | | | | |
 | 8 | <img src="../images/parts/controller.png" width="110" alt="Stepper controller with driver"> | Stepper controller with driver | STEPPERONLINE ST-C02 or ZK-SMC02: 10-30 V, 4 A, 79 x 43 x 41 mm. **Not the ST-C01: it has no motor driver** | 1 | ≈ €22 | |
 | 9 | <img src="../images/parts/motor.png" width="110" alt="Stepper motor"> | Stepper motor | NEMA 17, 30 mm long, 1.2 A, 26 Ncm (STEPPERONLINE 17HE12-1204S), with its 1 m cable | 1 | ≈ €4 | |
@@ -42,7 +42,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 30 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 31 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 32 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €594** | |
+| | | **Total, approx.** | | | **≈ €595** | |
 
 ## Print
 
