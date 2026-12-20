@@ -8,7 +8,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | ---: | --- | --- | --- | ---: | ---: | --- |
 | | | **Machine** | | | | |
 | 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | 1a-TopStore Design storage box with lid, 40 x 30 x 18.5 cm, any colour; the printed frames are made for this size | 1 | €25.95 | [Amazon.de](https://www.amazon.de/dp/B08BTPGJLG) |
-| 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 | ≈ €70 | |
+| 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 | ≈ €51 | [Amazon.de](https://www.amazon.de/dp/B0CM66H3KY) |
 | 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 | ≈ €38 | |
 | 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1520 Uni Tank with one 1501 reel, plus one JOBO 1530 tank module | 1 + 1 | ≈ €89 (tank €47 + module €42) | |
 | 5 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 | ≈ €54 (2 sets of 4) | |
@@ -41,7 +41,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €552** | |
+| | | **Total, approx.** | | | **≈ €533** | |
 
 ## Print
 
