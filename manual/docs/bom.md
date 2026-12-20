@@ -23,7 +23,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.5 mm to match the supply plug, panel mount, pre-wired 15 cm leads, waterproof with cover | 1 | €9.09 (pack of 5) | [Amazon.de](https://www.amazon.de/dp/B0FQBSYDKX) |
 | 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 | €10.46 (pack) | [Amazon.de](https://www.amazon.de/dp/B01KI1I9QC) |
 | 15 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 | €12.12 (pack) | [Amazon.de](https://www.amazon.de/dp/B0G59R3YXQ) |
-| 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm² (18 AWG), about 1 m black and 1 m red | 1 + 1 m | ≈ €12 (two 10 m rolls) | |
+| 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded copper 0.75 mm² (18 AWG), red and black twin cable; pull the pair apart for single wires | about 1 m | €18.99 (20 m roll) | [Amazon.de](https://www.amazon.de/dp/B0792YRG84) |
 | 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed | 4, plus spares | ≈ €5 (assortment) | |
 | 18 | <img src="../images/parts/ferrule-twin.png" width="110" alt="Twin wire end ferrules"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC- | 2, plus spares | ≈ €5 (pack) | |
 | | | **Fasteners and glue** | | | | |
@@ -41,7 +41,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €622** | |
+| | | **Total, approx.** | | | **≈ €629** | |
 
 ## Print
 
