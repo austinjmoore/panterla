@@ -1,3 +1,26 @@
+/* Panterla colours, taken from the CAD: yellow TPU parts #FFCC0D, red controller lids #CC1A1A. */
+:root, [data-md-color-primary="custom"], [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #FFCC0D;
+  --md-primary-fg-color--light: #FFDB4D;
+  --md-primary-fg-color--dark: #E0B000;
+  --md-primary-bg-color: #1A1A1A;
+  --md-primary-bg-color--light: #1A1A1AB3;
+  --md-accent-fg-color: #CC1A1A;
+  --md-accent-fg-color--transparent: #CC1A1A1A;
+  --md-typeset-a-color: #B3160F !important;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  border-bottom: 3px solid #FFCC0D;
+  padding-bottom: 0.2em;
+}
+
+.md-typeset table:not([class]) th {
+  background: #FFCC0D;
+  color: #1A1A1A;
+}
+
 model-viewer {
   width: 100%;
   height: 420px;

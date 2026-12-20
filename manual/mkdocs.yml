@@ -10,8 +10,8 @@ theme:
     - content.code.copy
   palette:
     - scheme: default
-      primary: red
-      accent: red
+      primary: custom
+      accent: custom
 nav:
   - Overview: index.md
   - Parts and print files: bom.md
