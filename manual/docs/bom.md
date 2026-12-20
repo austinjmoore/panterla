@@ -29,8 +29,8 @@ What one machine needs. Shops and prices are not listed: any part that matches "
 | 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed | 4, plus spares |
 | 18 | <img src="../images/parts/ferrule-twin.png" width="110" alt="Twin wire end ferrules"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC- | 2, plus spares |
 | | | **Fasteners and glue** | | |
-| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 9 |
-| 20 | <img src="../images/parts/screw-m4x20-csk.png" width="110" alt="Screw M4x20, countersunk"> | Screw M4x20, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 4 |
+| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; pump holder | 2 |
+| 20 | <img src="../images/parts/screw-m4x16-csk.png" width="110" alt="Screw M4x16, countersunk"> | Screw M4x16, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; all bolts with a lock nut | 11 |
 | 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 |
 | 22 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 |
 | 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 |
@@ -58,12 +58,6 @@ All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, r
 | Button, second wire | Pump plus | 2-way WAGO |
 | Pump minus | Minus WAGO | Pump's own wire |
 | Motor | Controller A+, A-, B+, B- | The motor's own 1 m cable: black A+, blue A-, green B+, red B-. Ferrules on the bare ends; if the cable ends in a plug, cut it off |
-
-## Open questions
-
-| Part | Need | What is known | What is missing |
-| --- | ---: | --- | --- |
-| Screws M4x12 and M4x16 | 4 and 4 | May replace M4x10 at the housing and pump holder, and M4x20 at the drum brackets | Final lengths; the list above follows the CAD model |
 
 ## Print
 
