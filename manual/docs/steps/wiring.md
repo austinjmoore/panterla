@@ -1,6 +1,6 @@
 # Wiring
 
-All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, red for plus; ferrules on every wire that goes into a screw terminal of the controller. WAGO connectors take bare wire: strip 11 mm, no ferrule, no tinning, one wire per opening.
+All 24 V wiring is inside the motor housing. Wires: 0.75 mm² (18 AWG) black for minus, red for plus; ferrules on every wire that goes into a screw terminal of the controller. WAGO connectors take bare wire: strip 11 mm, no ferrule, no tinning, one wire per opening.
 
 | From | To | How |
 | --- | --- | --- |
