@@ -9,7 +9,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | | | **Machine** | | | | |
 | 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | 1a-TopStore Design storage box with lid, 40 x 30 x 18.5 cm, any colour; the printed frames are made for this size | 1 | €25.95 | [Amazon.de](https://www.amazon.de/dp/B08BTPGJLG) |
 | 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 | ≈ €51 | [Amazon.de](https://www.amazon.de/dp/B0CM66H3KY) |
-| 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 | ≈ €38 | |
+| 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 | ≈ €38 | [Amazon.de](https://www.amazon.de/dp/B081Q9V2JW) |
 | 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1520 Uni Tank with one 1501 reel, plus one JOBO 1530 tank module | 1 + 1 | ≈ €89 (tank €47 + module €42) | |
 | 5 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 | ≈ €54 (2 sets of 4) | |
 | 6 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 | ≈ €8 (1 m bar, cut in two) | |
