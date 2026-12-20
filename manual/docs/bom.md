@@ -11,7 +11,7 @@ What one machine needs. Shops and prices are not listed: any part that matches "
 | | | **Machine** | | |
 | 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | About 40 x 30 x 18.5 cm; the printed frames are made for this size | 1 |
 | 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 |
-| 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; hose barbs 13.4 mm in, 7 mm out | 1 |
+| 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 |
 | 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1520 Uni Tank with one 1501 reel, plus one JOBO 1530 tank module | 1 + 1 |
 | 5 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 |
 | 6 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 |
@@ -63,7 +63,6 @@ All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, r
 
 | Part | Need | What is known | What is missing |
 | --- | ---: | --- | --- |
-| Pump tubing | not set | Pump barbs: inlet 13.4 mm, outlet 7 mm outside diameter | Hose route, length and fittings are not designed |
 | Screws M4x12 and M4x16 | 4 and 4 | May replace M4x10 at the housing and pump holder, and M4x20 at the drum brackets | Final lengths; the list above follows the CAD model |
 
 ## Print
