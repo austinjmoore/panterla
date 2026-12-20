@@ -7,7 +7,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | # | Picture | Part | What exactly | Need | Price, approx. | Where |
 | ---: | --- | --- | --- | ---: | ---: | --- |
 | | | **Machine** | | | | |
-| 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | 1a-TopStore Design storage box with lid, 40 x 30 x 18.5 cm, any colour; the printed frames are made for this size | 1 | €25.95 | [Amazon.de](https://www.amazon.de/dp/B08BTPGJLG) |
+| 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | 1a-TopStore Bi-Color-Design stacking box BICO 4175 with lid, 400 x 300 x 186 mm, 15 l, any colour; the printed frames are made for this size | 1 | €25.95 (Amazon), €17.50 + shipping (1a-TopStore) | [Amazon.de](https://www.amazon.de/dp/B08BTPGJLG), [1a-TopStore](https://www.1a-topstore.eu/?a=5642) |
 | 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 | ≈ €51 | [Amazon.de](https://www.amazon.de/dp/B0CM66H3KY) |
 | 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 | €38.00 | [Amazon.de](https://www.amazon.de/dp/B081Q9V2JW), [Rotek shop](https://shop.rotek.at/products/p003759) |
 | 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1520 Uni Tank with one 1501 reel, plus one JOBO 1530 tank module | 1 + 1 | ≈ €89 (tank €47 + module €42) | |
