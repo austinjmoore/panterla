@@ -1,0 +1,29 @@
+site_name: Panterla
+site_description: Open-source automatic film developing machine. Build manual, parts list and print files.
+repo_url: https://github.com/sasha-nordiclab/panterla
+edit_uri: ""
+copyright: 'Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells Panterla machines, kits and parts.'
+theme:
+  name: material
+  features:
+    - navigation.footer
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: red
+      accent: red
+nav:
+  - Overview: index.md
+  - Parts and print files: bom.md
+  - Assembly:
+      - 1. Motor into the housing: steps/motor.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+extra_javascript:
+  - path: https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js
+    type: module
+extra_css:
+  - viewer.css
