@@ -1,0 +1,110 @@
+/* Same look as nordiclab.org (Hugo PaperMod with the NordicLab accent): system font, light page,
+   accent #f5a800 for the menu pills and link underlines, plain tables, single centred column. */
+:root, [data-md-color-primary="custom"], [data-md-color-scheme="default"] {
+  --nl-accent: #f5a800;
+  --nl-accent-dark: #c98a00;
+  --nl-primary: #1e1e1e;
+  --nl-secondary: #6c6c6c;
+  --nl-border: #eeeeee;
+  --md-primary-fg-color: #ffffff;
+  --md-primary-fg-color--light: #ffffff;
+  --md-primary-fg-color--dark: #ffffff;
+  --md-primary-bg-color: #1e1e1e;
+  --md-primary-bg-color--light: #6c6c6c;
+  --md-accent-fg-color: #c98a00;
+  --md-accent-fg-color--transparent: #f5a8001a;
+  --md-default-fg-color: #1e1e1e;
+  --md-default-fg-color--light: #6c6c6c;
+  --md-typeset-color: #1f1f1f;
+  --md-typeset-a-color: #1e1e1e !important;
+  --md-text-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* Header and menu */
+.md-header { box-shadow: none; }
+.md-header__title { font-weight: 700; font-size: 1.1rem; }
+.md-header__button.md-logo img { height: 1.5rem; border-radius: 4px; }
+.md-tabs { background: #ffffff; color: var(--nl-primary); border-bottom: 1px solid var(--nl-border); }
+.md-tabs__list { padding: 0.3rem 0 0.5rem; }
+.md-tabs__item { height: auto; padding: 0 0.25rem; }
+.md-tabs__link {
+  margin-top: 0;
+  opacity: 1;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  padding: 2px 12px;
+  border: 1.5px solid var(--nl-accent);
+  border-radius: 20px;
+  transition: background 0.15s, color 0.15s;
+}
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover { background: var(--nl-accent); color: #1a1a1a; }
+
+/* Menu pills and logo at every width above phone size, as on nordiclab.org */
+@media screen and (min-width: 30em) {
+  .md-tabs { display: block !important; }
+  .md-header__button.md-logo { display: inline-block !important; }
+  .md-header__button[for="__drawer"] { display: none !important; }
+  .md-sidebar--primary { display: none !important; }
+}
+
+/* One centred column, like the NordicLab posts */
+.md-sidebar--secondary { display: none !important; }
+.md-main__inner { max-width: 48rem; }
+.md-content__inner { margin-left: 1.2rem; margin-right: 1.2rem; }
+
+/* Text */
+.md-typeset { font-size: 0.9rem; line-height: 1.6; color: var(--md-typeset-color); }
+.md-typeset h1 { font-size: 2rem; font-weight: 700; color: var(--nl-primary); margin-bottom: 0.8em; }
+.md-typeset h2 { font-size: 1.6rem; font-weight: 700; color: var(--nl-primary); }
+.md-typeset h3 { font-size: 1.2rem; font-weight: 700; color: var(--nl-primary); }
+.md-typeset a {
+  color: var(--nl-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--nl-accent);
+  text-underline-offset: 3px;
+}
+.md-typeset a:hover, .md-typeset a:focus { color: var(--nl-accent-dark); }
+.md-typeset img { border-radius: 4px; }
+
+/* Plain tables */
+.md-typeset table:not([class]) {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.8rem;
+}
+.md-typeset table:not([class]) th {
+  background: none;
+  color: var(--md-typeset-color);
+  font-weight: 700;
+  border-bottom: 1px solid var(--nl-border);
+  padding: 8px 5px;
+}
+.md-typeset table:not([class]) td { border-top: 1px solid var(--nl-border); padding: 8px 5px; }
+.md-typeset table:not([class]) tr:hover { background: none; box-shadow: none; }
+
+/* Notes as NordicLab cards: thin border, accent bar on the left */
+.md-typeset .admonition, .md-typeset details {
+  font-size: 0.8rem;
+  border: 1px solid var(--nl-border);
+  border-left: 4px solid var(--nl-accent);
+  border-radius: 8px;
+  box-shadow: none;
+}
+.md-typeset .admonition-title, .md-typeset summary { background: none !important; font-weight: 700; }
+.md-typeset .admonition-title::before, .md-typeset summary::before { background-color: var(--nl-accent-dark) !important; }
+
+/* Footer */
+.md-footer, .md-footer-meta { background: #ffffff; color: var(--nl-secondary); }
+.md-footer-meta { border-top: 1px solid var(--nl-border); font-size: 0.6rem; }
+.md-footer__link, .md-footer-meta a, .md-copyright a { color: var(--nl-primary) !important; }
+
+/* 3D viewer */
+model-viewer {
+  width: 100%;
+  height: 420px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  margin: 1em 0;
+}

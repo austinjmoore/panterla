@@ -5,7 +5,11 @@ edit_uri: ""
 copyright: 'Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells Panterla machines, kits and parts.'
 theme:
   name: material
+  logo: images/logo.svg
+  favicon: images/logo.svg
+  font: false
   features:
+    - navigation.tabs
     - navigation.footer
     - content.code.copy
   palette:
@@ -26,4 +30,4 @@ extra_javascript:
   - path: https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js
     type: module
 extra_css:
-  - viewer.css
+  - theme.css
