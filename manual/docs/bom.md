@@ -20,7 +20,7 @@ What one machine needs. Shops and prices are not listed: any part that matches "
 | 8 | <img src="../images/parts/motor.png" width="110" alt="Stepper motor"> | Stepper motor | NEMA 17, 30 mm long, 1.2 A, 26 Ncm (STEPPERONLINE 17HE12-1204S), with its 1 m cable | 1 |
 | 9 | <img src="../images/parts/fan.png" width="110" alt="Fan"> | Fan | Noctua NF-A4x10 24V PWM, 40 x 40 x 10 mm; its two fan screws are used | 1 |
 | 10 | <img src="../images/parts/button.png" width="110" alt="Pump on/off button"> | Pump on/off button | 12 mm (M12 thread), **latching**, at least 2 A, pre-wired, IP65 | 1 |
-| 11 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, 2.5 A (60 W), plug 5.5 x 2.1 mm, centre positive; for example Mean Well GST60A24-P1J | 1 |
+| 11 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, at least 2 A (48 W), plug 5.5 x 2.1 mm, centre positive. Worst case the machine draws about 1.6 A: pump 1.1 A at full flow, motor and controller about 0.4 A, fan a few mA | 1 |
 | 12 | <img src="../images/parts/mains-cable.png" width="110" alt="Mains cable"> | Mains cable | IEC C13 to wall plug, for a supply with a C14 inlet | 1 |
 | 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.1 mm, metal, Ø11 mm thread, with nut | 1 |
 | 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 |
