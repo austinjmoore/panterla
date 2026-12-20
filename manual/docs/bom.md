@@ -1,115 +1,70 @@
 # Panterla — what to buy and print
 
-Parts for one machine with the stock ZK-SMC02 controller or its STEPPERONLINE twin, the ST-C02. Prices are in EUR without shipping, read from the shop pages on
-2026-12-20 unless a section says otherwise. Links lead to German and EU shops; check delivery to your country.
-
-**Do not order everything yet.** Three items have no confirmed product: see [Not ready to buy](#not-ready-to-buy).
-
-## Cost
-
-| Shop | Total, EUR |
-| --- | ---: |
-| Amazon.de | 186.00 |
-| STEPPERONLINE | 26.03 |
-| BerryBase | 38.00 |
-| macodirect | 142.60 |
-| 3DJake | 69.97 |
-| eBay.de | 16.89 |
-| Other shops | 9.65 |
-| **Everything with a link** | **489.14** |
-| of which tank and bottles | 142.60 |
-
-Not included: shipping, the three items under "Not ready to buy", printer, tools, film and chemistry. Most screws, inserts and filament come
-in packs much larger than one machine needs.
+Parts for one machine with the stock ZK-SMC02 controller or its STEPPERONLINE twin, the ST-C02.
 
 ## Buy
 
-"Need" is what one machine uses. "Order" is what to put in the cart.
+What one machine needs. Shops and prices are not listed: any part that matches "What exactly" will do.
 
-### Amazon.de
+| # | Picture | Part | What exactly | Need |
+| ---: | --- | --- | --- | ---: |
+| | | **Machine** | | |
+| 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | About 40 x 30 x 18.5 cm; the printed frames are made for this size | 1 |
+| 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | SJ-S013, 1100 W, sleeve Ø60 mm. Another stick fits only with a Ø60 mm sleeve; mains voltage must match | 1 |
+| 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; hose barbs 13.4 mm in, 7 mm out | 1 |
+| 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1520 Uni Tank with one 1501 reel, plus one JOBO 1530 tank module | 1 + 1 |
+| 5 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 |
+| 6 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 |
+| | | **Drive and electronics** | | |
+| 7 | <img src="../images/parts/controller.png" width="110" alt="Stepper controller with driver"> | Stepper controller with driver | STEPPERONLINE ST-C02 or ZK-SMC02: 10-30 V, 4 A, 79 x 43 x 41 mm. **Not the ST-C01: it has no motor driver** | 1 |
+| 8 | <img src="../images/parts/motor.png" width="110" alt="Stepper motor"> | Stepper motor | NEMA 17, 30 mm long, 1.2 A, 26 Ncm (STEPPERONLINE 17HE12-1204S), with its 1 m cable | 1 |
+| 9 | <img src="../images/parts/fan.png" width="110" alt="Fan"> | Fan | Noctua NF-A4x10 24V PWM, 40 x 40 x 10 mm; its two fan screws are used | 1 |
+| 10 | <img src="../images/parts/button.png" width="110" alt="Pump on/off button"> | Pump on/off button | 12 mm (M12 thread), **latching**, at least 2 A, pre-wired, IP65 | 1 |
+| 11 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, 2.5 A (60 W), plug 5.5 x 2.1 mm, centre positive; for example Mean Well GST60A24-P1J | 1 |
+| 12 | <img src="../images/parts/mains-cable.png" width="110" alt="Mains cable"> | Mains cable | IEC C13 to wall plug, for a supply with a C14 inlet | 1 |
+| 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.1 mm, metal, Ø11 mm thread, with nut | 1 |
+| 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413. See the note under Wiring | 2 |
+| 15 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 |
+| 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm², about 1 m black and 1 m red | 1 + 1 m |
+| 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire, for the controller screw terminals; crimp pliers needed | about 10 |
+| | | **Fasteners and glue** | | |
+| 18 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 9 |
+| 19 | <img src="../images/parts/screw-m4x20-csk.png" width="110" alt="Screw M4x20, countersunk"> | Screw M4x20, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 4 |
+| 20 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 |
+| 21 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 |
+| 22 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 |
+| 23 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 |
+| 24 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 |
+| 25 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 |
+| 26 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 |
+| | | **Filament, 1.75 mm** | | |
+| 27 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 |
+| 28 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 |
+| 29 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 |
+| 30 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 |
 
-Prices are what was paid between June and November 2026, except the fan: its price is from the order page on 2026-12-20. The product pages
-were not opened, so check price and stock.
+## Wiring
 
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | Bath: box with lid, 40 x 30 x 18.5 cm | [1a-TopStore storage box with lid, size 40 x 30 x 18.5](https://www.amazon.de/dp/B08BTPGJLG) | 1 | 1 | 29.90 | 29.90 |
-| 2 | Circulation pump, 24 V | [ROTEK A01VP, 24 V DC, 6.7 L/min](https://www.amazon.de/dp/B081Q9V2JW) | 1 | 1 | 38.00 | 38.00 |
-| 3 | Screw M4x10, countersunk | [BOZONLI M4x10 countersunk Torx, stainless](https://www.amazon.de/dp/B08BCRS6QQ) | 9 | 1 pack of 50 | 14.31 | 14.31 |
-| 4 | Screw M4x20, countersunk | [BOZONLI M4x20 countersunk Torx, stainless](https://www.amazon.de/dp/B08BCQS588) | 4 | 1 pack of 50 | 11.26 | 11.26 |
-| 5 | Lock nut M4, DIN 985 | [Vifmy M4 DIN 985, A2](https://www.amazon.de/dp/B0CPJCXPLJ) | 11 | 1 pack of 240 | 6.99 | 6.99 |
-| 6 | Screw M3x8, socket head | [M3 stainless socket screw kit, 1320 pcs](https://www.amazon.de/dp/B0DZWR53CD) | 8 | 1 kit | 10.88 | 10.88 |
-| 7 | Screw M3x55, socket head | [HuiJinXin M3 screw kit, 460 pcs](https://www.amazon.de/dp/B0FRFNZV3Y). **Check that it lists 55 mm** | 1 | 1 kit | 8.99 | 8.99 |
-| 8 | Heat-set inserts, M3 and M4x4 | [SEAFRONT brass insert kit M2-M5, 330 pcs](https://www.amazon.de/dp/B0C654R892) | 7 x M3, 2 x M4 | 1 kit | 12.70 | 12.70 |
-| 9 | TPU 95A, black | [ERYONE TPU 1.75 mm, 0.5 kg, black](https://www.amazon.de/dp/B07XNYTPN9) | 10 g | 1 spool | 13.99 | 13.99 |
-| 10 | TPU 95A, yellow | [ERYONE TPU 1.75 mm, 0.5 kg, Mango Yellow](https://www.amazon.de/dp/B0CXPVPLRD) | 92 g | 1 spool | 14.99 | 14.99 |
-| 11 | Fan, 40 x 10 mm, 24 V | [Noctua NF-A4x10 24V PWM](https://www.amazon.de/dp/B0CN39MCPL). Its two fan screws are used. Delivery was EUR 5.99 extra | 1 | 1 | 15.00 | 15.00 |
-| 12 | Pump on/off button, 12 mm, latching | [Gebildet latching button, 12 mm, 2 A, pre-wired, IP65](https://www.amazon.de/dp/B0CLG7C9PF). **Must be the latching version** | 1 | 1 pack of 3 | 8.99 | 8.99 |
-| | **Amazon.de** | | | | | **186.00** |
+All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, red for plus; ferrules on every wire that goes into a screw terminal.
 
-### BerryBase
+| From | To | How |
+| --- | --- | --- |
+| Power supply | DC jack in the housing wall | Plug in |
+| DC jack plus and minus | Plus and minus WAGO | Red and black wire |
+| Plus and minus WAGO | Controller DC+ and DC- | Red and black wire, ferrules |
+| Plus and minus WAGO | Fan: yellow (+24 V) and black | Cut the fan plug off. Blue and green stay unconnected: the fan runs at full speed |
+| Plus WAGO | Button, first wire | Button's own wire |
+| Button, second wire | Pump plus | 2-way WAGO |
+| Pump minus | Minus WAGO | Pump's own wire |
+| Motor | Controller A+, A-, B+, B- | The motor's own 1 m cable: black A+, blue A-, green B+, red B-. Ferrules on the bare ends; if the cable ends in a plug, cut it off |
 
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 13 | Power supply, 24 V 2.5 A, plug 5.5 x 2.1 | [Mean Well GST60A24-P1J](https://www.berrybase.de/meanwell-gst60a24-p1j-schaltnetzteil-24v-dc-2-5a-mit-hohlstecker-5-5x2-1mm) | 1 | 1 | 19.90 | 19.90 |
-| 14 | Mains cable for the power supply | [goobay IEC C13, 1.5 m, German plug, no. 68604](https://www.berrybase.de/kaltgeraete-netzkabel-schutzkontakt-stecker-abgewinkelt-iec320-c13-buchse-schwarz) | 1 | 1 | 3.81 | 3.81 |
-| 15 | DC panel jack 5.5 x 2.1 | [goobay metal jack, 5 A, no. 11638](https://www.berrybase.de/dc-einbaubuchse-fuer-hohlstecker-5-5x2-1mm-metallausfuehrung-loetanschluss). **Thread must be Ø11 mm: not stated by the shop** | 1 | 1 | 1.10 | 1.10 |
-| 16 | Wire connector, 3 ways | [WAGO 221-413](https://www.berrybase.de/wago-221-413-verbindungsklemme-3-fach) | 2 | 2 | 0.50 | 1.00 |
-| 17 | Wire connector, 2 ways | [WAGO 221-412](https://www.berrybase.de/wago-221-412-verbindungsklemme-2-fach/inhalt-einzeln) | 1 | 1 | 0.39 | 0.39 |
-| 18 | Wire for 24 V, 0.75 mm² | [Donau stranded wire 0.75 mm², 10 m; one black, one blue](https://www.berrybase.de/donau-kupferschaltlitze-0-75-mm2-10m-lang-1-adrig-24x0-20mm-pvc-isoliert-019d91fee5be73db9a62ec4dfb762de2) | as needed | 2 rolls | 5.90 | 11.80 |
-| | **BerryBase** | | | | | **38.00** |
+**Check before buying the WAGO connectors:** the plus and the minus line each join four wire ends (jack, controller, fan, and button or pump),
+but a 221-413 takes three. Use a 221-415 (five ways) for each line, or follow the wiring plan once it is drawn.
 
-### macodirect
-
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 19 | Developing tank | [JOBO 1520 Uni Tank, includes one 1501 reel](https://www.macodirect.de/en/darkroom/film-developing/processing-machines-and-accessories/5649/jobo-1520-jobo-uni-tank-fits-35mm-and-roll-films-incl.-jobo-1501-film-reel) | 1 | 1 | 46.90 | 46.90 |
-| 20 | Tank extension | [JOBO 1530 Tank Module](https://www.macodirect.de/en/darkroom/film-developing/processing-machines-and-accessories/5650/jobo-1530-jobo-tank-module?c=635) | 1 | 1 | 41.90 | 41.90 |
-| 21 | Bottle, 600 ml | [JOBO 3310, four 600 ml bottles, white](https://www.macodirect.de/en/darkroom/accessories/bottles-cans/5634/jobo-3310-skaled-bottles-600ml-4x-white) | 6 | 2 sets (8 bottles) | 26.90 | 53.80 |
-| | **macodirect** | | | | | **142.60** |
-
-### 3DJake
-
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 22 | PETG, black | [3DJAKE easyPETG black, 1 kg](https://www.3djake.de/3djake/easypetg-schwarz) | 667 g | 1 spool | 24.99 | 24.99 |
-| 23 | PETG, red | [3DJAKE easyPETG red, 1 kg](https://www.3djake.de/3djake/easypetg-rot) | 38 g | 1 spool | 24.99 | 24.99 |
-| 24 | ABS, red | [3DJAKE ABS red; select 1000 g](https://www.3djake.de/3djake/abs-rot-3) | 12 g | 1 spool | 19.99 | 19.99 |
-| | **3DJake** | | | | | **69.97** |
-
-### eBay.de
-
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 25 | Bonded seal 4.6 x 9 x 1 mm | [USIT ring, NBR; select size 4.6X9X1](https://www.ebay.de/itm/326401214897) | 9 | 9 | 1.00 | 9.00 |
-| 26 | Stainless rod Ø10 x 300 mm | [Round bar 1.4301, 10.0 mm, 1000 mm long](https://www.ebay.de/itm/283092189576). **Select that size; cut two 300 mm pieces. Seller away until 2027-01-01** | 2 | 1 bar of 1 m | 7.89 | 7.89 |
-| | **eBay.de** | | | | | **16.89** |
-
-### STEPPERONLINE
-
-Prices read from omc-stepperonline.com on 2026-12-20. Both parts ship from the China warehouse (the ST-C02 is not stocked in Germany);
-import taxes are included at checkout, delivery 3-10 working days. Shipping is quoted in the cart and was not checked.
-
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 27 | Motor controller with driver | [STEPPERONLINE ST-C02, 10-30 V, 0-4 A](https://www.omc-stepperonline.com/stepper-driver-controller-10-30vdc-0-4a-for-single-axis-nema-6-8-11-14-17-stepper-motor-st-c02). Same 79 x 43 x 41 mm unit as the ZK-SMC02; that one is also sold by [LaskaKit](https://www.laskakit.cz/en/programovatelny-ovladac-krokoveho-motoru-smc02/) for EUR 30.53. **Not the ST-C01 (5-30 V): it has no motor driver** | 1 | 1 | 21.90 | 21.90 |
-| 28 | Stepper motor, NEMA 17, 30 mm, 1.2 A | [STEPPERONLINE 17HE12-1204S](https://www.omc-stepperonline.com/e-series-nema-17-bipolar-26ncm-36-82oz-in-1-2a-42x42x30mm-4-wires-w-1m-cable-connector-17he12-1204s). From the Germany warehouse EUR 6.68; on [Amazon.de](https://www.amazon.de/dp/B0B93L4H57) EUR 10.99 | 1 | 1 | 4.13 | 4.13 |
-| | **STEPPERONLINE** | | | | | **26.03** |
-
-### Other shops
-
-| # | Part | Buy this | Need | Order | Price, EUR | Total, EUR |
-| ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 29 | Epoxy glue | [UHU plus endfest, 33 g, from Bauhaus](https://www.bauhaus.info/2-komponentenkleber/uhu-plus-endfest-2-komponenten-kleber-2k-epoxidharzkleber/p/15358496) | a few grams | 1 | 9.65 | 9.65 |
-| | **Other shops** | | | | | **9.65** |
-
-## Not ready to buy
-
-No link here on purpose: the right product is not confirmed.
+## Open questions
 
 | Part | Need | What is known | What is missing |
 | --- | ---: | --- | --- |
-| Sous vide stick | 1 | The machine is designed around model SJ-S013, 1100 W, sleeve Ø60 mm | No shop with a price found. Another stick fits only if its sleeve is Ø60 mm; mains voltage must match |
 | Pump tubing | not set | Pump barbs: inlet 13.4 mm, outlet 7 mm outside diameter | Hose route, length and fittings are not designed |
 | Screws M4x12 and M4x16 | 4 and 4 | May replace M4x10 at the housing and pump holder, and M4x20 at the drum brackets | Final lengths; the list above follows the CAD model |
 
@@ -139,9 +94,9 @@ No link here on purpose: the right product is not confirmed.
 | [`MotorHousing-ZkGasket.step`](print/MotorHousing-ZkGasket.step) | 1 | TPU 95A | black | 0.4 |
 | [`ScrewPlug-FlushPlug.step`](print/ScrewPlug-FlushPlug.step) | 6 | TPU 95A | black | 0.6 |
 | [`DrumAdapter-StarGuard.step`](print/DrumAdapter-StarGuard.step) | 1 | TPU 95A | black | 3.6 |
-| [`DrumAdapter-StarSocket.step`](print/DrumAdapter-StarSocket.step) | 1 | TPU 95A | yellow | 21.6 |
-| [`PumpHolder-Holder.step`](print/PumpHolder-Holder.step) | 1 | TPU 95A | yellow | 15.7 |
-| [`RodSupport-Tyre10.step`](print/RodSupport-Tyre10.step) | 8 | TPU 95A | yellow | 54.4 |
+| [`DrumAdapter-StarSocket.step`](print/DrumAdapter-StarSocket.step) | 1 | TPU 95A | black | 21.6 |
+| [`PumpHolder-Holder.step`](print/PumpHolder-Holder.step) | 1 | TPU 95A | black | 15.7 |
+| [`RodSupport-Tyre10.step`](print/RodSupport-Tyre10.step) | 8 | TPU 95A | black | 54.4 |
 
 37 pieces in total. The controller lid, hood and gasket for the stock ZK-SMC02 are new and have not been test-printed:
 print them first and try the controller in them. The frames also use 24 pins cut from 1.75 mm filament.
