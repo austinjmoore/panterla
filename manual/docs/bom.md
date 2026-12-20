@@ -23,43 +23,41 @@ What one machine needs. Shops and prices are not listed: any part that matches "
 | 11 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, 2.5 A (60 W), plug 5.5 x 2.1 mm, centre positive; for example Mean Well GST60A24-P1J | 1 |
 | 12 | <img src="../images/parts/mains-cable.png" width="110" alt="Mains cable"> | Mains cable | IEC C13 to wall plug, for a supply with a C14 inlet | 1 |
 | 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.1 mm, metal, Ø11 mm thread, with nut | 1 |
-| 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413. See the note under Wiring | 2 |
+| 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 |
 | 15 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 |
 | 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm², about 1 m black and 1 m red | 1 + 1 m |
-| 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire, for the controller screw terminals; crimp pliers needed | about 10 |
+| 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed | 4, plus spares |
+| 18 | <img src="../images/parts/ferrule-twin.png" width="110" alt="Twin wire end ferrules"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC- | 2, plus spares |
 | | | **Fasteners and glue** | | |
-| 18 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 9 |
-| 19 | <img src="../images/parts/screw-m4x20-csk.png" width="110" alt="Screw M4x20, countersunk"> | Screw M4x20, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 4 |
-| 20 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 |
-| 21 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 |
-| 22 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 |
-| 23 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 |
-| 24 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 |
-| 25 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 |
-| 26 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 |
+| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 9 |
+| 20 | <img src="../images/parts/screw-m4x20-csk.png" width="110" alt="Screw M4x20, countersunk"> | Screw M4x20, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2 | 4 |
+| 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 |
+| 22 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 |
+| 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 |
+| 24 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 |
+| 25 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 |
+| 26 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 |
+| 27 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 |
 | | | **Filament, 1.75 mm** | | |
-| 27 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 |
-| 28 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 |
-| 29 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 |
-| 30 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 |
+| 28 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 |
+| 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 |
+| 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 |
+| 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 |
 
 ## Wiring
 
-All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, red for plus; ferrules on every wire that goes into a screw terminal.
+All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, red for plus; ferrules on every wire that goes into a screw terminal of the controller. WAGO connectors take bare wire: strip 11 mm, no ferrule, no tinning, one wire per opening.
 
 | From | To | How |
 | --- | --- | --- |
 | Power supply | DC jack in the housing wall | Plug in |
 | DC jack plus and minus | Plus and minus WAGO | Red and black wire |
-| Plus and minus WAGO | Controller DC+ and DC- | Red and black wire, ferrules |
-| Plus and minus WAGO | Fan: yellow (+24 V) and black | Cut the fan plug off. Blue and green stay unconnected: the fan runs at full speed |
+| Plus and minus WAGO | Controller DC+ and DC- | Red and black wire |
+| Fan: yellow (+24 V) and black | Controller DC+ and DC-, together with the supply wire | Cut the fan plug off; crimp each fan wire with its supply wire into one twin ferrule. The fan wire is thin: fold its stripped end double first. Blue and green stay unconnected: the fan runs at full speed |
 | Plus WAGO | Button, first wire | Button's own wire |
 | Button, second wire | Pump plus | 2-way WAGO |
 | Pump minus | Minus WAGO | Pump's own wire |
 | Motor | Controller A+, A-, B+, B- | The motor's own 1 m cable: black A+, blue A-, green B+, red B-. Ferrules on the bare ends; if the cable ends in a plug, cut it off |
-
-**Check before buying the WAGO connectors:** the plus and the minus line each join four wire ends (jack, controller, fan, and button or pump),
-but a 221-413 takes three. Use a 221-415 (five ways) for each line, or follow the wiring plan once it is drawn.
 
 ## Open questions
 
