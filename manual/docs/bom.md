@@ -10,38 +10,39 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 1 | <img src="../images/parts/bath-box.png" width="110" alt="Bath: plastic box with lid"> | Bath: plastic box with lid | 1a-TopStore Bi-Color-Design stacking box BICO 4175 with lid, 400 x 300 x 186 mm, 15 l, any colour; the printed frames are made for this size | 1 | €25.95 (Amazon), €17.50 + shipping (1a-TopStore) | [Amazon.de](https://www.amazon.de/dp/B08BTPGJLG), [1a-TopStore](https://www.1a-topstore.eu/?a=5642) |
 | 2 | <img src="../images/parts/heater.png" width="110" alt="Sous vide stick"> | Sous vide stick | Any stick with a sleeve of **at most Ø60 mm**; thinner sticks fit too. Built with the SJ-S013 (1100 W, Ø60 mm). Mains voltage must match | 1 | ≈ €51 | [Amazon.de](https://www.amazon.de/dp/B0CM66H3KY) |
 | 3 | <img src="../images/parts/pump.png" width="110" alt="Circulation pump, 24 V"> | Circulation pump, 24 V | ROTEK A01VP, 24 V DC, 6.7 L/min; no tubing needed | 1 | €38.00 | [Amazon.de](https://www.amazon.de/dp/B081Q9V2JW), [Rotek shop](https://shop.rotek.at/products/p003759) |
-| 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1540 tank, 4 x 35 mm or 4 x 120 films; comes with at most one reel, so buy 1501 reels for more films | 1 | €79.90 | [Fotoimpex](https://www.fotoimpex.com/darkroom/jobo-system-1540-4x35mm-tank.html) |
-| 5 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 | ≈ €54 (2 sets of 4) | |
-| 6 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 | ≈ €8 (1 m bar, cut in two) | |
+| 4 | <img src="../images/parts/tank.png" width="110" alt="Developing tank"> | Developing tank | JOBO 1540 tank, 4 x 35 mm or 4 x 120 films. The machine takes JOBO 1500 tanks up to 5 films long | 1 | €79.90 | [Fotoimpex](https://www.fotoimpex.com/darkroom/jobo-system-1540-4x35mm-tank.html) |
+| 5 | <img src="../images/parts/reel.png" width="110" alt="Developing reel"> | Developing reel | JOBO 1501 reel, 35 mm or 120 film | 4 | €19.90 each | [Fotoimpex](https://www.fotoimpex.com/darkroom/jobo-1501-reel-duo-set-reel-only.html) |
+| 6 | <img src="../images/parts/bottle.png" width="110" alt="Bottle, 600 ml"> | Bottle, 600 ml | JOBO 3310, sold in fours | 6 | ≈ €54 (2 sets of 4) | |
+| 7 | <img src="../images/parts/rod.png" width="110" alt="Stainless rod"> | Stainless rod | Ø10 mm, 300 mm long, 1.4301 (V2A), ground | 2 | ≈ €8 (1 m bar, cut in two) | |
 | | | **Drive and electronics** | | | | |
-| 7 | <img src="../images/parts/controller.png" width="110" alt="Stepper controller with driver"> | Stepper controller with driver | STEPPERONLINE ST-C02 or ZK-SMC02: 10-30 V, 4 A, 79 x 43 x 41 mm. **Not the ST-C01: it has no motor driver** | 1 | ≈ €22 | |
-| 8 | <img src="../images/parts/motor.png" width="110" alt="Stepper motor"> | Stepper motor | NEMA 17, 30 mm long, 1.2 A, 26 Ncm (STEPPERONLINE 17HE12-1204S), with its 1 m cable | 1 | ≈ €4 | |
-| 9 | <img src="../images/parts/fan.png" width="110" alt="Fan"> | Fan | Noctua NF-A4x10 24V PWM, 40 x 40 x 10 mm; its two fan screws are used | 1 | ≈ €15 | |
-| 10 | <img src="../images/parts/button.png" width="110" alt="Pump on/off button"> | Pump on/off button | 12 mm (M12 thread), **latching**, at least 2 A, pre-wired, IP65 | 1 | ≈ €9 (pack of 3) | |
-| 11 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, at least 2 A (48 W), plug 5.5 x 2.1 mm, centre positive. Worst case the machine draws about 1.6 A: pump 1.1 A at full flow, motor and controller about 0.4 A, fan a few mA | 1 | ≈ €20 | |
-| 12 | <img src="../images/parts/mains-cable.png" width="110" alt="Mains cable"> | Mains cable | IEC C13 to wall plug, for a supply with a C14 inlet | 1 | ≈ €4 | |
-| 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.1 mm, metal, Ø11 mm thread, with nut | 1 | ≈ €1 | |
-| 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 | ≈ €1 | |
-| 15 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 | ≈ €0.40 | |
-| 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm², about 1 m black and 1 m red | 1 + 1 m | ≈ €12 (two 10 m rolls) | |
-| 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed | 4, plus spares | ≈ €5 (assortment) | |
-| 18 | <img src="../images/parts/ferrule-twin.png" width="110" alt="Twin wire end ferrules"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC- | 2, plus spares | ≈ €5 (pack) | |
+| 8 | <img src="../images/parts/controller.png" width="110" alt="Stepper controller with driver"> | Stepper controller with driver | STEPPERONLINE ST-C02 or ZK-SMC02: 10-30 V, 4 A, 79 x 43 x 41 mm. **Not the ST-C01: it has no motor driver** | 1 | ≈ €22 | |
+| 9 | <img src="../images/parts/motor.png" width="110" alt="Stepper motor"> | Stepper motor | NEMA 17, 30 mm long, 1.2 A, 26 Ncm (STEPPERONLINE 17HE12-1204S), with its 1 m cable | 1 | ≈ €4 | |
+| 10 | <img src="../images/parts/fan.png" width="110" alt="Fan"> | Fan | Noctua NF-A4x10 24V PWM, 40 x 40 x 10 mm; its two fan screws are used | 1 | ≈ €15 | |
+| 11 | <img src="../images/parts/button.png" width="110" alt="Pump on/off button"> | Pump on/off button | 12 mm (M12 thread), **latching**, at least 2 A, pre-wired, IP65 | 1 | ≈ €9 (pack of 3) | |
+| 12 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, at least 2 A (48 W), plug 5.5 x 2.1 mm, centre positive. Worst case the machine draws about 1.6 A: pump 1.1 A at full flow, motor and controller about 0.4 A, fan a few mA | 1 | ≈ €20 | |
+| 13 | <img src="../images/parts/mains-cable.png" width="110" alt="Mains cable"> | Mains cable | IEC C13 to wall plug, for a supply with a C14 inlet | 1 | ≈ €4 | |
+| 14 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.1 mm, metal, Ø11 mm thread, with nut | 1 | ≈ €1 | |
+| 15 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 | ≈ €1 | |
+| 16 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 | ≈ €0.40 | |
+| 17 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm², about 1 m black and 1 m red | 1 + 1 m | ≈ €12 (two 10 m rolls) | |
+| 18 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed | 4, plus spares | ≈ €5 (assortment) | |
+| 19 | <img src="../images/parts/ferrule-twin.png" width="110" alt="Twin wire end ferrules"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC- | 2, plus spares | ≈ €5 (pack) | |
 | | | **Fasteners and glue** | | | | |
-| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; pump holder | 2 | ≈ €14 (pack of 50) | |
-| 20 | <img src="../images/parts/screw-m4x16-csk.png" width="110" alt="Screw M4x16, countersunk"> | Screw M4x16, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; all bolts with a lock nut | 11 | ≈ €12 (pack of 50) | |
-| 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 | ≈ €7 (pack) | |
-| 22 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 | ≈ €11 (kit) | |
-| 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 | ≈ €9 (kit) | |
-| 24 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 | ≈ €13 (one kit for M3 and M4) | |
-| 25 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 | in the M3 kit | |
-| 26 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 | ≈ €9 | |
-| 27 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | ≈ €10 | |
+| 20 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; pump holder | 2 | ≈ €14 (pack of 50) | |
+| 21 | <img src="../images/parts/screw-m4x16-csk.png" width="110" alt="Screw M4x16, countersunk"> | Screw M4x16, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; all bolts with a lock nut | 11 | ≈ €12 (pack of 50) | |
+| 22 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 | ≈ €7 (pack) | |
+| 23 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 | ≈ €11 (kit) | |
+| 24 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 | ≈ €9 (kit) | |
+| 25 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 | ≈ €13 (one kit for M3 and M4) | |
+| 26 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 | in the M3 kit | |
+| 27 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 | ≈ €9 | |
+| 28 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | ≈ €10 | |
 | | | **Filament, 1.75 mm** | | | | |
-| 28 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 | ≈ €25 (1 kg) | |
-| 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
-| 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
-| 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €524** | |
+| 29 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 | ≈ €25 (1 kg) | |
+| 30 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
+| 31 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
+| 32 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
+| | | **Total, approx.** | | | **≈ €604** | |
 
 ## Print
 
