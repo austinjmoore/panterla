@@ -20,7 +20,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 10 | <img src="../images/parts/fan.png" width="110" alt="Fan"> | Fan | Noctua NF-A4x10 24V PWM, 40 x 40 x 10 mm; its two fan screws are used | 1 | €15.00 | [Amazon.de](https://www.amazon.de/dp/B0CN39MCPL) |
 | 11 | <img src="../images/parts/button.png" width="110" alt="Pump on/off button"> | Pump on/off button | 12 mm (M12 thread), **latching**, at least 2 A, pre-wired, IP65 | 1 | €8.99 (pack of 3) | [Amazon.de](https://www.amazon.de/dp/B0CLG7C9PF) |
 | 12 | <img src="../images/parts/power-supply.png" width="110" alt="Power supply"> | Power supply | 24 V DC, at least 2 A (48 W), plug 5.5 x 2.5 mm, centre positive. Worst case the machine draws about 1.6 A: pump 1.1 A at full flow, motor and controller about 0.4 A, fan a few mA | 1 | €11.79 | [Amazon.de](https://www.amazon.de/dp/B0GT42Y16C) |
-| 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.5 mm to match the supply plug, panel mount, pre-wired 15 cm leads, waterproof with cover | 1 | ≈ €8 (pack of 5) | [Amazon.de](https://www.amazon.de/dp/B0FQBSYDKX) |
+| 13 | <img src="../images/parts/dc-jack.png" width="110" alt="Panel DC jack"> | Panel DC jack | 5.5 x 2.5 mm to match the supply plug, panel mount, pre-wired 15 cm leads, waterproof with cover | 1 | €9.09 (pack of 5) | [Amazon.de](https://www.amazon.de/dp/B0FQBSYDKX) |
 | 14 | <img src="../images/parts/wago-3.png" width="110" alt="Lever connector, 3 ways"> | Lever connector, 3 ways | WAGO 221-413: one for plus, one for minus | 2 | €10.46 (pack) | [Amazon.de](https://www.amazon.de/dp/B01KI1I9QC) |
 | 15 | <img src="../images/parts/wago-2.png" width="110" alt="Lever connector, 2 ways"> | Lever connector, 2 ways | WAGO 221-412 | 1 | €12.12 (pack) | [Amazon.de](https://www.amazon.de/dp/B0G59R3YXQ) |
 | 16 | <img src="../images/parts/wire.png" width="110" alt="Wire"> | Wire | Stranded 0.75 mm², about 1 m black and 1 m red | 1 + 1 m | ≈ €12 (two 10 m rolls) | |
@@ -41,7 +41,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €621** | |
+| | | **Total, approx.** | | | **≈ €622** | |
 
 ## Print
 
