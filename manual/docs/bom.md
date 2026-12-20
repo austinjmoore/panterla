@@ -1,10 +1,6 @@
-# Panterla — what to buy and print
-
-Parts for one machine with the stock ZK-SMC02 controller or its STEPPERONLINE twin, the ST-C02.
+# What to buy and print
 
 ## Buy
-
-What one machine needs. Shops and prices are not listed: any part that matches "What exactly" will do.
 
 | # | Picture | Part | What exactly | Need |
 | ---: | --- | --- | --- | ---: |
@@ -44,26 +40,9 @@ What one machine needs. Shops and prices are not listed: any part that matches "
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 |
 
-## Wiring
-
-All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, red for plus; ferrules on every wire that goes into a screw terminal of the controller. WAGO connectors take bare wire: strip 11 mm, no ferrule, no tinning, one wire per opening.
-
-| From | To | How |
-| --- | --- | --- |
-| Power supply | DC jack in the housing wall | Plug in |
-| DC jack plus and minus | Plus and minus WAGO | Red and black wire |
-| Plus and minus WAGO | Controller DC+ and DC- | Red and black wire |
-| Fan: yellow (+24 V) and black | Controller DC+ and DC-, together with the supply wire | Cut the fan plug off; crimp each fan wire with its supply wire into one twin ferrule. The fan wire is thin: fold its stripped end double first. Blue and green stay unconnected: the fan runs at full speed |
-| Plus WAGO | Button, first wire | Button's own wire |
-| Button, second wire | Pump plus | 2-way WAGO |
-| Pump minus | Minus WAGO | Pump's own wire |
-| Motor | Controller A+, A-, B+, B- | The motor's own 1 m cable: black A+, blue A-, green B+, red B-. Ferrules on the bare ends; if the cable ends in a plug, cut it off |
-
 ## Print
 
-0.4 mm nozzle, files linked in the table below. Mass is the upper bound at 100 % infill, for all pieces together.
-
-| File | Pieces | Material | Colour | Mass, g |
+| File | Pieces | Material | Colour | Mass, g (100 % infill, all pieces) |
 | --- | ---: | --- | --- | ---: |
 | [`BottleFrame-LeftBody.step`](print/BottleFrame-LeftBody.step) | 1 | PETG | black | 88.5 |
 | [`BottleFrame-Body.step`](print/BottleFrame-Body.step) | 2 | PETG | black | 181.4 |
@@ -88,11 +67,4 @@ All 24 V wiring is inside the motor housing. Wires: 0.75 mm² black for minus, r
 | [`DrumAdapter-StarSocket.step`](print/DrumAdapter-StarSocket.step) | 1 | TPU 95A | black | 21.6 |
 | [`PumpHolder-Holder.step`](print/PumpHolder-Holder.step) | 1 | TPU 95A | black | 15.7 |
 | [`RodSupport-Tyre10.step`](print/RodSupport-Tyre10.step) | 8 | TPU 95A | black | 54.4 |
-
-37 pieces in total. The controller lid, hood and gasket for the stock ZK-SMC02 are new and have not been test-printed:
-print them first and try the controller in them. The frames also use 24 pins cut from 1.75 mm filament.
-Drilling aid, not part of the machine: `HoleTemplate-TplRight.step`, 1 piece.
-
-Do not print `RodSupport-Bracket`, `RodSupport-Tyre` (for 6 mm rods), `MotorHousing-ControllerLid`, `MotorHousing-CtlCover` or
-`ZkController-Frame` (for the modified controller).
 

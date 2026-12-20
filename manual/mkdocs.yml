@@ -21,6 +21,7 @@ nav:
   - Parts and print files: bom.md
   - Assembly:
       - 1. Motor into the housing: steps/motor.md
+      - Wiring: steps/wiring.md
 markdown_extensions:
   - admonition
   - attr_list
