@@ -1,5 +1,7 @@
 # What to buy and print
 
+Shop links are plain links, not affiliate links: nobody earns from your purchase.
+
 ## Buy
 
 | # | Picture | Part | What exactly | Need | Where |
