@@ -3,7 +3,25 @@
 All printed parts of one machine: **37 pieces, about 38 hours** of printer time, everything with **100 % infill**. All of them were printed on a
 Bambu Lab A1 with a 0.4 mm nozzle; almost any other printer that takes PETG, ABS and TPU will do. The largest part is 180 x 73 x 66 mm.
 
-[Download all print files (ZIP)](PanterLA-print-files.zip)
+## Ready sets, one per filament
+
+Each set holds every part of one filament, already in the right quantity: about 33 hours in all on a Bambu Lab A1.
+
+| Filament | Download | Pieces | Plates, 256 x 256 mm | Time |
+| --- | --- | ---: | ---: | ---: |
+| PETG | [3MF](bundles/PanterLA-PETG.3mf), [STEP](bundles/PanterLA-PETG.step) | 15 | 3 | 21 h 17 min |
+| ABS | [3MF](bundles/PanterLA-ABS.3mf), [STEP](bundles/PanterLA-ABS.step) | 2 | 1 | 1 h 07 min |
+| TPU 95A | [3MF](bundles/PanterLA-TPU-95A.3mf), [STEP](bundles/PanterLA-TPU-95A.step) | 20 | 1 | 10 h 09 min |
+
+1. Drag the **3MF** into your slicer. The parts come in as separate objects. If the slicer says that the file is not its own
+   project, load the geometry only.
+2. Press **Arrange**: the slicer spreads the parts over as many plates as it needs. Leave auto-orient off.
+3. Choose the filament and the settings from the table below: the sets hold only the parts, no printer settings.
+
+The **STEP** sets are for slicers and CAD programs that prefer STEP. If all the parts come in as one object, use **Split to
+objects**, then **Arrange**.
+
+Every part as its own file: [all print files (ZIP)](PanterLA-print-files.zip), or one by one under [Files](#files).
 
 ## How to print
 
