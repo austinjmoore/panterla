@@ -110,22 +110,29 @@ rivets between two bottle frames and 4 at the heater frame, 20 in all.
   <figcaption>Inside of the bath, looking at the rear wall: 40 mm from the top edge of the box to the top of the frame</figcaption>
 </figure>
 
-The frame does not stand on the bottom of the bath: it hangs on the walls. Use the frame itself as the template for the holes.
+The frame does not stand on the bottom of the bath: it hangs on **five screws**, three in the rear wall and one in each end wall. Use the frame itself as the template for the holes.
 
 1. Put the frame into the empty box, plates up, with its high walls flat against one long wall. This is now the rear wall.
 2. Slide the frame along the wall until the heater frame touches the end wall. A gap of about 1.5 mm stays at the other end; a
    printed spacer fills it later.
 3. Measure with a ruler from the **top edge of the box** down to the top of the frame: **40 mm**. Set the same height at both ends
    of the frame, so that it hangs level.
-4. Hold the frame there, or fix it with tape, and mark the wall with a marker through the three holes in the high walls.
-5. Mark the two end walls with the marker through the hole at each end of the frame: five marks in all.
-6. Take the frame out.
+4. Hold the frame there, or fix it with tape, and mark with a marker, through the holes in the frame:
+    - **three holes in the rear wall** (2, 3 and 4 in the picture below);
+    - **one hole in the left end wall** (1), through the side of the heater frame;
+    - **one hole in the right end wall** (5), through the side of the last bottle frame.
+5. Take the frame out. There must be five marks: three at the back, one on the left, one on the right.
+
+<figure markdown="span">
+  ![The bath from above with the places of the five screws](../images/steps/five-screws.png){ width="560" }
+  <figcaption>From above: screw 1 in the left end wall, 2 to 4 in the rear wall, 5 in the right end wall</figcaption>
+</figure>
 
 **Check:** the three marks on the rear wall are in one line, about 48 mm below the top edge of the box.
 
 ## 1.6 Drill the holes { #drill }
 
-1. Drill all five marks with a **5 mm** bit. Hold a piece of wood behind the wall and do not press hard, so that the plastic does
+1. Drill all five marks, three in the rear wall and one in each end wall, with a **5 mm** bit. Hold a piece of wood behind the wall and do not press hard, so that the plastic does
    not crack.
 2. Remove the burrs and the chips.
 
@@ -138,11 +145,11 @@ The frame does not stand on the bottom of the bath: it hangs on the walls. Use t
   <figcaption>The frame in the bath; the other holes in the box are made in later chapters</figcaption>
 </figure>
 
-1. Put the frame back into the box and push the five M4x16 screws through it **from the inside**; the heads sit in the recesses of
-   the frame.
-2. At the left end, opposite the heater frame, put the thin printed spacer on the screw, between the frame and the wall.
+1. Put the frame back into the box and push the five M4x16 screws through it **from the inside**: three through the rear
+   wall, one through the left and one through the right end wall. The heads sit in the recesses of the frame.
+2. On screw 5, at the end opposite the heater, put the thin printed spacer between the frame and the wall.
 3. On the outside, put a lock washer and a nut on each screw. Do them all up by hand first, then tighten them.
 
 The holes need no seal: they are above the water.
 
-**Check:** the frame sits firmly on the rear wall and does not move, and no screw head sticks out into the bottle openings.
+**Check:** the frame sits firmly on the rear wall and on both end walls and does not move, and no screw head sticks out into the bottle openings.

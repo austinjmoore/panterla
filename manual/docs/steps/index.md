@@ -16,8 +16,8 @@ you go on.
 | [1.2 Test-fit the heater](frame.md#fit) | Check that your sous vide stick passes through the opening | draft |
 | [1.3 Print the bottle frames](frame.md#bottles) | Three parts, about 8.5 hours | draft |
 | [1.4 Join the four frames](frame.md#join) | 20 rivets made of filament | draft |
-| [1.5 Mark the holes on the bath wall](frame.md#mark) | Five marks, with the frame as the template | draft |
+| [1.5 Mark the holes on the bath wall](frame.md#mark) | Three marks at the back, one on the left, one on the right | draft |
 | [1.6 Drill the holes](frame.md#drill) | Five holes, 5 mm | draft |
-| [1.7 Screw the frame to the bath](frame.md#screw) | Five M4 screws and nuts | draft |
+| [1.7 Screw the frame to the bath](frame.md#screw) | Five M4 screws and nuts: three at the back, one at each end | draft |
 | **[2. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
 | **[3. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
