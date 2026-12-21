@@ -309,17 +309,31 @@ Do this while both lids are still off: now you can reach every wire.
   <figcaption>From the top: controller, its thin gasket, the controller lid, the lid gasket, the box</figcaption>
 </figure>
 
-**You need:** the lid with the controller, `MotorHousing-CtlLidGasket`, `-CtlCoverStock`, two M3x8 screws, one M3x50 screw and two plugs
-`ScrewPlug-FlushPlug`.
+**You need:** the lid with the controller, `MotorHousing-CtlLidGasket`, two M3x8 screws and two plugs `ScrewPlug-FlushPlug`.
 
 1. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
 2. Tighten the two M3x8 screws and press a plug onto each screw head.
-3. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
-   moves easily.
 
-**Check:** no wire is pinched under the lid, the gasket shows an even edge all around, and the cover opens and closes.
+**Check:** no wire is pinched under the lid, and the gasket shows an even edge all around.
 
-## 3.12 Put in the motor { #motor }
+## 3.12 Put on the hinged cover { #hood }
+
+<figure markdown="span">
+  ![Hinged cover on the closed controller lid, the long hinge screw in front of its hole](../images/steps/hood.png){ width="560" }
+  <figcaption>The M3x50 screw goes through the hinge of the cover into the insert of the box (red line)</figcaption>
+</figure>
+
+**You need:** `MotorHousing-CtlCoverStock`, one M3x50 screw and a 2.5 mm hex key.
+
+The cover goes on last, over the screws and plugs of the controller lid.
+
+1. Lay the cover on the controller lid so that its hinge sits between the two ears of the box.
+2. Push the M3x50 screw through the ear and the hinge into the insert.
+3. Tighten it only so far that the cover still moves easily.
+
+**Check:** the cover opens and closes without catching on the controller or the plugs, and lies flat on the lid when closed.
+
+## 3.13 Put in the motor { #motor }
 
 <figure markdown="span">
   ![Motor with its white spacer above the open motor bay, two screws in front of the box](../images/steps/motor.png){ width="560" }
@@ -337,7 +351,7 @@ Do this while both lids are still off: now you can reach every wire.
 
 **Check:** the motor does not rock, the shaft turns freely by hand, and the screw heads do not stick out of the front.
 
-## 3.13 Close the motor lid { #lid }
+## 3.14 Close the motor lid { #lid }
 
 <figure markdown="span">
   ![Plugs, screws, motor lid and gasket above the four inserts of the box](../images/steps/motor-lid.png){ width="560" }
@@ -361,7 +375,7 @@ Do this while both lids are still off: now you can reach every wire.
 
 **Check:** the lid lies flat, you see four plugs and no open screw hole, and the shaft still turns freely.
 
-## 3.14 Put on the star { #star }
+## 3.15 Put on the star { #star }
 
 <figure markdown="span">
   ![Star and orange guard ring in front of the motor shaft of the closed drive box](../images/steps/star.png){ width="560" }

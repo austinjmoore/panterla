@@ -36,9 +36,10 @@ you go on.
 | [3.8 Put in the fan and prepare its wires](drive-box.md#fan) | Into its slot, two screws, two twin ferrules | draft |
 | [3.9 Connect the controller and the motor](drive-box.md#controller) | Power, fan and motor to the controller, lids still open | draft |
 | [3.10 Check the wiring and test everything](drive-box.md#test) | All connections in one table, then power on, before any lid is closed | draft |
-| [3.11 Close the controller lid](drive-box.md#controller-lid) | Gasket, lid, two screws, two plugs, hinged cover | draft |
-| [3.12 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
-| [3.13 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
-| [3.14 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
+| [3.11 Close the controller lid](drive-box.md#controller-lid) | Gasket, lid, two screws, two plugs | draft |
+| [3.12 Put on the hinged cover](drive-box.md#hood) | One long screw through the hinge, over the closed lid | draft |
+| [3.13 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
+| [3.14 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
+| [3.15 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
 | **[4. Drive box on the bath](mount.md)** | Two screws from outside | draft |
 | **[5. Voilà!](done.md)** | Put in the heater, the bottles and the tank, fill the water, develop | draft |
