@@ -24,4 +24,9 @@ Set the process temperature on the sous vide stick, let the bath and the bottles
 When you are done, lift off the rods with the tank, put everything into the box, close the lid and put the machine away
 until the next film.
 
+<figure markdown="span">
+  ![Your PanterLA, finished: tank on the rollers, six bottles, the sous vide stick and the drive box in one bath](../images/overview/machine-finished.jpg){ width="640" }
+  <figcaption>Your PanterLA, ready for the first film</figcaption>
+</figure>
+
 **Happy developing!**
