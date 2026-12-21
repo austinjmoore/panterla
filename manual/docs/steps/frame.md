@@ -20,7 +20,8 @@ heater frame: it shows in one short print whether your sous vide stick fits, bef
 | Turbo (jet flame) lighter | 1 | tool |
 | Flat metal object to press with, for example the side of a spanner | 1 | tool |
 | Flush cutters | 1 | tool |
-| Ruler, thin marker | 1 | tools |
+| Ruler, marker | 1 | tools |
+| Drill with a 5 mm bit | 1 | tool |
 
 ## 1.1 Print the heater frame { #print }
 
@@ -112,8 +113,16 @@ The frame does not stand on the bottom of the bath: it hangs on the walls. Use t
    printed spacer fills it later.
 3. Measure with a ruler from the **top edge of the box** down to the top of the frame: **40 mm**. Set the same height at both ends
    of the frame, so that it hangs level.
-4. Hold the frame there, or fix it with tape, and mark the wall through the three holes in the high walls.
-5. Mark the two end walls through the hole at each end of the frame: five marks in all.
+4. Hold the frame there, or fix it with tape, and mark the wall with a marker through the three holes in the high walls.
+5. Mark the two end walls with the marker through the hole at each end of the frame: five marks in all.
 6. Take the frame out.
 
 **Check:** the three marks on the rear wall are in one line, about 48 mm below the top edge of the box.
+
+## 1.6 Drill the holes { #drill }
+
+1. Drill all five marks with a **5 mm** bit. Hold a piece of wood behind the wall and do not press hard, so that the plastic does
+   not crack.
+2. Remove the burrs and the chips.
+
+**Check:** put the frame back in its place: all five holes line up with the holes in the frame.
