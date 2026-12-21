@@ -35,29 +35,14 @@ heater frame: it shows in one short print whether your sous vide stick fits, bef
 
 <figure markdown="span">
   ![The heater above the frame and in the frame](../images/steps/heater-frame-fit.png){ width="360" }
-  <figcaption>Turn the frame over, plate up, and lower the heater into it from above</figcaption>
+  <figcaption>The sleeve must pass through the round opening</figcaption>
 </figure>
 
-!!! warning "Keep the heater unplugged"
-    This is a dry test. Never switch the stick on outside the water.
+Push the sleeve of the stick through the round opening of the frame. If it passes through, the frame is good; there is nothing else
+to test. If the stick has a clamp, take it off first.
 
-1. If your stick has a clamp, take it off: the frame holds the stick instead.
-2. Turn the frame over and stand it on a table with the **plate up**. Hold it with one hand.
-3. Lower the stick through the round opening, straight down, until it stands on the table.
-
-**Check**
-
-- The sleeve slides through under its own weight or with a light push, and comes out again just as easily. The opening is 60.8 mm:
-  a Ø60 mm sleeve has about 0.4 mm of play all around.
-- The stick stands on the table and does not hang on the frame: in the bath it stands on the floor in the same way.
-- A thinner stick goes in with more play. That is fine.
-
-**If it does not go in**
-
-- **It catches at the edge:** scrape the edge of the opening clean. That side lay on the print bed, and a squashed first layer
-  makes the opening a little smaller.
-- **It is tight all the way:** do not force it. Measure the opening; if it is much smaller than 60.8 mm, check the flow and the
-  scale in the slicer and print the frame again.
+If it does not pass, scrape the edge of the opening clean and try again: that side lay on the print bed, and a squashed first layer
+makes the opening a little smaller.
 
 When the heater fits, print the other three modules.
 
@@ -97,7 +82,7 @@ of each module, and the melted ends of the pin fill it like rivet heads.
 **Check**
 
 - There is no gap between the side walls and the frame does not rock on the table.
-- Turn the frame over, plates up: the bottles and the heater still go in without force.
+- Turn the frame over, plates up: the bottles still go in without force.
 
 <figure markdown="span">
   ![The finished frame, plates up](../images/steps/frames-joined.png){ width="560" }
