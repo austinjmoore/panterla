@@ -14,7 +14,7 @@
     The holes in the box are closed at the end. A longer screw hits the bottom and pushes the insert out.
 
 1. Lay the wedge on the back of the box, over the two inserts, with its thicker edge up.
-2. Lower the box into the bath and lead the button and the power jack out through the rectangular opening.
+2. Lower the box with the pump into the bath and lead the button and the power jack out through the rectangular opening.
 3. Hold the box against the end wall. From outside, put the two M4x10 screws through the wall and the wedge into the inserts and turn
    them in by hand first.
 4. Check that the top edge of the box is parallel to the top edge of the bath, then tighten both screws.

@@ -4,8 +4,8 @@
     Written from the CAD model; not yet checked on a real build.
 
 The drive box hangs on the end wall of the bath, at the heater end. It holds the motor, the controller, the fan, the pump button and
-the power jack. First you use the empty box to mark the openings in the bath wall. Then you put everything into the box on the table,
-and only in [chapter 4](mount.md) you screw the finished box to the bath.
+the power jack. First you use the empty box to mark the openings in the bath wall. Then you glue the pump leg under the box, put
+everything together on the table, and only in [chapter 4](mount.md) you screw the finished box to the bath.
 
 ## 3.1 Print the parts { #print }
 
@@ -98,9 +98,58 @@ safety glasses.
 **Check:** both spacers, `MotorHousing-JackSpacer` and `MotorHousing-ButtonSpacer`, fit through the opening side by side. With the box held in
 place, you see the two round holes completely, and the brass inserts sit behind the screw holes.
 
-## 3.4 Put in the power jack and the button { #jack }
+## 3.4 Glue the pump leg under the box { #leg }
 
-From here on you work on the table. This is where everything goes:
+<figure markdown="span">
+  ![Box standing upside down with the pump leg above it](../images/steps/pump-leg.png){ width="480" }
+  <figcaption>The box stands upside down. The rib on the leg goes into the long groove in the bottom of the box</figcaption>
+</figure>
+
+**You need:** the empty box, `PumpHolder-Hanger`, [two-part epoxy](../bom.md), fine sandpaper and some tape.
+
+1. Turn the box upside down. Put the leg on without glue first: its rib drops into the groove, and the upright plate stands on the
+   side of the back wall, the one with the round holes.
+2. Roughen both surfaces lightly with sandpaper and wipe off the dust.
+3. Mix the epoxy and spread a thin layer on the whole foot of the leg. Put a little into the groove too.
+4. Press the leg on, wipe off the glue that comes out, and hold it in place with tape. Keep the glue out of the wire channel in the back
+   wall.
+5. Leave it until the epoxy is **completely hard**. Quick epoxy grips after a few minutes but needs much longer to reach its full
+   strength: see the time on the package, or leave it overnight.
+
+**Check:** the leg does not move when you pull on it, and it stands square to the bottom of the box.
+
+## 3.5 Put on the pump { #pump }
+
+<figure markdown="span">
+  ![Pump, two screws and orange TPU holder in front of the leg under the box](../images/steps/pump-holder.png){ width="560" }
+  <figcaption>From the left: pump, two screws, the TPU holder, the leg under the box</figcaption>
+</figure>
+
+**You need:** the pump, `PumpHolder-Holder` (TPU), two countersunk screws **M4x12**, two M4 nuts and a 2.5 mm hex key.
+
+From now on the leg hangs below the box: work with the box on the edge of the table.
+
+1. Put the two nuts into the hexagonal pockets on the back of the leg.
+2. Lay the TPU holder on the front of the leg and screw it on with the two M4x12 screws. Their heads sink into the holder.
+3. Press the pump onto the four soft posts of the holder until all four hold it.
+
+<figure markdown="span">
+  ![Box from behind with the pump cable drawn in red in the channel of the back wall](../images/steps/pump-cable.png){ width="480" }
+  <figcaption>The box from behind. Red: the pump cable, up through the channel and into the box</figcaption>
+</figure>
+
+**Lead the cable into the box**
+
+1. Lead the pump cable to the back of the box and lay it into the narrow channel in the back wall.
+2. Push its end through the small hole at the top of the channel and pull it into the box. If the cable has a plug that does not fit,
+   cut the plug off.
+
+**Check:** the pump sits firmly, the screws do not stick out behind the leg by more than half a millimetre, and the cable lies completely inside the channel, so that the
+box can lie flat against the bath wall.
+
+## 3.6 Put in the power jack and the button { #jack }
+
+Now the parts inside the box. This is where everything goes:
 
 <figure markdown="span">
   ![Drive box from above with numbers on the parts](../images/steps/drive-inside.png){ width="600" }
@@ -114,7 +163,7 @@ From here on you work on the table. This is where everything goes:
 
 **Check:** neither of them turns when you press the button or push the plug in.
 
-## 3.5 Connect the power { #power }
+## 3.7 Connect the power { #power }
 
 !!! warning "Power supply unplugged"
     Leave the power supply unplugged while you connect the wires.
@@ -125,15 +174,15 @@ the stop and close the lever. No ferrules here, one wire per opening.
 | Connector | Wires |
 | --- | --- |
 | Plus, 3 ways | Jack plus, button first wire, red wire to the controller |
-| Minus, 3 ways | Jack minus, black wire to the controller, later the pump minus |
-| Pump, 2 ways | Button second wire, later the pump plus |
+| Minus, 3 ways | Jack minus, black wire to the controller, pump minus |
+| Pump, 2 ways | Button second wire, pump plus |
 
 1. Cut one red and one black wire (0.75 mm²), long enough to go through the opening in the middle wall and out of the controller bay.
 2. Connect the wires as in the table and push the connectors into their pockets, levers where you can reach them.
 
 **Check:** pull every wire lightly. None comes out, and no bare copper is visible.
 
-## 3.6 Put in the fan { #fan }
+## 3.8 Put in the fan { #fan }
 
 1. Cut the plug off the fan cable.
 2. Stand the fan inside the box against the short end wall with the slots, so that it blows **into the box**. The arrow on its frame
@@ -143,7 +192,7 @@ the stop and close the lever. No ferrules here, one wire per opening.
 
 **Check:** the fan turns freely, and no wire touches the blades.
 
-## 3.7 Connect the controller and close its lid { #controller }
+## 3.9 Connect the controller and close its lid { #controller }
 
 <figure markdown="span">
   ![Controller, thin gasket, controller lid and lid gasket above the drive box](../images/steps/controller-lid.png){ width="560" }
@@ -168,7 +217,7 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 **Check:** no wire is pinched under the lid, the gasket shows an even edge all around, and the cover opens and closes.
 
-## 3.8 Put in the motor { #motor }
+## 3.10 Put in the motor { #motor }
 
 <model-viewer src="../../models/step-motor.glb" camera-controls touch-action="pan-y" shadow-intensity="0.6"
   alt="Motor housing with the stepper motor, the white spacer and two M3 screws"></model-viewer>
@@ -184,16 +233,12 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 **Check:** the motor does not rock, the shaft turns freely by hand, and the screw heads do not stick out of the front.
 
-## 3.9 Close the motor lid { #lid }
+## 3.11 Close the motor lid { #lid }
 
 <figure markdown="span">
   ![Plugs, motor lid and gasket above the drive box](../images/steps/motor-lid.png){ width="560" }
   <figcaption>The motor lid with its gasket and four plugs. The controller cover next to it is already screwed on</figcaption>
 </figure>
-
-!!! note "The pump cable first"
-    The pump is connected inside this box. Lead its cable through the narrow slot in the back wall and connect it to the lever connectors
-    (minus to the 3-way, plus to the 2-way) before you close the lid.
 
 1. Lay the gasket on the edge of the box.
 2. Put the lid on. Its round cutout closes the opening above the motor shaft.
@@ -202,7 +247,7 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 **Check:** the lid lies flat, and the shaft still turns freely.
 
-## 3.10 Put on the star { #star }
+## 3.12 Put on the star { #star }
 
 <figure markdown="span">
   ![Star, orange guard ring and motor in a row](../images/steps/star.png){ width="520" }
