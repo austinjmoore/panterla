@@ -65,6 +65,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 1. Buy the parts: [Parts](bom.md).
 2. Print the plastic parts: [3D printing](printing.md).
 3. Follow the chapters in order: [Assembly](steps/index.md).
+4. Built from an older version? [Revisions](revisions.md) says what to print again.
 
 ## License
 

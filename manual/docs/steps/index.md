@@ -4,7 +4,7 @@ Follow the chapters in order. Buy the [parts](../bom.md) first; each chapter say
 you go on.
 
 !!! warning "Work in progress"
-    The manual is being written: more chapters will follow. A *draft* is written from the CAD model and has not yet been
+    The manual is still being written. A *draft* is written from the CAD model and has not yet been
     followed on a real build.
 
 ## Contents

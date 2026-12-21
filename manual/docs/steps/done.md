@@ -21,7 +21,7 @@ already passed its test in [step 3.10](drive-box.md#test).
 
 Set the process temperature on the sous vide stick, let the bath and the bottles warm up, and develop your first film.
 
-When you are done, lift off the rods with the tank, put everything into the box, close the lid and put the machine away
+When you are done, lift off the rods with the tank, put everything into the bath, close its lid and put the machine away
 until the next film.
 
 <figure markdown="span">
