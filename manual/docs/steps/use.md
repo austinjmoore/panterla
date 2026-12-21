@@ -13,8 +13,9 @@ by hand: lift the tank off, open it, pour, close it and lay it back.
 ## 6.1 Set up the controller once { #controller }
 
 The controller turns the tank **2 turns forward, pauses, 2 turns back, pauses**, again and again, and starts and stops as gently as it
-can. It keeps its settings when it is switched off, so you do this only once, before the [lids are closed](drive-box.md#controller-lid)
-or later under the hinged cover. The values are those of the built machine; the controller manual is the ZK-SMC02 one.
+can. It keeps its settings when it is switched off, so you do this only once. The switches and the current are on the back of
+the controller board: set them before you [close the controller lid](drive-box.md#controller-lid). The settings you can change at
+any time under the hinged cover. The values are those of the built machine; the controller manual is the ZK-SMC02 one.
 
 **Switches and current (power supply unplugged)**
 
