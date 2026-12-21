@@ -125,12 +125,13 @@ place, you see the two round holes completely, and the brass inserts sit behind 
   <figcaption>From the left: pump, two screws, the TPU holder, the leg under the box</figcaption>
 </figure>
 
-**You need:** the pump, `PumpHolder-Holder` (TPU), two countersunk screws **M4x12**, two M4 nuts and a 2.5 mm hex key.
+**You need:** the pump, `PumpHolder-Holder` (TPU), two countersunk screws **M4x10**, two M4 nuts and a 2.5 mm hex key.
 
 From now on the leg hangs below the box: work with the box on the edge of the table.
 
 1. Put the two nuts into the hexagonal pockets on the back of the leg.
-2. Lay the TPU holder on the front of the leg and screw it on with the two M4x12 screws. Their heads sink into the holder.
+2. Lay the TPU holder on the front of the leg and screw it on with the two M4x10 screws. Their heads sink into the holder.
+   The nuts go in without lock washers: the screws are only just long enough.
 3. Press the pump onto the four soft posts of the holder until all four hold it.
 
 <figure markdown="span">
@@ -144,7 +145,7 @@ From now on the leg hangs below the box: work with the box on the edge of the ta
 2. Push its end through the small hole at the top of the channel and pull it into the box. If the cable has a plug that does not fit,
    cut the plug off.
 
-**Check:** the pump sits firmly, the screws do not stick out behind the leg by more than half a millimetre, and the cable lies completely inside the channel, so that the
+**Check:** the pump sits firmly, the screws do not stick out behind the leg, and the cable lies completely inside the channel, so that the
 box can lie flat against the bath wall.
 
 ## 3.6 Put in the power jack and the button { #jack }
