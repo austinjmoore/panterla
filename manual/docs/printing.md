@@ -15,7 +15,8 @@ Each set holds every part of one filament, already in the right quantity: about 
 
 1. Drag the file into your slicer. The parts come in as separate objects. If the slicer says that the file is not its own
    project, load the geometry only.
-2. Press **Arrange**: the slicer spreads the parts over as many plates as it needs. Leave auto-orient off.
+2. Press **Arrange**: the slicer spreads the parts over as many plates as it needs. **Leave auto-orient off:**
+   every part already lies the way it was designed to print.
 3. Choose the filament and the settings from the table below: the sets hold only the parts, no printer settings.
 
 Every part as its own STEP file: [all print files (ZIP)](PanterLA-print-files.zip), or one by one under [Files](#files).
