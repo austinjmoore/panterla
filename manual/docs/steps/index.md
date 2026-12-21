@@ -1,6 +1,6 @@
 # Assembly
 
-Follow the chapters in order. Buy the [parts](../bom.md) first; each chapter says what to print for it and what to check before
+Follow the chapters in order. Read [Before you start](../start.md) and buy the [parts](../bom.md) first; each chapter says what to print for it and what to check before
 you go on.
 
 !!! warning "Work in progress"
