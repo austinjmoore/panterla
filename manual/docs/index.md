@@ -1,6 +1,8 @@
 # PanterLA
 
-![PanterLA: the bath with the tank, the bottles and the drive box](images/overview/machine.jpg)
+<figure markdown="span">
+  ![PanterLA: the bath with the tank, the bottles, the heater and the drive box](images/overview/machine.jpg){ width="480" }
+</figure>
 
 ## What it is
 
@@ -45,7 +47,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 
 ## What it is made of
 
-![The machine, front view](images/overview/machine-side.jpg){ width="49%" } ![The machine taken apart](images/overview/machine-exploded.jpg){ width="49%" }
+![The machine from the tank side](images/overview/machine-side.jpg){ width="49%" } ![The machine taken apart](images/overview/machine-exploded.jpg){ width="49%" }
 
 - **Bath:** a plastic box with a lid holds the water, the sous vide stick and the circulation pump.
 - **Bottle frame:** printed frames stand on the bath floor and hold the six bottles and the heater.
