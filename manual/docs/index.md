@@ -24,6 +24,14 @@ request.
 fall far behind PanterLA in temperature stability. Add the low cost and the range, from black and white paper to any colour
 film, and one PanterLA build replaces what you can buy today.
 
+**Standard parts, simple build.** The machine is built only from standard parts you can buy almost anywhere in the world.
+Almost anyone can build it, without serious electronics skills: there is practically no soldering, and the parts connect with
+lever connectors and ferrules, no special parts needed. At the same time it keeps the bath temperature very stable, and
+every part can be repaired or replaced.
+
+**Prints on a basic printer.** All printed parts were printed and tested on a Bambu Lab A1, one of the simplest and most
+affordable printers on the market today. If it prints on the A1, it prints on almost any other printer, including older ones.
+
 **Everything in one box.** The whole machine lives in a single box with a lid. After developing, lift off the steel rods that
 carry the tank, put everything inside (the bottles stay in the box anyway), close the lid and put it away. So the machine
 suits homes with children or pets, and anyone who has no room to keep it on a table or no fixed place to work with it.
