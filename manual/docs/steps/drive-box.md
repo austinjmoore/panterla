@@ -244,8 +244,10 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 ## 3.10 Put in the motor { #motor }
 
-<model-viewer src="../../models/step-motor.glb" camera-controls touch-action="pan-y" shadow-intensity="0.6"
-  alt="Motor housing with the stepper motor, the white spacer and two M3 screws"></model-viewer>
+<figure markdown="span">
+  ![Motor with its white spacer above the open motor bay, two screws in front of the box](../images/steps/motor.png){ width="560" }
+  <figcaption>The motor goes in from above with the white spacer on its front. The two M3x8 screws go in from the front</figcaption>
+</figure>
 
 **You need:** the motor that is already connected, `MotorHousing-MotorSpacer` (ABS), two M3x8 screws and a 2.5 mm hex key.
 
@@ -261,22 +263,32 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 ## 3.11 Close the motor lid { #lid }
 
 <figure markdown="span">
-  ![Plugs, motor lid and gasket above the drive box](../images/steps/motor-lid.png){ width="560" }
-  <figcaption>The motor lid with its gasket and four plugs. The controller cover next to it is already screwed on</figcaption>
+  ![Plugs, screws, motor lid and gasket above the four inserts of the box](../images/steps/motor-lid.png){ width="560" }
+  <figcaption>1 plug, 2 screw M3x8, 3 motor lid, 4 gasket, 5 brass insert in the box. The red lines show where each screw goes</figcaption>
 </figure>
 
-1. Lay the gasket on the edge of the box.
-2. Put the lid on. Its round cutout closes the opening above the motor shaft.
-3. Tighten the four M3x8 screws crosswise, a little at a time.
-4. Press a plug onto each screw head until it is level with the lid.
+**You need:** `MotorHousing-MotorLid`, `MotorHousing-MotorLidGasket`, four M3x8 screws, four plugs `ScrewPlug-FlushPlug` and a 2.5 mm hex key.
 
-**Check:** the lid lies flat, and the shaft still turns freely.
+1. Find the four **brass inserts** (5) in the corners of the motor bay. You melted them in at the start, places A in
+   [step 3.2](#inserts).
+2. Lay the gasket (4) on the edge of the box. The inserts stay free.
+3. Put the lid (3) on. Its round cutout closes the opening above the motor shaft.
+4. Put the four **M3x8 screws** (2) through the holes in the lid and turn each one into its insert by hand first. Then tighten them
+   crosswise, a little at a time.
+5. Press a **plug** (1) into each hole, onto the screw head, until it is level with the lid. The plugs keep water out of the screw holes.
+
+<figure markdown="span">
+  ![Closed drive box with four orange plugs in the motor lid](../images/steps/motor-lid-closed.png){ width="480" }
+  <figcaption>Finished: all four screws are in, and a plug sits in every hole</figcaption>
+</figure>
+
+**Check:** the lid lies flat, you see four plugs and no open screw hole, and the shaft still turns freely.
 
 ## 3.12 Put on the star { #star }
 
 <figure markdown="span">
-  ![Star, orange guard ring and motor in a row](../images/steps/star.png){ width="520" }
-  <figcaption>The order on the shaft: star, TPU guard ring, motor. The box is not drawn</figcaption>
+  ![Star and orange guard ring in front of the motor shaft of the closed drive box](../images/steps/star.png){ width="560" }
+  <figcaption>The box is closed, only the motor shaft sticks out. The ring goes onto the star, then both go onto the shaft</figcaption>
 </figure>
 
 The star turns the tank. The soft ring behind it keeps splashes away from the motor.
