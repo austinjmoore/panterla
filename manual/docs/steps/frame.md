@@ -15,8 +15,10 @@ heater frame: it shows in one short print whether your sous vide stick fits, bef
 | Bottle frame, middle module, printed in PETG | 2 | [BottleFrame-Body.step](../print/BottleFrame-Body.step) |
 | Sous vide stick, sleeve at most Ø60 mm | 1 | [Parts](../bom.md) |
 | Bottle, 600 ml, for a test fit | 1 | [Parts](../bom.md) |
-| PETG filament, 1.75 mm, for the pins | about 25 cm | left over from the spool |
-| Soldering iron, flush cutters | 1 | tools |
+| PETG filament, 1.75 mm, for the pins | about 1 m | left over from the spool |
+| Turbo (jet flame) lighter | 1 | tool |
+| Flat metal object to press with, for example the side of a spanner | 1 | tool |
+| Flush cutters | 1 | tool |
 
 ## 1.1 Print the heater frame { #print }
 
@@ -62,22 +64,27 @@ When the heater fits, print the other three modules.
   <figcaption>From front to back: left end, two middle modules, heater frame</figcaption>
 </figure>
 
-The modules are joined with short pins of printing filament: no glue and no screws. The pin holes have a small recess on the inside
-of each module, and the melted ends of the pin fill it like rivet heads.
-
-1. Stand the four modules on a flat table with the **plates down**, in the order of the picture, all high walls on the same side.
-   The left end has pin holes in one side wall only; that wall faces the middle module.
-2. Push the modules together: the side walls touch and the high walls make one straight line.
-3. Cut 20 pieces of filament: 16 of about 9 mm for the joints between the bottle frames, 8 in each joint, and 4 of about 11 mm for
-   the heater frame, whose wall is thicker.
-4. Put **all** the pins in before you melt any. About 2 mm must stick out on each side.
-5. Melt the ends with a soldering iron at about 250 °C: press each end gently into its recess, first on one side, then on the
-   other. Hold the walls together until the pin is hard. Work in a well-ventilated room and keep the tip off the walls.
-6. Cut off anything that stands out of the wall, so that the bottles do not catch on it.
+The frames are riveted together with pieces of printing filament: no glue and no screws. Each piece goes through the holes of two
+neighbouring walls, and its melted ends become the rivet heads.
 
 <figure markdown="span">
-  ![Section through a pin: filament through both walls, then its ends melted flush](../images/steps/filament-pin.svg){ width="520" }
+  ![Section through a filament rivet in four stages](../images/steps/filament-pin.svg){ width="640" }
 </figure>
+
+!!! warning "Hot plastic and metal burn"
+    Work slowly, on a surface that does not burn, with fresh air in the room. Do not touch the molten plastic, and remember that
+    the metal gets hot too. Keep the flame on the filament and away from the frame.
+
+Lay the frames out in the order of the picture, all high walls on the same side, and start with two neighbouring ones. There are 8
+rivets between two bottle frames and 4 at the heater frame, 20 in all.
+
+1. Line up the holes of the two frames, cut a piece of filament about 4 cm long and push it through both walls.
+2. Melt the end on one side with the lighter and flatten it at once with the metal object, so that it becomes a rivet head in the
+   recess around the hole.
+3. Pull the filament from the other side so that the head sits tight, and cut it off flush with the wall.
+4. Press the two frames firmly together. Heat the cut end with the lighter and flatten it with the metal object in the same way.
+5. **Keep the frames pressed together until the plastic is hard**, otherwise the rivet stays loose.
+6. Do the other holes of this joint in the same way, then add the next frame.
 
 **Check**
 
