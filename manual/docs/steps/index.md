@@ -25,5 +25,8 @@ you go on.
 | [2.3 Mark the holes and screw on the brackets](rollers.md#brackets) | Four M4 screws in the front wall | draft |
 | [2.4 Put in the rods](rollers.md#rods) | Down into the slots, then outwards | draft |
 | [2.5 Set the tyres to the tank](rollers.md#tank) | One tyre on each rod stops at the ring of the tank | draft |
-| **[3. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
+| **[3. Drive box](drive-box.md)** | | |
+| [3.1 Print the parts](drive-box.md#print) | 17 different parts, about 17 hours | draft |
+| [3.2 Melt in the threaded inserts](drive-box.md#inserts) | Seven M3 and two M4 inserts | draft |
+| [3.3 Put in the motor](drive-box.md#motor) | Stepper motor and spacer into the motor bay | draft |
 | **[4. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
