@@ -12,7 +12,8 @@ to zoom. The bought parts keep their own colours; boxes stand in for parts whose
   <div class="pl-group" data-material="printed-tpu"><b>TPU parts</b> <span>gaskets, tyres, pump holder, star socket, plugs</span><div class="pl-swatches"></div></div>
 </div>
 
-The default is the colour set in the [parts list](bom.md): black PETG and TPU with red accents.
+The model opens in black with red accents. The [parts list](bom.md) counts one colour, black, so that one PETG spool is enough;
+a second colour needs a second spool.
 
 <script>
 (function () {

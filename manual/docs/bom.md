@@ -1,6 +1,6 @@
 # What to buy and print
 
-**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €448 for the machine, €537 with the supplementary materials. Prices are approximate, December 2026, without shipping.
+**Budget:** about €583 for all parts and filament; about €672 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €423 for the machine, €512 with the supplementary materials. Prices are approximate, December 2026, without shipping.
 
 **Printing:** about 37 hours of printer time for all 37 printed pieces (OrcaSlicer estimate, 0.2 mm layers, one piece per plate; small pieces printed together take less).
 
@@ -43,11 +43,10 @@ Shop links are plain links, not affiliate links: nobody earns from your purchase
 | 24 | <img src="../images/parts/insert-photo.jpg" width="110" alt="Heat-set insert kit" title="Seller photo, Amazon.de"> | Heat-set inserts M3 and M4 | Brass, one kit has both. M3 x 6 x Ø4.2, melted into the Ø3.7 x 7 mm holes; M4: Ø5.2 x 4 mm | 7 x M3, 2 x M4 | €14.92 (kit, M2 to M5) | [Amazon.de, insert kit](https://www.amazon.de/dp/B0C654R892) |
 | 25 | <img src="../images/parts/epoxy-photo.jpg" width="110" alt="Epoxy glue, two-part" title="Seller photo, Amazon.de"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | €10.45 | |
 | | | **Filament, 1.75 mm** | | | | |
-| 26 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 | ≈ €25 (1 kg) | |
-| 27 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
-| 28 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
-| 29 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €608** | |
+| 26 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 705 g needed: one 1 kg spool. One colour for the whole machine, so one spool is enough; any colour works | 1 | ≈ €25 (1 kg) | |
+| 27 | <img src="../images/parts/petg-black.png" width="110" alt="ABS, black"> | ABS, black | 12 g needed | 1 | ≈ €20 (1 kg) | |
+| 28 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
+| | | **Total, approx.** | | | **≈ €583** | |
 
 ### Supplementary materials
 
@@ -73,10 +72,10 @@ Not in the total.
 | [`RodSupport-Bracket10.step`](print/RodSupport-Bracket10.step) | 2 | PETG | black | 79.8 |
 | [`MotorHousing-JackSpacer.step`](print/MotorHousing-JackSpacer.step) | 1 | PETG | black | 0.2 |
 | [`MotorHousing-ButtonSpacer.step`](print/MotorHousing-ButtonSpacer.step) | 1 | PETG | black | 0.6 |
-| [`MotorHousing-ControllerLidStock.step`](print/MotorHousing-ControllerLidStock.step) | 1 | PETG | red | 14.8 |
-| [`MotorHousing-CtlCoverStock.step`](print/MotorHousing-CtlCoverStock.step) | 1 | PETG | red | 23.3 |
-| [`DrumAdapter-Star.step`](print/DrumAdapter-Star.step) | 1 | ABS | red | 8.4 |
-| [`MotorHousing-MotorSpacer.step`](print/MotorHousing-MotorSpacer.step) | 1 | ABS | any | 3.3 |
+| [`MotorHousing-ControllerLidStock.step`](print/MotorHousing-ControllerLidStock.step) | 1 | PETG | black | 14.8 |
+| [`MotorHousing-CtlCoverStock.step`](print/MotorHousing-CtlCoverStock.step) | 1 | PETG | black | 23.3 |
+| [`DrumAdapter-Star.step`](print/DrumAdapter-Star.step) | 1 | ABS | black | 8.4 |
+| [`MotorHousing-MotorSpacer.step`](print/MotorHousing-MotorSpacer.step) | 1 | ABS | black | 3.3 |
 | [`MotorHousing-MotorLidGasket.step`](print/MotorHousing-MotorLidGasket.step) | 1 | TPU 95A | black | 2.3 |
 | [`MotorHousing-CtlLidGasket.step`](print/MotorHousing-CtlLidGasket.step) | 1 | TPU 95A | black | 2.6 |
 | [`MotorHousing-ZkGasket.step`](print/MotorHousing-ZkGasket.step) | 1 | TPU 95A | black | 0.4 |
