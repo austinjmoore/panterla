@@ -51,6 +51,9 @@ take less. The mass is for all pieces at 100 % infill, so you need a little less
 
 ### ABS: about 1 hour, 12 g
 
+ABS is the better choice for these two parts. PETG works too if you do not want to buy a spool of ABS for 12 g, but it is not
+recommended.
+
 | Picture | Part | File | Pieces | Time, each | Mass, g |
 | --- | --- | --- | ---: | ---: | ---: |
 | <img src="../images/print/DrumAdapter-Star.png" width="110" alt="Drive star on the motor shaft"> | Drive star on the motor shaft | [DrumAdapter-Star.step](print/DrumAdapter-Star.step) | 1 | 48 min | 8.4 |

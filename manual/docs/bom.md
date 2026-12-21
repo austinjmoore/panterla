@@ -44,7 +44,7 @@ Shop links are plain links, not affiliate links: nobody earns from your purchase
 | 25 | <img src="../images/parts/epoxy-photo.jpg" width="110" alt="Epoxy glue, two-part" title="Seller photo, Amazon.de"> | Epoxy glue, two-part | UHU Plus Schnellfest, 24 ml (27 g) syringe, sets in 5 min; a few grams needed | 1 | €10.45 | |
 | | | **Filament, 1.75 mm** | | | | |
 | 26 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 705 g needed: one 1 kg spool. One colour for the whole machine, so one spool is enough; any colour works | 1 | ≈ €25 (1 kg) | |
-| 27 | <img src="../images/parts/petg-black.png" width="110" alt="ABS, black"> | ABS, black | 12 g needed | 1 | ≈ €20 (1 kg) | |
+| 27 | <img src="../images/parts/petg-black.png" width="110" alt="ABS, black"> | ABS, black | 12 g needed, for the drive star and the motor spacer. PETG works too, but ABS is recommended | 1 | ≈ €20 (1 kg) | |
 | 28 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
 | | | **Total, approx.** | | | **≈ €583** | |
 
