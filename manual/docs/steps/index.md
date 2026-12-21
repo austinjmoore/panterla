@@ -28,7 +28,7 @@ you go on.
 | **[3. Drive box](drive-box.md)** | | |
 | [3.1 Print the parts](drive-box.md#print) | 17 different parts, about 17 hours | draft |
 | [3.2 Melt in the threaded inserts](drive-box.md#inserts) | Seven M3 and two M4 inserts | draft |
-| [3.3 Mark and cut the bath wall](drive-box.md#wall) | One opening of 37 x 17 mm and two 5 mm holes | draft |
+| [3.3 Mark and cut the bath wall](drive-box.md#wall) | Test fit with the tank, one opening of 37 x 17 mm, two 5 mm holes | draft |
 | [3.4 Glue the pump leg under the box](drive-box.md#leg) | Epoxy, let it harden completely | draft |
 | [3.5 Put on the pump](drive-box.md#pump) | TPU holder, two screws and nuts, cable into the box | draft |
 | [3.6 Put in the power jack and the button](drive-box.md#jack) | From outside, each with its spacer | draft |

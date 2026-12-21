@@ -76,18 +76,45 @@ hold the box.
 </figure>
 
 **You need:** the empty box with its inserts, `MotorHousing-MountWedge`, a ruler, a marker, a 5 mm drill, a jigsaw or a rotary tool, a file and
-safety glasses.
+safety glasses. For the test fit also the motor, `MotorHousing-MotorSpacer`, two M3x8 screws, `DrumAdapter-Star`, `DrumAdapter-StarSocket` and
+the tank.
+
+**Place the box**
 
 1. Lay the wedge on the back of the box, over the two brass inserts, with its thicker edge up. It makes up for the slope of the bath wall.
 2. Hold the box without lids against the end wall from inside and push it to the right **until it touches the heater frame**. The top
    edge of the higher part, where the motor goes, is **12.5 mm below the top edge of the bath**.
 3. Check that the box is level: its top edge runs parallel to the top edge of the bath.
-4. Reach into the box and mark the two large round holes on the wall through its back. Draw along the top edge of the box too.
-5. Take the box away and draw a rectangle of **37 x 17 mm** around the two circles. The jack and the button go through it together with
+
+**Test fit with the tank**
+
+The motor shaft must point exactly at the middle of the tank. Check it now: after cutting you cannot move the box any more.
+
+<figure markdown="span">
+  ![Left: star on the motor in the box. Right: orange socket in the end of the tank. A red line runs through both](../images/steps/test-fit.png){ width="680" }
+  <figcaption>The same parts from two sides. Left: the star on the motor. Right: the socket in the tank. The red line is their common axis</figcaption>
+</figure>
+
+1. Put the motor into the box for the test: spacer on its front, two M3x8 screws from the front, star on the shaft. Nothing is
+   connected yet.
+2. Press the socket `DrumAdapter-StarSocket` onto the four pegs in the end of the tank.
+3. Hold the box in its place on the wall, with the wedge behind it. Put the tank on the rollers so that the star goes into the socket.
+4. Turn the tank slowly by hand, one full turn. The star must sit in the **middle of the socket**, and the tank must lie on all its tyres
+   the whole time.
+5. If the star presses to one side or lifts the tank, move the box a little until it sits in the middle. This is more important than
+   the 12.5 mm and than touching the frame.
+
+**Mark and cut**
+
+1. Keep the box where it fitted. Reach into it and mark the two large round holes on the wall through its back. Draw along
+   the top edge and the right edge of the box too. If the motor is in the way, take it out while somebody holds the box.
+2. Take the box away and draw a rectangle of **37 x 17 mm** around the two circles. The jack and the button go through it together with
    their spacers.
-6. Mark the two screw holes from the drawing below. Check with the wedge: its two holes must lie on your marks.
-7. Drill the two screw holes with the 5 mm drill.
-8. Drill a hole in each corner of the rectangle, inside the line, then cut from hole to hole and file the edges smooth.
+3. Mark the two screw holes from the drawing below. If you moved the box in the test fit, move these marks by the same amount. The wedge shows
+   the distance between the two holes.
+4. Drill the two screw holes with the 5 mm drill.
+5. Drill a hole in each corner of the rectangle, inside the line, then cut from hole to hole and file the edges smooth.
+6. Take the star and the motor out of the box again. They go in for good at the end of this chapter.
 
 <figure markdown="span">
   ![Rectangular opening and two screw holes with their distances from the top edge and the heater frame](../images/steps/end-wall-holes.png){ width="600" }
