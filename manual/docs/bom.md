@@ -1,6 +1,6 @@
 # What to buy and print
 
-**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €449 for the machine, €538 with the supplementary materials. Prices are approximate, December 2026, without shipping.
+**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €448 for the machine, €537 with the supplementary materials. Prices are approximate, December 2026, without shipping.
 
 **Printing:** about 37 hours of printer time for all 37 printed pieces (OrcaSlicer estimate, 0.2 mm layers, one piece per plate; small pieces printed together take less).
 
@@ -40,7 +40,7 @@ Shop links are plain links, not affiliate links: nobody earns from your purchase
 | 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x50, socket head"> | Screw M3x50, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 | €8.99 (M3 kit, M3x30 to M3x50 with nuts and washers) | [Amazon.de, M3 kit](https://www.amazon.de/dp/B0FRFNZV3Y) |
 | 24 | <img src="../images/parts/insert-photo.jpg" width="110" alt="Heat-set insert kit" title="Seller photo, Amazon.de"> | Heat-set insert M3 | Brass, M3 x 6 x Ø4.2 from the kit, melted into the Ø3.7 x 7 mm holes | 7 | €14.92 (kit, M2 to M5) | [Amazon.de, insert kit](https://www.amazon.de/dp/B0C654R892) |
 | 25 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 | in the insert kit | [Amazon.de, insert kit](https://www.amazon.de/dp/B0C654R892) |
-| 26 | <img src="../images/parts/epoxy-photo.jpg" width="110" alt="Epoxy glue, two-part" title="Seller photo, Amazon.de"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | ≈ €10 | |
+| 26 | <img src="../images/parts/epoxy-photo.jpg" width="110" alt="Epoxy glue, two-part" title="Seller photo, Amazon.de"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | €10.45 | |
 | | | **Filament, 1.75 mm** | | | | |
 | 27 | <img src="../images/parts/petg-black.png" width="110" alt="PETG, black"> | PETG, black | 667 g needed: one 1 kg spool | 1 | ≈ €25 (1 kg) | |
 | 28 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
