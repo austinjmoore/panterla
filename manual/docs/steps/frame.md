@@ -16,12 +16,16 @@ heater frame: it shows in one short print whether your sous vide stick fits, bef
 | Sous vide stick, sleeve at most Ø60 mm | 1 | [Parts](../bom.md) |
 | Bottle, 600 ml, for a test fit | 1 | [Parts](../bom.md) |
 | Bath: plastic box | 1 | [Parts](../bom.md) |
+| End spacer, printed in PETG | 1 | [StorageBox-LeftClampSpacer.step](../print/StorageBox-LeftClampSpacer.step) |
+| Screw M4x16, countersunk | 5 | [Parts](../bom.md) |
+| Nut M4 with lock washer | 5 | [Parts](../bom.md) |
 | PETG filament, 1.75 mm, for the pins | about 1 m | left over from the spool |
 | Turbo (jet flame) lighter | 1 | tool |
 | Flat metal object to press with, for example the side of a spanner | 1 | tool |
 | Flush cutters | 1 | tool |
 | Ruler, marker | 1 | tools |
 | Drill with a 5 mm bit | 1 | tool |
+| Hex key 2.5 mm, 7 mm spanner | 1 | tools |
 
 ## 1.1 Print the heater frame { #print }
 
@@ -126,3 +130,19 @@ The frame does not stand on the bottom of the bath: it hangs on the walls. Use t
 2. Remove the burrs and the chips.
 
 **Check:** put the frame back in its place: all five holes line up with the holes in the frame.
+
+## 1.7 Screw the frame to the bath { #screw }
+
+<figure markdown="span">
+  ![The frame screwed into the bath](../images/steps/frame-in-bath.png){ width="560" }
+  <figcaption>The frame in the bath; the other holes in the box are made in later chapters</figcaption>
+</figure>
+
+1. Put the frame back into the box and push the five M4x16 screws through it **from the inside**; the heads sit in the recesses of
+   the frame.
+2. At the left end, opposite the heater frame, put the thin printed spacer on the screw, between the frame and the wall.
+3. On the outside, put a lock washer and a nut on each screw. Do them all up by hand first, then tighten them.
+
+The holes need no seal: they are above the water.
+
+**Check:** the frame sits firmly on the rear wall and does not move, and no screw head sticks out into the bottle openings.
