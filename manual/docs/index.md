@@ -63,10 +63,10 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 ## How to use this manual
 
 1. Read [Before you start](start.md): tools, skills and time.
-1. Buy the parts: [Parts](bom.md).
-2. Print the plastic parts: [3D printing](printing.md).
-3. Follow the chapters in order: [Assembly](steps/index.md).
-4. Built from an older version? [Revisions](revisions.md) says what to print again.
+2. Buy the parts: [Parts](bom.md).
+3. Print the plastic parts: [3D printing](printing.md).
+4. Follow the chapters in order: [Assembly](steps/index.md).
+5. Built from an older version? [Revisions](revisions.md) says what to print again.
 
 ## License
 

@@ -35,7 +35,7 @@ You also need:
 You do not need electronics skills. If you can do the following, you can build PanterLA:
 
 - **Print** PETG, ABS and TPU and take the parts off the bed cleanly.
-- **Drill and cut plastic:** five holes and one rectangular opening in the wall of the bath.
+- **Drill and cut plastic:** about a dozen 5 mm holes and one rectangular opening in the wall of the bath.
 - **Set heat-set inserts** with a soldering iron. If you have never done it, practise on a spare print first.
 - **Strip wires and crimp ferrules.** There is no soldering of wires: they go into lever connectors and screw terminals.
 
