@@ -4,7 +4,8 @@
     Written from the CAD model; not yet checked on a real build.
 
 The drive box hangs on the end wall of the bath, at the heater end. It holds the motor, the controller, the fan, the pump button and
-the power jack.
+the power jack. First you use the empty box to mark the openings in the bath wall. Then you put everything into the box on the table,
+and only in [chapter 4](mount.md) you screw the finished box to the bath.
 
 ## 3.1 Print the parts { #print }
 
@@ -64,32 +65,157 @@ Do this first, while the box is empty: later the screws of the lids and the box 
 
 **Check:** turn a screw into every insert by hand. It goes in easily and straight, and the insert does not turn with it.
 
-## 3.3 Put in the motor { #motor }
+## 3.3 Mark and cut the bath wall { #wall }
+
+The box sits inside the bath. The power jack and the pump button look out through one rectangular opening in the wall, and two screws
+hold the box.
+
+<figure markdown="span">
+  ![Back wall of the drive box against the end wall of the bath, 12.5 mm below the top edge](../images/steps/end-wall-mark.png){ width="600" }
+  <figcaption>The end wall at the heater end, seen from inside the bath. Only the back wall of the box is drawn</figcaption>
+</figure>
+
+**You need:** the empty box with its inserts, `MotorHousing-MountWedge`, a ruler, a marker, a 5 mm drill, a jigsaw or a rotary tool, a file and
+safety glasses.
+
+1. Lay the wedge on the back of the box, over the two brass inserts, with its thicker edge up. It makes up for the slope of the bath wall.
+2. Hold the box without lids against the end wall from inside. The top edge of the higher part, where the motor goes, is
+   **12.5 mm below the top edge of the bath**, and the box is about 13 mm from the front wall, the one with the rollers.
+3. Check that the box is level: its top edge runs parallel to the top edge of the bath.
+4. Reach into the box and mark the two large round holes on the wall through its back. Draw along the top edge of the box too.
+5. Take the box away and draw a rectangle of **37 x 17 mm** around the two circles. The jack and the button go through it together with
+   their spacers.
+6. Mark the two screw holes from the drawing below. Check with the wedge: its two holes must lie on your marks.
+7. Drill the two screw holes with the 5 mm drill.
+8. Drill a hole in each corner of the rectangle, inside the line, then cut from hole to hole and file the edges smooth.
+
+<figure markdown="span">
+  ![Rectangular opening and two screw holes with their distances from the top edge and the front wall](../images/steps/end-wall-holes.png){ width="600" }
+  <figcaption>Distances in mm from the top edge of the bath and from the front wall, measured at the top. The hole on the far right is already there: it holds the frame</figcaption>
+</figure>
+
+
+**Check:** both spacers, `MotorHousing-JackSpacer` and `MotorHousing-ButtonSpacer`, fit through the opening side by side. With the box held in
+place, you see the two round holes completely, and the brass inserts sit behind the screw holes.
+
+## 3.4 Put in the power jack and the button { #jack }
+
+From here on you work on the table. This is where everything goes:
+
+<figure markdown="span">
+  ![Drive box from above with numbers on the parts](../images/steps/drive-inside.png){ width="600" }
+  <figcaption>The box from above: 1 pump button, 2 power jack, 3 lever connectors, 4 fan, 5 motor, 6 bay for the controller</figcaption>
+</figure>
+
+1. Push the 4 mm spacer onto the power jack and the 9 mm spacer onto the button, up to the flange.
+2. Put both into the back wall **from outside**, wires first: the jack into the smaller hole near the middle, the button into the
+   larger one.
+3. Slide the nuts over the wires inside the box and tighten them. The spacers stay outside, between the flange and the wall.
+
+**Check:** neither of them turns when you press the button or push the plug in.
+
+## 3.5 Connect the power { #power }
+
+!!! warning "Power supply unplugged"
+    Leave the power supply unplugged while you connect the wires.
+
+The connectors with levers (WAGO) sit in the pockets along the back wall. Strip each wire 11 mm, lift the lever, push the wire in up to
+the stop and close the lever. No ferrules here, one wire per opening.
+
+| Connector | Wires |
+| --- | --- |
+| Plus, 3 ways | Jack plus, button first wire, red wire to the controller |
+| Minus, 3 ways | Jack minus, black wire to the controller, later the pump minus |
+| Pump, 2 ways | Button second wire, later the pump plus |
+
+1. Cut one red and one black wire (0.75 mm²), long enough to go through the opening in the middle wall and out of the controller bay.
+2. Connect the wires as in the table and push the connectors into their pockets, levers where you can reach them.
+
+**Check:** pull every wire lightly. None comes out, and no bare copper is visible.
+
+## 3.6 Put in the fan { #fan }
+
+1. Cut the plug off the fan cable.
+2. Stand the fan inside the box against the short end wall with the slots, so that it blows **into the box**. The arrow on its frame
+   shows the direction.
+3. Screw it on **from outside** with its own two screws, through the two holes in the wall into the upper holes of the fan.
+4. Lead its cable through the opening in the middle wall into the controller bay.
+
+**Check:** the fan turns freely, and no wire touches the blades.
+
+## 3.7 Connect the controller and close its lid { #controller }
+
+<figure markdown="span">
+  ![Controller, thin gasket, controller lid and lid gasket above the drive box](../images/steps/controller-lid.png){ width="560" }
+  <figcaption>From the top: controller, its thin gasket, the controller lid, the lid gasket, the box</figcaption>
+</figure>
+
+**You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, `-CtlLidGasket`, `-CtlCoverStock`, two M3x8 screws, one M3x50 screw,
+two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
+
+1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
+2. Crimp the **red wire and the yellow fan wire** into one twin ferrule, and the **black wire and the black fan wire** into another.
+   The fan wire is thin: fold its stripped end double first. The blue and the green fan wires stay unconnected; insulate their ends.
+3. Screw the red pair into **DC+** and the black pair into **DC-** of the controller.
+4. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
+   black to **A+**, blue to **A-**, green to **B+**, red to **B-**. If the cable ends in a plug, cut it off.
+5. Test it now, while everything is open: compare plus and minus once more, then plug in the power supply. The controller lights up, the fan
+   runs, and the motor turns when you start it. Unplug the power supply again.
+6. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
+7. Tighten the two M3x8 screws and press a plug onto each screw head.
+8. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
+   moves easily.
+
+**Check:** no wire is pinched under the lid, the gasket shows an even edge all around, and the cover opens and closes.
+
+## 3.8 Put in the motor { #motor }
 
 <model-viewer src="../../models/step-motor.glb" camera-controls touch-action="pan-y" shadow-intensity="0.6"
   alt="Motor housing with the stepper motor, the white spacer and two M3 screws"></model-viewer>
 
-**You need**
+**You need:** the motor that is already connected, `MotorHousing-MotorSpacer` (ABS), two M3x8 screws and a 2.5 mm hex key.
 
-| Part | Pieces | From |
-| --- | ---: | --- |
-| `MotorHousing-Box`, printed | 1 | [Print](../printing.md#files) |
-| `MotorHousing-MotorSpacer`, printed in ABS | 1 | [Print](../printing.md#files) |
-| Stepper motor NEMA 17, 30 mm (17HE12-1204S) | 1 | [Buy](../bom.md#buy) |
-| Screw M3x8, socket head | 2 | [Buy](../bom.md#buy) |
-| Hex key 2.5 mm | 1 | tool |
+1. Lay the spacer on the motor's front face so that its round opening sits over the raised ring of the motor.
+2. Turn the motor so that its cable points to the lower corner, away from the lid.
+3. Lower the motor with the spacer into the box from above. The open notches of the spacer slide over the two screw bosses inside the
+   front wall, and the shaft comes out through the front.
+4. From the front, put the two M3x8 screws through the holes and screw them into the motor. Do not overtighten: the spacer is thin.
+5. Lay the rest of the motor cable next to the motor, away from the fan.
 
-**Do**
+**Check:** the motor does not rock, the shaft turns freely by hand, and the screw heads do not stick out of the front.
 
-1. Lay the spacer on the motor's front face so that its round opening sits over the motor's centre boss.
-2. Turn the motor so that its cable connector points to the lower corner, away from the lid.
-3. Lower the motor with the spacer into the motor bay from above. The open notches of the spacer slide over the two screw bosses
-   on the inside of the front wall; the motor's centre boss goes into the round recess, and the shaft comes out through the front.
-4. From the front, put the two M3x8 screws through the counterbored holes and screw them into the motor. Tighten until the screw
-   heads sit in their counterbores; do not overtighten, the spacer is thin.
+## 3.9 Close the motor lid { #lid }
 
-**Check**
+<figure markdown="span">
+  ![Plugs, motor lid and gasket above the drive box](../images/steps/motor-lid.png){ width="560" }
+  <figcaption>The motor lid with its gasket and four plugs. The controller cover next to it is already screwed on</figcaption>
+</figure>
 
-- The motor sits flat against the spacer and the spacer against the wall; it does not rock.
-- The shaft turns freely by hand and does not touch the housing.
-- The screw heads do not stick out of the front face.
+!!! note "The pump cable first"
+    The pump is connected inside this box. Lead its cable through the narrow slot in the back wall and connect it to the lever connectors
+    (minus to the 3-way, plus to the 2-way) before you close the lid.
+
+1. Lay the gasket on the edge of the box.
+2. Put the lid on. Its round cutout closes the opening above the motor shaft.
+3. Tighten the four M3x8 screws crosswise, a little at a time.
+4. Press a plug onto each screw head until it is level with the lid.
+
+**Check:** the lid lies flat, and the shaft still turns freely.
+
+## 3.10 Put on the star { #star }
+
+<figure markdown="span">
+  ![Star, orange guard ring and motor in a row](../images/steps/star.png){ width="520" }
+  <figcaption>The order on the shaft: star, TPU guard ring, motor. The box is not drawn</figcaption>
+</figure>
+
+The star turns the tank. The soft ring behind it keeps splashes away from the motor.
+
+1. Push the ring `DrumAdapter-StarGuard` onto the back of the star `DrumAdapter-Star`, narrow side first, up to the teeth. It holds by
+   friction.
+2. Turn the star so that the flat side of its hole matches the flat side of the motor shaft.
+3. Push the star straight onto the shaft. Support the motor from behind if you need force, and do not hit it.
+
+**Check:** the star does not slip on the shaft, and the ring does not rub on the box when you turn it.
+
+The drive box is finished. Next, [screw it to the bath](mount.md).

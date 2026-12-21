@@ -28,5 +28,13 @@ you go on.
 | **[3. Drive box](drive-box.md)** | | |
 | [3.1 Print the parts](drive-box.md#print) | 17 different parts, about 17 hours | draft |
 | [3.2 Melt in the threaded inserts](drive-box.md#inserts) | Seven M3 and two M4 inserts | draft |
-| [3.3 Put in the motor](drive-box.md#motor) | Stepper motor and spacer into the motor bay | draft |
-| **[4. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
+| [3.3 Mark and cut the bath wall](drive-box.md#wall) | One opening of 37 x 17 mm and two 5 mm holes | draft |
+| [3.4 Put in the power jack and the button](drive-box.md#jack) | From outside, each with its spacer | draft |
+| [3.5 Connect the power](drive-box.md#power) | Three lever connectors | draft |
+| [3.6 Put in the fan](drive-box.md#fan) | Screwed on from outside | draft |
+| [3.7 Connect the controller and close its lid](drive-box.md#controller) | Power, fan and motor to the controller, test, lid and cover | draft |
+| [3.8 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
+| [3.9 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
+| [3.10 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
+| **[4. Drive box on the bath](mount.md)** | Two screws from outside | draft |
+| **[5. Wiring overview](wiring.md)** | All connections in one table, to check them | draft |
