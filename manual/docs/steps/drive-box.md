@@ -135,7 +135,7 @@ place, you see the two round holes completely, and the brass inserts sit behind 
   <figcaption>The box stands upside down. The rib on the leg goes into the long groove in the bottom of the box</figcaption>
 </figure>
 
-**You need:** the empty box, `PumpHolder-Hanger`, [two-part epoxy](../bom.md), fine sandpaper and some tape.
+**You need:** the empty box, `PumpHolder-Hanger`, [two-part epoxy](../bom.md), disposable gloves, fine sandpaper and some tape.
 
 1. Turn the box upside down. Put the leg on without glue first: its rib drops into the groove, and the upright plate stands on the
    side of the back wall, the one with the round holes.
@@ -202,6 +202,8 @@ Now the parts inside the box. This is where everything goes:
 The connectors with levers (WAGO) sit in the pockets along the back wall. Strip each wire 11 mm, lift the lever, push the wire in up to
 the stop and close the lever. No ferrules here, one wire per opening.
 
+**You need:** the three lever connectors, red and black wire 0.75 mm², a wire stripper and cutters.
+
 | Connector | Wires |
 | --- | --- |
 | Plus, 3 ways | Jack plus, button first wire, red wire to the controller |
@@ -221,7 +223,7 @@ the stop and close the lever. No ferrules here, one wire per opening.
 </figure>
 
 **You need:** the fan with everything from its box (two fan screws and the adaptor cable that ends in **bare wires**; Noctua calls it
-OmniJoin), two twin ferrules for 2 x 0.75 mm² and crimp pliers.
+OmniJoin), two twin ferrules for 2 x 0.75 mm², a wire stripper and crimp pliers.
 
 **Screw in the fan**
 
@@ -253,7 +255,7 @@ controller, and no wire comes out when you pull on it.
 
 Everything stays **open** in this step. The lids go on only after the test in [step 3.10](#test).
 
-**You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, the motor, ferrules and crimp pliers.
+**You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, the motor, ferrules, a wire stripper and crimp pliers.
 
 1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
 2. Lay the lid with the controller next to the box. Do not screw it on yet.

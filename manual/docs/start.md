@@ -22,11 +22,12 @@ You also need:
 | Soldering iron with a conical tip, about 240 °C | [3.2](steps/drive-box.md#inserts), heat-set inserts only |
 | Turbo (jet flame) lighter and a flat metal object, such as the side of a spanner | [1.4](steps/frame.md#join), filament rivets |
 | Flush cutters | [1.4](steps/frame.md#join) |
-| Wire stripper | [3.7](steps/drive-box.md#power), [3.8](steps/drive-box.md#fan) |
+| Wire stripper | [3.7](steps/drive-box.md#power), [3.8](steps/drive-box.md#fan), [3.9](steps/drive-box.md#controller) |
 | Crimp pliers for wire end ferrules, 0.75 mm² | [3.8](steps/drive-box.md#fan), [3.9](steps/drive-box.md#controller) |
 | Hex key 2.5 mm, 7 mm spanner | most steps |
 | Ruler, set square, marker, tape | [1.5](steps/frame.md#mark), [2.3](steps/rollers.md#brackets), [3.3](steps/drive-box.md#wall), [3.4](steps/drive-box.md#leg) |
 | Fine sandpaper | [3.4](steps/drive-box.md#leg) |
+| Disposable gloves | [3.4](steps/drive-box.md#leg), epoxy |
 | Safety glasses | drilling and cutting |
 | Multimeter (optional) | [3.10](steps/drive-box.md#test), a short circuit check before the first power-on |
 
