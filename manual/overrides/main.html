@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page.parent and page.parent.title == "Assembly" %}
+    <nav class="nl-steps" aria-label="Assembly chapters">
+      <div class="nl-steps__chapters">
+        {% for p in page.parent.children %}
+          <a href="{{ p.url | url }}"{% if p == page %} class="nl-active" aria-current="page"{% endif %}>{{ p.title }}</a>
+        {% endfor %}
+      </div>
+      <label class="nl-steps__step" hidden>Step <select aria-label="Step on this page"></select></label>
+    </nav>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

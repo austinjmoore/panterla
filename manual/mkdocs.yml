@@ -5,12 +5,15 @@ edit_uri: ""
 copyright: 'Revision 3, 2026-12-21, <a href="https://sasha-nordiclab.github.io/panterla/revisions/">what changed</a>.<br>Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells PanterLA machines, kits and parts.'
 theme:
   name: material
+  custom_dir: overrides
   logo: images/logo.svg
   favicon: images/logo.svg
   font: false
   features:
     - navigation.tabs
     - navigation.footer
+    - navigation.tabs.sticky
+    - navigation.top
     - content.code.copy
   palette:
     - scheme: default
@@ -35,4 +38,6 @@ markdown_extensions:
   - md_in_html
   - tables
 extra_css:
-  - theme.css?v=fd125c95c4
+  - theme.css?v=85db904e11
+extra_javascript:
+  - js/steps.js?v=2613156cea
