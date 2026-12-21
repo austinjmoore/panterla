@@ -14,5 +14,7 @@ you go on.
 | **[1. Frame](frame.md)** | | |
 | [1.1 Print the heater frame](frame.md#print) | One part, about 2.5 hours | draft |
 | [1.2 Test-fit the heater](frame.md#fit) | Check that your sous vide stick goes into the frame | draft |
+| [1.3 Print the bottle frames](frame.md#bottles) | Three parts, about 8.5 hours | draft |
+| [1.4 Join the four frames](frame.md#join) | 20 pins made of filament | draft |
 | **[2. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
 | **[3. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
