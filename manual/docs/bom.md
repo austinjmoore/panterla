@@ -32,8 +32,8 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Nut M4 with lock washer"> | Nut M4 with lock washer | Plain hex nut with a lock washer (spring washer) under it, stainless | 11 | in the M4 kit | [Amazon.de, M4 kit](https://www.amazon.de/dp/B0CR9SG6WK) |
 | 22 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 | €10.88 (M3 kit, M3x4 to M3x20 with nuts and washers) | [Amazon.de, M3 kit](https://www.amazon.de/dp/B0DZWR53CD) |
 | 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x50, socket head"> | Screw M3x50, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 | €8.99 (M3 kit, M3x30 to M3x50 with nuts and washers) | [Amazon.de, M3 kit](https://www.amazon.de/dp/B0FRFNZV3Y) |
-| 24 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 | ≈ €13 (one kit for M3 and M4) | |
-| 25 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 | in the M3 kit | |
+| 24 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 | €14.92 (kit, M2 to M5) | [Amazon.de, insert kit](https://www.amazon.de/dp/B0C654R892) |
+| 25 | <img src="../images/parts/insert-m4.png" width="110" alt="Heat-set insert M4"> | Heat-set insert M4 | Brass, Ø5.2 x 4 mm | 2 | in the insert kit | [Amazon.de, insert kit](https://www.amazon.de/dp/B0C654R892) |
 | 26 | <img src="../images/parts/seal.png" width="110" alt="Bonded seal (USIT ring)"> | Bonded seal (USIT ring) | 4.6 x 9 x 1 mm, steel ring with NBR or FKM lip; seals the bolts through the bath wall | 9 | ≈ €9 | |
 | 27 | <img src="../images/parts/epoxy.png" width="110" alt="Epoxy glue, two-part"> | Epoxy glue, two-part | For example UHU plus endfest; a few grams | 1 | ≈ €10 | |
 | | | **Filament, 1.75 mm** | | | | |
@@ -41,7 +41,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €615** | |
+| | | **Total, approx.** | | | **≈ €617** | |
 
 ## Print
 
