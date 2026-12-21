@@ -57,8 +57,8 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
 ## 6.2 Get ready { #ready }
 
 !!! warning "Water level: just over the steel rods"
-    The right level covers the two steel rods of the rollers by **at most 1 cm**, about 1 cm above the rods with the tank,
-    the bottles and the stick in the bath. It must also reach the **MIN** mark of the sous vide stick.
+    The water covers the two steel rods of the rollers, by **at most 1 cm**, measured with the tank, the bottles and the stick
+    in the bath. It must also reach the **MIN** mark of the sous vide stick.
 
     - **Not much higher.** The tank floats up, its tyres lose grip and the star slips out of the socket. The water also climbs
       towards the drive box and spills over the edge when you lay the tank back in.
