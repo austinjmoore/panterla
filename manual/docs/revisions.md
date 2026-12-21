@@ -5,6 +5,6 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
-| 3 | 2026-12-21 | Review of the whole manual: the parts list shows the M3x50 hinge screw (the picture still showed M3x55), the hinged controller cover is called the same everywhere, the finale says where to store the machine. This page. | Nothing |
+| 3 | 2026-12-21 | Review of the whole manual: the parts list shows the M3x50 hinge screw (the picture still showed M3x55), the hinged controller cover is called the same everywhere, the finale says where to store the machine. This page, and the revision at the bottom of every page. | Nothing |
 | 2 | 2026-12-21 | **Assembly** chapters 1 to 5 written: frame, rollers, drive box, drive box on the bath, finale. **Colours** page with a 3D model. The wiring is tested before any lid of the drive box is closed (step 3.10); the hinged cover has its own step (3.12). The drive box hangs against the heater frame and is test-fitted with the tank before the bath wall is cut. Screws: M4x10 for the drive box and the pump holder, M3x50 for the hinge. Every part is printed with 100 % infill. | If you printed the **controller lid** (`MotorHousing-ControllerLidStock`) or the **hinged controller cover** (`MotorHousing-CtlCoverStock`) before this revision, print them again: their corner at the print bed changed so that they meet. The drive box and the lid gasket stay usable. |
 | 1 | 2026-12-20 | First public version: Overview, Parts, 3D printing. | |
