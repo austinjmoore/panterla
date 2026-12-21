@@ -10,8 +10,8 @@
 
 | Part | Pieces | From |
 | --- | ---: | --- |
-| `MotorHousing-Box`, printed | 1 | [Print](../bom.md#print) |
-| `MotorHousing-MotorSpacer`, printed in ABS | 1 | [Print](../bom.md#print) |
+| `MotorHousing-Box`, printed | 1 | [Print](../printing.md#files) |
+| `MotorHousing-MotorSpacer`, printed in ABS | 1 | [Print](../printing.md#files) |
 | Stepper motor NEMA 17, 30 mm (17HE12-1204S) | 1 | [Buy](../bom.md#buy) |
 | Screw M3x8, socket head | 2 | [Buy](../bom.md#buy) |
 | Hex key 2.5 mm | 1 | tool |

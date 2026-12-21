@@ -1,8 +1,8 @@
-# What to buy and print
+# What to buy
 
 **Budget:** about €583 for all parts and filament; about €672 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €423 for the machine, €512 with the supplementary materials. Prices are approximate, December 2026, without shipping.
 
-**Printing:** about 37 hours of printer time for all 37 printed pieces (OrcaSlicer estimate, 0.2 mm layers, one piece per plate; small pieces printed together take less).
+**Printed parts:** the files, settings and print times are on the [3D printing](printing.md) page.
 
 Shop links are plain links, not affiliate links: nobody earns from your purchase.
 
@@ -56,32 +56,3 @@ Not in the total.
 | ---: | --- | --- | --- | ---: | ---: | --- |
 | 1 | <img src="../images/parts/dichtol-photo.jpg" width="110" alt="Sealer" title="Maker photo, Amazon.de"> | Sealer | DIAMANT dichtol WFT #1532, thin penetrating sealer for fine cracks and pores; makes printed parts watertight | 1 l | €59.99 | [Amazon.de](https://www.amazon.de/dp/B09XBPHTTM) |
 | 2 | <img src="../images/parts/allen-keys-photo.jpg" width="110" alt="Allen key set" title="Maker photo, Amazon.de"> | Allen key set | Wera 950 SPKL/9 SM N (05073593001), 1.5 to 10 mm; 2.5 mm for M4 countersunk, 2.5 mm for M3 socket heads | 1 set | €28.80 | [Amazon.de](https://www.amazon.de/dp/B009ODV0OE) |
-
-### Print
-
-| File | Pieces | Material | Colour | Mass, g (100 % infill, all pieces) |
-| --- | ---: | --- | --- | ---: |
-| [`BottleFrame-LeftBody.step`](print/BottleFrame-LeftBody.step) | 1 | PETG | black | 88.5 |
-| [`BottleFrame-Body.step`](print/BottleFrame-Body.step) | 2 | PETG | black | 181.4 |
-| [`BottleFrame-HeaterBody.step`](print/BottleFrame-HeaterBody.step) | 1 | PETG | black | 85.5 |
-| [`StorageBox-LeftClampSpacer.step`](print/StorageBox-LeftClampSpacer.step) | 1 | PETG | black | 0.3 |
-| [`MotorHousing-Box.step`](print/MotorHousing-Box.step) | 1 | PETG | black | 173.3 |
-| [`MotorHousing-MotorLid.step`](print/MotorHousing-MotorLid.step) | 1 | PETG | black | 23.6 |
-| [`MotorHousing-MountWedge.step`](print/MotorHousing-MountWedge.step) | 1 | PETG | black | 1.8 |
-| [`PumpHolder-Hanger.step`](print/PumpHolder-Hanger.step) | 1 | PETG | black | 32.2 |
-| [`RodSupport-Bracket10.step`](print/RodSupport-Bracket10.step) | 2 | PETG | black | 79.8 |
-| [`MotorHousing-JackSpacer.step`](print/MotorHousing-JackSpacer.step) | 1 | PETG | black | 0.2 |
-| [`MotorHousing-ButtonSpacer.step`](print/MotorHousing-ButtonSpacer.step) | 1 | PETG | black | 0.6 |
-| [`MotorHousing-ControllerLidStock.step`](print/MotorHousing-ControllerLidStock.step) | 1 | PETG | black | 14.8 |
-| [`MotorHousing-CtlCoverStock.step`](print/MotorHousing-CtlCoverStock.step) | 1 | PETG | black | 23.3 |
-| [`DrumAdapter-Star.step`](print/DrumAdapter-Star.step) | 1 | ABS | black | 8.4 |
-| [`MotorHousing-MotorSpacer.step`](print/MotorHousing-MotorSpacer.step) | 1 | ABS | black | 3.3 |
-| [`MotorHousing-MotorLidGasket.step`](print/MotorHousing-MotorLidGasket.step) | 1 | TPU 95A | black | 2.3 |
-| [`MotorHousing-CtlLidGasket.step`](print/MotorHousing-CtlLidGasket.step) | 1 | TPU 95A | black | 2.6 |
-| [`MotorHousing-ZkGasket.step`](print/MotorHousing-ZkGasket.step) | 1 | TPU 95A | black | 0.4 |
-| [`ScrewPlug-FlushPlug.step`](print/ScrewPlug-FlushPlug.step) | 6 | TPU 95A | black | 0.6 |
-| [`DrumAdapter-StarGuard.step`](print/DrumAdapter-StarGuard.step) | 1 | TPU 95A | black | 3.6 |
-| [`DrumAdapter-StarSocket.step`](print/DrumAdapter-StarSocket.step) | 1 | TPU 95A | black | 21.6 |
-| [`PumpHolder-Holder.step`](print/PumpHolder-Holder.step) | 1 | TPU 95A | black | 15.7 |
-| [`RodSupport-Tyre10.step`](print/RodSupport-Tyre10.step) | 8 | TPU 95A | black | 54.4 |
-

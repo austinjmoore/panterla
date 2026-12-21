@@ -62,8 +62,9 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 
 ## How to use this manual
 
-1. Buy the parts and print the plastic parts: [Parts](bom.md).
-2. Follow the assembly steps in order. Each step shows the parts in 3D: drag to turn, scroll or pinch to zoom.
+1. Buy the parts: [Parts](bom.md).
+2. Print the plastic parts: [3D printing](printing.md).
+3. Follow the assembly steps in order. Each step shows the parts in 3D: drag to turn, scroll or pinch to zoom.
 
 ## Steps
 

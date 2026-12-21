@@ -4,6 +4,7 @@ Open-source automatic film developing machine: a stepper motor turns a JOBO tank
 
 - **Build manual:** https://sasha-nordiclab.github.io/panterla/
 - **Parts list:** `manual/docs/bom.md`
+- **Print files and settings:** `manual/docs/printing.md`
 - **Print files (STEP):** `manual/docs/print/`
 
 This repository is generated from the private development repository; changes made here directly are overwritten.
