@@ -1,6 +1,6 @@
-# Panterla
+# PanterLA
 
-Panterla is an automatic developing machine for film in a JOBO tank. A stepper motor turns the tank in a water bath that a sous vide
+PanterLA is an automatic developing machine for film in a JOBO tank. A stepper motor turns the tank in a water bath that a sous vide
 stick keeps at temperature; the chemistry is poured in and out by hand.
 
 !!! warning "Work in progress"
@@ -24,6 +24,6 @@ Copyright 2026 sasha-nordiclab. Everything in this repository (design files, 3D 
 
 - **Allowed:** build a machine for yourself, change the design, share your changes under the same license with credit to the author.
 - **Not allowed without permission:** selling machines, kits, printed parts or the files, or any other commercial use.
-  Only the author builds and sells Panterla. For a commercial license, open an issue or contact
+  Only the author builds and sells PanterLA. For a commercial license, open an issue or contact
   [sasha-nordiclab](https://github.com/sasha-nordiclab) on GitHub.
-- The name Panterla is not covered by this license.
+- The name PanterLA is not covered by this license.
