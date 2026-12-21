@@ -12,6 +12,7 @@ the chemistry in and out of the tank by hand; the machine keeps the temperature 
 - **Fast warm-up:** with the 1100 W sous vide stick the bath and the full bottles reach process temperature in about 15 minutes.
 - **Any process:** black and white, C-41, E-6, ECN-2 and any other film process.
 - **Any film that fits a JOBO 1500-series tank:** 35 mm, 120 and other formats on JOBO 1500 reels, tanks up to 5 reels long.
+- **Paper too:** colour and black and white prints up to A4 that fit in a JOBO 1500-series drum.
 
 ## What it is made of
 
