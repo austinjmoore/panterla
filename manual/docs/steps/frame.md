@@ -105,6 +105,10 @@ rivets between two bottle frames and 4 at the heater frame, 20 in all.
 
 ## 1.5 Mark the holes on the bath wall { #mark }
 
+!!! note "Dimensions are for reference"
+    They come from the CAD model. Baths and prints differ a little: hold the real parts in place and test that everything fits
+    **before you drill or cut**.
+
 <figure markdown="span">
   ![Frame against the rear wall of the bath, 40 mm below the top edge of the box, three holes to mark](../images/steps/mark-rear-wall.png){ width="640" }
   <figcaption>Inside of the bath, looking at the rear wall: 40 mm from the top edge of the box to the top of the frame</figcaption>

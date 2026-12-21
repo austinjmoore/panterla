@@ -44,6 +44,10 @@ All settings are on the [3D printing](../printing.md#how-to-print) page.
 
 ## 2.3 Mark the holes and screw on the brackets { #brackets }
 
+!!! note "Dimensions are for reference"
+    They come from the CAD model. Baths and prints differ a little: hold the real parts in place and test that everything fits
+    **before you drill or cut**.
+
 <figure markdown="span">
   ![Front wall of the bath from inside with the two brackets and their distances](../images/steps/mark-front-wall.png){ width="640" }
   <figcaption>Inside of the bath, looking at the front wall. The heater end is on the right</figcaption>

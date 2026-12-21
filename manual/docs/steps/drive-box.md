@@ -67,6 +67,10 @@ Do this first, while the box is empty: later the screws of the lids and the box 
 
 ## 3.3 Mark and cut the bath wall { #wall }
 
+!!! note "Dimensions are for reference"
+    They come from the CAD model. Baths and prints differ a little: hold the real parts in place and test that everything fits
+    **before you drill or cut**.
+
 The box sits inside the bath. The power jack and the pump button look out through one rectangular opening in the wall, and two screws
 hold the box.
 
