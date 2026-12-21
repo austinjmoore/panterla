@@ -18,7 +18,7 @@ theme:
       accent: custom
 nav:
   - Overview: index.md
-  - Parts and print files: bom.md
+  - Parts: bom.md
   - Assembly:
       - 1. Motor into the housing: steps/motor.md
       - Wiring: steps/wiring.md

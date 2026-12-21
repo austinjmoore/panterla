@@ -83,6 +83,10 @@
 }
 .md-typeset table:not([class]) td { border-top: 1px solid var(--nl-border); padding: 8px 5px; }
 .md-typeset table:not([class]) tr:hover { background: none; box-shadow: none; }
+/* Tables centred in the column; a numbered first column (right-aligned "#") stays narrow */
+.md-typeset .md-typeset__scrollwrap { text-align: center; }
+.md-typeset .md-typeset__table { text-align: left; }
+.md-typeset table:not([class]) th:first-child[style*="right"] { width: 1%; min-width: 0; white-space: nowrap; }
 
 /* Notes as NordicLab cards: thin border, accent bar on the left */
 .md-typeset .admonition, .md-typeset details {

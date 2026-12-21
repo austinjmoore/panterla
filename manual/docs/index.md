@@ -8,7 +8,7 @@ stick keeps at temperature; the chemistry is poured in and out by hand.
 
 ## How to use this manual
 
-1. Buy the parts and print the plastic parts: [Parts and print files](bom.md).
+1. Buy the parts and print the plastic parts: [Parts](bom.md).
 2. Follow the assembly steps in order. Each step shows the parts in 3D: drag to turn, scroll or pinch to zoom.
 
 ## Steps
