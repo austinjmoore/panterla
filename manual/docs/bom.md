@@ -1,8 +1,14 @@
 # What to buy and print
 
-Prices are approximate, December 2026, without shipping. Shop links are plain links, not affiliate links: nobody earns from your purchase.
+**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). Prices are approximate, December 2026, without shipping.
 
-## Buy
+**Printing:** about 37 hours of printer time for all 37 printed pieces (OrcaSlicer estimate, 0.2 mm layers, one piece per plate; small pieces printed together take less).
+
+Shop links are plain links, not affiliate links: nobody earns from your purchase.
+
+## Parts
+
+### Buy
 
 | # | Picture | Part | What exactly | Need | Price, approx. | Where |
 | ---: | --- | --- | --- | ---: | ---: | --- |
@@ -42,7 +48,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 30 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
 | | | **Total, approx.** | | | **≈ €608** | |
 
-## Supplementary materials
+### Supplementary materials
 
 Not in the total.
 
@@ -51,7 +57,7 @@ Not in the total.
 | 1 | <img src="../images/parts/dichtol-photo.jpg" width="110" alt="Sealer" title="Maker photo, Amazon.de"> | Sealer | DIAMANT dichtol WFT #1532, thin penetrating sealer for fine cracks and pores; makes printed parts watertight | 1 l | €59.99 | [Amazon.de](https://www.amazon.de/dp/B09XBPHTTM) |
 | 2 | <img src="../images/parts/allen-keys-photo.jpg" width="110" alt="Allen key set" title="Maker photo, Amazon.de"> | Allen key set | Wera 950 SPKL/9 SM N (05073593001), 1.5 to 10 mm; 2.5 mm for M4 countersunk, 2.5 mm for M3 socket heads | 1 set | €28.80 | [Amazon.de](https://www.amazon.de/dp/B009ODV0OE) |
 
-## Print
+### Print
 
 | File | Pieces | Material | Colour | Mass, g (100 % infill, all pieces) |
 | --- | ---: | --- | --- | ---: |
