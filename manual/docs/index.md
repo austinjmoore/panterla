@@ -1,5 +1,7 @@
 # PanterLA
 
+![PanterLA: the bath with the tank, the bottles and the drive box](images/overview/machine.jpg)
+
 ## What it is
 
 PanterLA is a home machine for developing film by rotation. A JOBO 1500-series tank lies in a water bath and a stepper motor
@@ -10,6 +12,18 @@ the chemistry in and out of the tank by hand; the machine keeps the temperature 
 - **Fast warm-up:** with the 1100 W sous vide stick the bath and the full bottles reach process temperature in about 15 minutes.
 - **Any process:** black and white, C-41, E-6, ECN-2 and any other film process.
 - **Any film that fits a JOBO 1500-series tank:** 35 mm, 120 and other formats on JOBO 1500 reels, tanks up to 5 reels long.
+
+## What it is made of
+
+![The machine, front view](images/overview/machine-side.jpg){ width="49%" } ![The machine taken apart](images/overview/machine-exploded.jpg){ width="49%" }
+
+- **Bath:** a plastic box with a lid holds the water, the sous vide stick and the circulation pump.
+- **Bottle frame:** printed frames stand on the bath floor and hold the six bottles and the heater.
+- **Rollers:** two steel rods with rubber tyres in printed supports carry the tank and let it turn.
+- **Drive box:** hangs on the bath wall; holds the motor, the controller, the pump button and the power jack, and turns the tank
+  through a printed star coupling.
+
+![The drive box](images/overview/drive.jpg){ width="49%" } ![The drive box taken apart](images/overview/drive-exploded.jpg){ width="49%" }
 
 !!! warning "Work in progress"
     The manual is being written. Steps marked *draft* have not yet been followed on a real build.
