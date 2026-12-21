@@ -2,7 +2,7 @@ site_name: PanterLA
 site_description: Open-source automatic film developing machine. Build manual, parts list and print files.
 repo_url: https://github.com/sasha-nordiclab/panterla
 edit_uri: ""
-copyright: 'Revision 4, 2026-12-22, <a href="https://sasha-nordiclab.github.io/panterla/revisions/">what changed</a>.<br>Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells PanterLA machines, kits and parts.'
+copyright: 'Revision 5, 2026-12-22, <a href="https://sasha-nordiclab.github.io/panterla/revisions/">what changed</a>.<br>Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells PanterLA machines, kits and parts.'
 theme:
   name: material
   custom_dir: overrides
@@ -31,6 +31,7 @@ nav:
       - 3. Drive box: steps/drive-box.md
       - 4. Drive box on the bath: steps/mount.md
       - 5. Voilà!: steps/done.md
+      - 6. Using it: steps/use.md
   - Revisions: revisions.md
 markdown_extensions:
   - admonition

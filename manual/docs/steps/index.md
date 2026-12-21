@@ -42,4 +42,9 @@ you go on.
 | [3.14 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
 | [3.15 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
 | **[4. Drive box on the bath](mount.md)** | Two screws from outside | draft |
-| **[5. Voilà!](done.md)** | Put in the heater, the bottles and the tank, fill the water, develop | draft |
+| **[5. Voilà!](done.md)** | Put in the heater, the bottles and the tank, fill the water | draft |
+| **[6. Using it](use.md)** | | |
+| [6.1 Set up the controller once](use.md#controller) | Switches for 8 microsteps, slowest start, 2 turns forward and back | draft |
+| [6.2 Get ready](use.md#ready) | Water, bottles, pump on, warm-up, film in the tank | draft |
+| [6.3 Develop](use.md#develop) | Pour in, turn, pour out, for every step of your process | draft |
+| [6.4 After the session](use.md#after) | Switch off, rinse, pack away | draft |

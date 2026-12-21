@@ -19,10 +19,7 @@ already passed its test in [step 3.10](drive-box.md#test).
 
 ## Now develop { #develop }
 
-Set the process temperature on the sous vide stick, let the bath and the bottles warm up, and develop your first film.
-
-When you are done, lift off the rods with the tank, put everything into the bath, close its lid and put the machine away
-until the next film.
+Set up the controller once and develop your first film: [6. Using it](use.md).
 
 <figure markdown="span">
   ![Your PanterLA, finished: tank on the rollers, six bottles, the sous vide stick and the drive box in one bath](../images/overview/machine-finished.jpg){ width="640" }
