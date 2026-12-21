@@ -18,3 +18,4 @@ Copyright 2026 sasha-nordiclab. Everything in this repository (design files, 3D 
   Only the author builds and sells Panterla. For a commercial license, open an issue or contact
   [sasha-nordiclab](https://github.com/sasha-nordiclab) on GitHub.
 - The name Panterla is not covered by this license.
+- Product photos of bought parts (`manual/docs/images/parts/*-photo.jpg`) belong to their shops and makers and are not covered by this license.
