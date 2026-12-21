@@ -68,7 +68,8 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
       and never top up above it.
     - Too high? Take water out before you switch anything on.
 
-1. Fill the bath with water to just over the steel rods, at most 1 cm above them, with the bottles standing in their frame. The
+1. Fill the bath with water to just over the steel rods, at most 1 cm above them and below the soft ring behind the star, with
+   the bottles standing in their frame. The
    water must reach the **MIN** mark of the sous vide stick.
 2. Fill the bottles with the chemistry for your process, each with the amount your tank needs for rotary processing.
 3. Plug in the power supply and switch on the **pump** with its button. It stays on for the whole session and keeps the water moving
