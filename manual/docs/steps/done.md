@@ -13,7 +13,8 @@ already passed its test in [step 3.10](drive-box.md#test).
 2. Stand the six bottles in the bottle frame.
 3. Lay the tank on the rollers so that the star of the drive box goes into the socket on the tank.
 4. Fill the bath with water to just over the steel rods, at most 1 cm above them; it must reach the **MIN** mark of the sous vide
-   stick. See the [water level](use.md#ready) rule.
+   stick. The water must never come near the motor shaft: see the
+   [water level](use.md#ready) rule.
 5. Plug in the power supply and start the motor: the tank turns evenly on the rollers and the water stays in the bath.
 
 **Check:** the tank turns without rubbing on the bottle frame, and no water drips anywhere outside the bath.

@@ -56,15 +56,17 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
 
 ## 6.2 Get ready { #ready }
 
-!!! warning "Water level: just over the steel rods"
-    The water covers the two steel rods of the rollers, by **at most 1 cm**, measured with the tank, the bottles and the stick
-    in the bath. It must also reach the **MIN** mark of the sous vide stick.
+!!! danger "Water level: never near the motor shaft"
+    The water line must **never come near the motor shaft**. The shaft passes through the wall of the drive box, and water that
+    reaches it runs along it into the motor.
 
-    - **Not much higher.** The tank floats up, its tyres lose grip and the star slips out of the socket. The water also climbs
-      towards the drive box and spills over the edge when you lay the tank back in.
-    - **Not lower than MIN.** The sous vide stick switches off or runs dry.
-    - Fill with everything in the bath: the tank and the bottles push the water up. Mark the right level on the inside of the bath
-      once, then fill to the mark every time. Top up between sessions, not above the mark.
+    - **Your mark is the soft ring behind the star** (`DrumAdapter-StarGuard`): the water stays **below its lower edge**, always.
+      The shaft is about 3 cm above that edge.
+    - In practice: the water covers the two steel rods of the rollers by **at most 1 cm**, measured with the tank, the bottles and
+      the stick in the bath, and it reaches the **MIN** mark of the sous vide stick.
+    - The level rises when you lay the tank in. Mark the right level on the inside of the bath once, fill to the mark every time,
+      and never top up above it.
+    - Too high? Take water out before you switch anything on.
 
 1. Fill the bath with water to just over the steel rods, at most 1 cm above them, with the bottles standing in their frame. The
    water must reach the **MIN** mark of the sous vide stick.
