@@ -76,7 +76,7 @@ hold the box.
 
 <figure markdown="span">
   ![Back wall of the drive box on the end wall of the bath, against the heater frame and 12.5 mm below the top edge](../images/steps/end-wall-mark.png){ width="600" }
-  <figcaption>The end wall at the heater end, seen from inside the bath, with the heater frame on the right. Only the back wall of the box is drawn</figcaption>
+  <figcaption>The end wall at the heater end, seen from inside the bath, with the heater frame on the right. Only the back wall of the box is drawn, the roller brackets and rods are left out</figcaption>
 </figure>
 
 **You need:** the empty box with its inserts, `MotorHousing-MountWedge`, a ruler, a marker, a 5 mm drill, a jigsaw or a rotary tool, a file and
