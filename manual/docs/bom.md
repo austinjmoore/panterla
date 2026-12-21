@@ -1,6 +1,6 @@
 # What to buy and print
 
-**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). Prices are approximate, December 2026, without shipping.
+**Budget:** about €608 for all parts and filament; about €697 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €449 for the machine, €538 with the supplementary materials. Prices are approximate, December 2026, without shipping.
 
 **Printing:** about 37 hours of printer time for all 37 printed pieces (OrcaSlicer estimate, 0.2 mm layers, one piece per plate; small pieces printed together take less).
 
