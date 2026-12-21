@@ -69,24 +69,30 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
     - Too high? Take water out before you switch anything on.
 
 1. Fill the bath with water to just over the steel rods, at most 1 cm above them and below the soft ring behind the star, with
-   the bottles standing in their frame. The
-   water must reach the **MIN** mark of the sous vide stick.
+   the bottles standing in their frame. The water must reach the **MIN** mark of the sous vide stick.
 2. Fill the bottles with the chemistry for your process, each with the amount your tank needs for rotary processing.
 3. Plug in the power supply and switch on the **pump** with its button. It stays on for the whole session and keeps the water moving
    around the bottles.
 4. Set the process temperature on the sous vide stick and switch it on. With the 1100 W stick the bath and the full bottles are ready
    in about 15 minutes.
 5. Meanwhile load the film onto the reels and into the tank in the dark, and close the tank.
+6. Press **CW** on the controller. From now on the star keeps turning, back and forth, until the end of the session.
 
-**Check:** the sous vide stick shows the process temperature, and the water flows around the bottles.
+**Check:** the sous vide stick shows the process temperature, the water flows around the bottles, and the star turns.
 
 ## 6.3 Develop { #develop }
+
+!!! tip "The motor never stops"
+    Leave the motor running for the whole session: you take the tank off and lay it back while the star turns. When the socket
+    meets the star, the motor may slip a few steps and click until the two catch each other. This is intended: the low current of the
+    motor and the slowest start and stop of [6.1](#controller) make it slip instead of pushing. Do not press RUN/STOP between the steps.
 
 Each step of your process is the same:
 
 1. **Pour in.** Stand the tank upright, open its lid and pour in the bottle of the next step. Close the lid.
-2. **Lay the tank on the rollers** so that the star goes into the socket, and press **CW**. Start your timer.
-3. **Pour out.** At the end of the step press **RUN/STOP**, lift the tank off, stand it upright, open the lid and pour the chemistry back
+2. **Lay the tank on the rollers**, socket towards the turning star, and push it gently against the star until they catch. Start your
+   timer.
+3. **Pour out.** At the end of the step lift the tank off the rollers, stand it upright, open the lid and pour the chemistry back
    into its bottle or into the waste, as your chemistry says.
 4. Go on with the next step.
 
@@ -95,7 +101,7 @@ as the instructions do for rotary processing.
 
 ## 6.4 After the session { #after }
 
-1. Switch off the sous vide stick and the pump, and unplug the power supply.
+1. Lift off the tank, press **RUN/STOP** on the controller, switch off the sous vide stick and the pump, and unplug the power supply.
 2. Rinse the tank, its lid and the reels, and leave them to dry.
 3. Lift off the rods with the tank, put everything into the bath, close its lid and put the machine away.
 

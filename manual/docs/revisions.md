@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 7 | 2026-12-22 | The motor runs for the whole session: the tank goes on and off the turning star, and the few slipped steps while they catch are intended. | Nothing |
 | 6 | 2026-12-22 | Water level rule: never near the motor shaft, always below the lower edge of the soft ring behind the star; in practice at most 1 cm over the steel rods, and at least the MIN mark of the sous vide stick. | Mark the level on the inside of your bath |
 | 5 | 2026-12-22 | New chapter **6. Using it**: controller switches and settings (forward and back, slowest start and stop), getting ready, the developing session and packing away. | If your controller still has its factory settings, set it up as in [6.1](steps/use.md#controller) |
 | 4 | 2026-12-22 | Assembly pages: a bar under the menu shows the chapter you are in and the step you are reading, and takes you to any other chapter, back to the contents or to another step. | Nothing |

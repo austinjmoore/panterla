@@ -46,5 +46,5 @@ you go on.
 | **[6. Using it](use.md)** | | |
 | [6.1 Set up the controller once](use.md#controller) | Switches for 8 microsteps, slowest start, 2 turns forward and back | draft |
 | [6.2 Get ready](use.md#ready) | Water, bottles, pump on, warm-up, film in the tank | draft |
-| [6.3 Develop](use.md#develop) | Pour in, turn, pour out, for every step of your process | draft |
+| [6.3 Develop](use.md#develop) | Pour in, lay the tank on the turning star, pour out; the motor never stops | draft |
 | [6.4 After the session](use.md#after) | Switch off, rinse, pack away | draft |
