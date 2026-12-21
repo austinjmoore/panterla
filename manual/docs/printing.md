@@ -1,7 +1,7 @@
 # 3D printing
 
-All printed parts of one machine: **37 pieces, about 38 hours** of printer time. The machine is made for a Bambu Lab A1
-with a 0.4 mm nozzle; almost any other printer that takes PETG, ABS and TPU will do. The largest part is 180 x 73 x 66 mm.
+All printed parts of one machine: **37 pieces, about 38 hours** of printer time. All of them were printed on a
+Bambu Lab A1 with a 0.4 mm nozzle; almost any other printer that takes PETG, ABS and TPU will do. The largest part is 180 x 73 x 66 mm.
 
 [Download all print files (ZIP)](PanterLA-print-files.zip)
 
