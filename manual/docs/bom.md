@@ -6,7 +6,7 @@
 
 Shop links are plain links, not affiliate links: nobody earns from your purchase.
 
-[Download the parts list as a file (CSV, opens in Excel)](PanterLA-BOM.csv)
+Download the parts list: [PDF to print](PanterLA-BOM.pdf), [CSV for Excel](PanterLA-BOM.csv)
 
 ## Parts
 
