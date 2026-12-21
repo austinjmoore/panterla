@@ -56,7 +56,18 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
 
 ## 6.2 Get ready { #ready }
 
-1. Fill the bath with water between the **MIN** and **MAX** marks of the sous vide stick, with the bottles standing in their frame.
+!!! warning "Water level: just over the steel rods"
+    The right level covers the two steel rods of the rollers by **at most 1 cm**, about 1 cm above the rods with the tank,
+    the bottles and the stick in the bath. It must also reach the **MIN** mark of the sous vide stick.
+
+    - **Not much higher.** The tank floats up, its tyres lose grip and the star slips out of the socket. The water also climbs
+      towards the drive box and spills over the edge when you lay the tank back in.
+    - **Not lower than MIN.** The sous vide stick switches off or runs dry.
+    - Fill with everything in the bath: the tank and the bottles push the water up. Mark the right level on the inside of the bath
+      once, then fill to the mark every time. Top up between sessions, not above the mark.
+
+1. Fill the bath with water to just over the steel rods, at most 1 cm above them, with the bottles standing in their frame. The
+   water must reach the **MIN** mark of the sous vide stick.
 2. Fill the bottles with the chemistry for your process, each with the amount your tank needs for rotary processing.
 3. Plug in the power supply and switch on the **pump** with its button. It stays on for the whole session and keeps the water moving
    around the bottles.
