@@ -24,5 +24,6 @@ you go on.
 | [2.2 Push the tyres onto the rods](rollers.md#tyres) | Four tyres on each rod | draft |
 | [2.3 Mark the holes and screw on the brackets](rollers.md#brackets) | Four M4 screws in the front wall | draft |
 | [2.4 Put in the rods](rollers.md#rods) | Down into the slots, then outwards | draft |
+| [2.5 Set the tyres to the tank](rollers.md#tank) | One tyre on each rod stops at the ring of the tank | draft |
 | **[3. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
 | **[4. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
