@@ -15,10 +15,12 @@ heater frame: it shows in one short print whether your sous vide stick fits, bef
 | Bottle frame, middle module, printed in PETG | 2 | [BottleFrame-Body.step](../print/BottleFrame-Body.step) |
 | Sous vide stick, sleeve at most Ø60 mm | 1 | [Parts](../bom.md) |
 | Bottle, 600 ml, for a test fit | 1 | [Parts](../bom.md) |
+| Bath: plastic box | 1 | [Parts](../bom.md) |
 | PETG filament, 1.75 mm, for the pins | about 1 m | left over from the spool |
 | Turbo (jet flame) lighter | 1 | tool |
 | Flat metal object to press with, for example the side of a spanner | 1 | tool |
 | Flush cutters | 1 | tool |
+| Ruler, thin marker | 1 | tools |
 
 ## 1.1 Print the heater frame { #print }
 
@@ -95,3 +97,23 @@ rivets between two bottle frames and 4 at the heater frame, 20 in all.
   ![The finished frame, plates up](../images/steps/frames-joined.png){ width="560" }
   <figcaption>The finished frame, plates up, as it sits in the bath</figcaption>
 </figure>
+
+## 1.5 Mark the holes on the bath wall { #mark }
+
+<figure markdown="span">
+  ![Frame against the rear wall of the bath, 40 mm below the top edge of the box, three holes to mark](../images/steps/mark-rear-wall.png){ width="640" }
+  <figcaption>Inside of the bath, looking at the rear wall: 40 mm from the top edge of the box to the top of the frame</figcaption>
+</figure>
+
+The frame does not stand on the bottom of the bath: it hangs on the walls. Use the frame itself as the template for the holes.
+
+1. Put the frame into the empty box, plates up, with its high walls flat against one long wall. This is now the rear wall.
+2. Slide the frame along the wall until the heater frame touches the end wall. A gap of about 1.5 mm stays at the other end; a
+   printed spacer fills it later.
+3. Measure with a ruler from the **top edge of the box** down to the top of the frame: **40 mm**. Set the same height at both ends
+   of the frame, so that it hangs level.
+4. Hold the frame there, or fix it with tape, and mark the wall through the three holes in the high walls.
+5. Mark the two end walls through the hole at each end of the frame: five marks in all.
+6. Take the frame out.
+
+**Check:** the three marks on the rear wall are in one line, about 48 mm below the top edge of the box.
