@@ -68,8 +68,10 @@ The manual lists every part with a link to a shop, every printed part with its f
 
 ## Status
 
-Work in progress. A prototype is built; the manual is still being written. Steps marked *draft* are written
-from the CAD model and have not yet been followed on a real build. What changed between versions, and what to print again
+Work in progress. The author has built the machine and develops film with it; it now needs builds by other people to
+confirm it. If you build one, please tell us how it went in an [issue](https://github.com/sasha-nordiclab/panterla/issues).
+The manual is still being written: steps marked *draft* are written from the CAD model and have not yet been followed step
+by step on a real build. What changed between versions, and what to print again
 after a change, is in [Revisions](https://panterla.nordiclab.org/revisions/).
 
 ## This repository
