@@ -19,5 +19,10 @@ you go on.
 | [1.5 Mark the holes on the bath wall](frame.md#mark) | Three marks at the back, one on the left, one on the right | draft |
 | [1.6 Drill the holes](frame.md#drill) | Five holes, 5 mm | draft |
 | [1.7 Screw the frame to the bath](frame.md#screw) | Five M4 screws and nuts: three at the back, one at each end | draft |
-| **[2. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
-| **[3. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |
+| **[2. Rollers](rollers.md)** | | |
+| [2.1 Print the brackets and the tyres](rollers.md#print) | Two brackets, eight tyres | draft |
+| [2.2 Push the tyres onto the rods](rollers.md#tyres) | Four tyres on each rod | draft |
+| [2.3 Mark the holes and screw on the brackets](rollers.md#brackets) | Four M4 screws in the front wall | draft |
+| [2.4 Put in the rods](rollers.md#rods) | Down into the slots, then outwards | draft |
+| **[3. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
+| **[4. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |

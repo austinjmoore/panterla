@@ -1,4 +1,4 @@
-# 2. Motor into the housing
+# 3. Motor into the housing
 
 !!! note "Draft"
     Written from the CAD model; not yet checked on a real build.

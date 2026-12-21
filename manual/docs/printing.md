@@ -64,7 +64,8 @@ take less. The mass is for all pieces, printed solid.
 | <img src="../images/print/MotorHousing-JackSpacer.png" width="110" alt="Spacer for the DC jack"> | Spacer for the DC jack | [MotorHousing-JackSpacer.step](print/MotorHousing-JackSpacer.step) | 1 | 8 min | 0.2 |
 | <img src="../images/print/MotorHousing-ButtonSpacer.png" width="110" alt="Spacer for the pump button"> | Spacer for the pump button | [MotorHousing-ButtonSpacer.step](print/MotorHousing-ButtonSpacer.step) | 1 | 10 min | 0.6 |
 | <img src="../images/print/PumpHolder-Hanger.png" width="110" alt="Pump hanger, glued under the drive box"> | Pump hanger, glued under the drive box | [PumpHolder-Hanger.step](print/PumpHolder-Hanger.step) | 1 | 1 h 20 min | 32.2 |
-| <img src="../images/print/RodSupport-Bracket10.png" width="110" alt="Bracket for the Ø10 mm rods"> | Bracket for the Ø10 mm rods | [RodSupport-Bracket10.step](print/RodSupport-Bracket10.step) | 2 | 1 h 17 min | 79.8 |
+| <img src="../images/print/RodSupport-Bracket10HeaterEnd.png" width="110" alt="Bracket for the Ø10 mm rods, heater end"> | Bracket for the Ø10 mm rods, heater end | [RodSupport-Bracket10HeaterEnd.step](print/RodSupport-Bracket10HeaterEnd.step) | 1 | 1 h 17 min | 39.9 |
+| <img src="../images/print/RodSupport-Bracket10FarEnd.png" width="110" alt="Bracket for the Ø10 mm rods, far end (mirror image)"> | Bracket for the Ø10 mm rods, far end (mirror image) | [RodSupport-Bracket10FarEnd.step](print/RodSupport-Bracket10FarEnd.step) | 1 | 1 h 17 min | 39.9 |
 
 ### ABS: about 1 hour, 12 g
 
