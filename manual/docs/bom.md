@@ -27,9 +27,9 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 17 | <img src="../images/parts/ferrule.png" width="110" alt="Wire end ferrules"> | Wire end ferrules | For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed; KNIPEX 97 99 906 box, 400 insulated ferrules | 4, plus spares | €9.31 (box of 400) | [Amazon.de](https://www.amazon.de/dp/B077BRQ284) |
 | 18 | <img src="../images/parts/ferrule-twin-photo.jpg" width="110" alt="Twin wire end ferrules" title="Seller photo, Amazon.de"> | Twin wire end ferrules | For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC-; use the grey 2 x 0.75 mm² size from the KNIPEX 97 99 908 box | 2, plus spares | €10.57 (box) | [Amazon.de](https://www.amazon.de/dp/B077BR29LB) |
 | | | **Fasteners and glue** | | | | |
-| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; pump holder | 2 | ≈ €14 (pack of 50) | |
-| 20 | <img src="../images/parts/screw-m4x16-csk.png" width="110" alt="Screw M4x16, countersunk"> | Screw M4x16, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; all bolts with a lock nut | 11 | ≈ €12 (pack of 50) | |
-| 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Lock nut M4"> | Lock nut M4 | With nylon insert, DIN 985, stainless A2 | 11 | ≈ €7 (pack) | |
+| 19 | <img src="../images/parts/screw-m4x10-csk.png" width="110" alt="Screw M4x10, countersunk"> | Screw M4x10, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; pump holder | 2 | €8.99 (M4 kit: 20 each of M4x6 to M4x35 countersunk, nuts, washers, lock washers) | [Amazon.de, M4 kit](https://www.amazon.de/dp/B0CR9SG6WK) |
+| 20 | <img src="../images/parts/screw-m4x16-csk.png" width="110" alt="Screw M4x16, countersunk"> | Screw M4x16, countersunk | Hex socket, ISO 10642 (DIN 7991), stainless A2; all bolts with a nut and lock washer | 11 | in the M4 kit | [Amazon.de, M4 kit](https://www.amazon.de/dp/B0CR9SG6WK) |
+| 21 | <img src="../images/parts/nut-m4.png" width="110" alt="Nut M4 with lock washer"> | Nut M4 with lock washer | Plain hex nut with a lock washer (spring washer) under it, stainless | 11 | in the M4 kit | [Amazon.de, M4 kit](https://www.amazon.de/dp/B0CR9SG6WK) |
 | 22 | <img src="../images/parts/screw-m3x8.png" width="110" alt="Screw M3x8, socket head"> | Screw M3x8, socket head | ISO 4762 (DIN 912), stainless A2 | 8 | ≈ €11 (kit) | |
 | 23 | <img src="../images/parts/screw-m3x55.png" width="110" alt="Screw M3x55, socket head"> | Screw M3x55, socket head | ISO 4762 (DIN 912), stainless A2; hinge pin of the controller hood | 1 | ≈ €9 (kit) | |
 | 24 | <img src="../images/parts/insert-m3.png" width="110" alt="Heat-set insert M3"> | Heat-set insert M3 | Brass, for 3D prints; about Ø3.7 x 7 mm in the model | 7 | ≈ €13 (one kit for M3 and M4) | |
@@ -41,7 +41,7 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 29 | <img src="../images/parts/petg-red.png" width="110" alt="PETG, red"> | PETG, red | 38 g needed | 1 | ≈ €25 (1 kg) | |
 | 30 | <img src="../images/parts/abs-red.png" width="110" alt="ABS, red"> | ABS, red | 12 g needed | 1 | ≈ €20 (1 kg) | |
 | 31 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
-| | | **Total, approx.** | | | **≈ €639** | |
+| | | **Total, approx.** | | | **≈ €615** | |
 
 ## Print
 
