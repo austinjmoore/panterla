@@ -14,6 +14,27 @@ the chemistry in and out of the tank by hand; the machine keeps the temperature 
 - **Any film that fits a JOBO 1500-series tank:** 35 mm, 120 and other formats on JOBO 1500 reels, tanks up to 5 reels long.
 - **Paper too:** colour and black and white prints up to A4 that fit in a JOBO 1500-series drum.
 
+## Philosophy
+
+**One goal.** PanterLA does one thing: it develops film at home with the best quality you can reach, for as little money as
+possible. It works with JOBO 1500-series tanks only and does not take other tanks, and it will not grow extra features on
+request.
+
+**Why build it.** We know of no machine on the market that does the same job at this price. The rotary processors that exist
+fall far behind PanterLA in temperature stability. Add the low cost and the range, from black and white paper to any colour
+film, and one PanterLA build replaces what you can buy today.
+
+**Everything in one box.** The whole machine lives in a single box with a lid. After developing, lift off the steel rods that
+carry the tank, put everything inside (the bottles stay in the box anyway), close the lid and put it away. So the machine
+suits homes with children or pets, and anyone who has no room to keep it on a table or no fixed place to work with it.
+
+**Two machines, no waiting.** The machine is small, so you can build two or more and develop without a break: while one heats
+freshly poured chemistry and its tank, you already develop in the other.
+
+**No lift, on purpose.** This model has no lift for the tank or the bottles, and none is planned. A lift adds many mechanical
+parts and would almost double the cost of the parts, but it does not make the development any better. It does not make the
+work safer either: you still pick up the bottles and pour the chemistry by hand, so you wear gloves with or without a lift.
+
 ## What it is made of
 
 ![The machine, front view](images/overview/machine-side.jpg){ width="49%" } ![The machine taken apart](images/overview/machine-exploded.jpg){ width="49%" }
