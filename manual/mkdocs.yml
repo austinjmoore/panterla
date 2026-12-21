@@ -19,6 +19,7 @@ theme:
 nav:
   - Overview: index.md
   - Parts: bom.md
+  - Colours: colours.md
   - Assembly:
       - 1. Motor into the housing: steps/motor.md
       - Wiring: steps/wiring.md
