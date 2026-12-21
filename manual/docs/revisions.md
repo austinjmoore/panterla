@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 8 | 2026-12-22 | The manual has its own address: **panterla.nordiclab.org**. The old address leads there. | Nothing |
 | 7 | 2026-12-22 | The motor runs for the whole session: the tank goes on and off the turning star, and the few slipped steps while they catch are intended. | Nothing |
 | 6 | 2026-12-22 | Water level rule: never near the motor shaft, always below the lower edge of the soft ring behind the star; in practice at most 1 cm over the steel rods, and at least the MIN mark of the sous vide stick. | Mark the level on the inside of your bath |
 | 5 | 2026-12-22 | New chapter **6. Using it**: controller switches and settings (forward and back, slowest start and stop), getting ready, the developing session and packing away. | If your controller still has its factory settings, set it up as in [6.1](steps/use.md#controller) |

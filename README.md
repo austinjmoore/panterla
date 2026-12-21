@@ -2,7 +2,7 @@
 
 Open-source automatic film developing machine: a stepper motor turns a JOBO tank in a temperature-controlled water bath.
 
-- **Build manual:** https://sasha-nordiclab.github.io/panterla/
+- **Build manual:** https://panterla.nordiclab.org/
 - **Parts list:** `manual/docs/bom.md`
 - **Print files and settings:** `manual/docs/printing.md`
 - **Print files (STEP):** `manual/docs/print/`
