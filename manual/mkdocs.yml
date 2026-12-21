@@ -22,8 +22,10 @@ nav:
   - Parts: bom.md
   - 3D printing: printing.md
   - Assembly:
-      - 1. Motor into the housing: steps/motor.md
-      - Wiring: steps/wiring.md
+      - Contents: steps/index.md
+      - 1. Frame: steps/frame.md
+      - 2. Motor into the housing: steps/motor.md
+      - 3. Wiring: steps/wiring.md
 markdown_extensions:
   - admonition
   - attr_list

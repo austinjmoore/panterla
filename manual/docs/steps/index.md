@@ -1,0 +1,18 @@
+# Assembly
+
+Follow the chapters in order. Buy the [parts](../bom.md) first; each chapter says what to print for it and what to check before
+you go on.
+
+!!! warning "Work in progress"
+    The manual is being written: more chapters will follow. A *draft* is written from the CAD model and has not yet been
+    followed on a real build.
+
+## Contents
+
+| Chapter | What you do | Status |
+| --- | --- | --- |
+| **[1. Frame](frame.md)** | | |
+| [1.1 Print the heater frame](frame.md#print) | One part, about 2.5 hours | draft |
+| [1.2 Test-fit the heater](frame.md#fit) | Check that your sous vide stick goes into the frame | draft |
+| **[2. Motor into the housing](motor.md)** | Stepper motor and spacer into the motor bay | draft |
+| **[3. Wiring](wiring.md)** | Power, controller, motor, pump and fan | draft |

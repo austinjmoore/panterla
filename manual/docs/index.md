@@ -50,7 +50,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 ![The machine from the tank side](images/overview/machine-tank-side.jpg){ width="49%" } ![The machine from the drive end](images/overview/machine-drive-end.jpg){ width="49%" }
 
 - **Bath:** a plastic box with a lid holds the water, the sous vide stick and the circulation pump.
-- **Bottle frame:** printed frames stand on the bath floor and hold the six bottles and the heater.
+- **Bottle frame:** printed frames, bolted to the bath wall, hold the six bottles and the heater.
 - **Rollers:** two steel rods with rubber tyres in printed supports carry the tank and let it turn.
 - **Drive box:** hangs on the bath wall; holds the motor, the controller, the pump button and the power jack, and turns the tank
   through a printed star coupling.
@@ -64,13 +64,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 
 1. Buy the parts: [Parts](bom.md).
 2. Print the plastic parts: [3D printing](printing.md).
-3. Follow the assembly steps in order. Each step shows the parts in 3D: drag to turn, scroll or pinch to zoom.
-
-## Steps
-
-| Step | What you do | Status |
-| --- | --- | --- |
-| [1. Motor into the housing](steps/motor.md) | Stepper motor and spacer into the motor bay | draft |
+3. Follow the chapters in order: [Assembly](steps/index.md).
 
 ## License
 
