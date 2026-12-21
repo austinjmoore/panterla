@@ -49,7 +49,7 @@ Not in the total.
 | # | Picture | Part | What exactly | Need | Price, approx. | Where |
 | ---: | --- | --- | --- | ---: | ---: | --- |
 | 1 | <img src="../images/parts/dichtol-photo.jpg" width="110" alt="Sealer" title="Maker photo, Amazon.de"> | Sealer | DIAMANT dichtol WFT #1532, thin penetrating sealer for fine cracks and pores; makes printed parts watertight | 1 l | €59.99 | [Amazon.de](https://www.amazon.de/dp/B09XBPHTTM) |
-| 2 | | Allen key set | Wera 950 SPKL/9 SM N (05073593001), 1.5 to 10 mm; 2.5 mm for M4 countersunk, 2.5 mm for M3 socket heads | 1 set | €28.80 | [Amazon.de](https://www.amazon.de/dp/B009ODV0OE) |
+| 2 | <img src="../images/parts/allen-keys-photo.jpg" width="110" alt="Allen key set" title="Maker photo, Amazon.de"> | Allen key set | Wera 950 SPKL/9 SM N (05073593001), 1.5 to 10 mm; 2.5 mm for M4 countersunk, 2.5 mm for M3 socket heads | 1 set | €28.80 | [Amazon.de](https://www.amazon.de/dp/B009ODV0OE) |
 
 ## Print
 
