@@ -51,6 +51,10 @@ The sous vide stick plugs into the mains on its own. Everything you wire yoursel
 
 How long the build itself takes will be added here once it has been timed on a real build.
 
+## If you get stuck
+
+[Open an issue on GitHub](https://github.com/sasha-nordiclab/panterla/issues): say which step and add a photo if you can.
+
 ## Safety
 
 - Wear **safety glasses** when you drill and cut.

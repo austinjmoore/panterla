@@ -68,6 +68,11 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 4. Follow the chapters in order: [Assembly](steps/index.md).
 5. Built from an older version? [Revisions](revisions.md) says what to print again.
 
+## Questions and problems
+
+Stuck at a step, found a mistake in the manual, or a part does not fit? [Open an issue on GitHub](https://github.com/sasha-nordiclab/panterla/issues): say which step
+and add a photo if you can. Look at the open issues first, someone may have asked the same. You need a free GitHub account.
+
 ## License
 
 Copyright 2026 sasha-nordiclab. Everything in this repository (design files, 3D models, manual, pictures) is licensed under

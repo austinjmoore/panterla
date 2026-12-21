@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 10 | 2026-12-22 | Where to ask: questions and problems go to [GitHub issues](https://github.com/sasha-nordiclab/panterla/issues), linked in the footer of every page. | Nothing |
 | 9 | 2026-12-22 | New page [Before you start](start.md): tools, skills, time and safety. | Nothing |
 | 8 | 2026-12-22 | The manual has its own address: **panterla.nordiclab.org**. The old address leads there. | Nothing |
 | 7 | 2026-12-22 | The motor runs for the whole session: the tank goes on and off the turning star, and the few slipped steps while they catch are intended. | Nothing |

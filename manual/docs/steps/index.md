@@ -5,7 +5,7 @@ you go on.
 
 !!! warning "Work in progress"
     The manual is still being written. A *draft* is written from the CAD model and has not yet been
-    followed on a real build.
+    followed on a real build. Stuck or found a mistake? [Open an issue](https://github.com/sasha-nordiclab/panterla/issues).
 
 ## Contents
 
