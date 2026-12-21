@@ -9,19 +9,16 @@ Each set holds every part of one filament, already in the right quantity: about 
 
 | Filament | Download | Pieces | Plates, 256 x 256 mm | Time |
 | --- | --- | ---: | ---: | ---: |
-| PETG | [3MF](bundles/PanterLA-PETG.3mf), [STEP](bundles/PanterLA-PETG.step) | 15 | 3 | 21 h 17 min |
-| ABS | [3MF](bundles/PanterLA-ABS.3mf), [STEP](bundles/PanterLA-ABS.step) | 2 | 1 | 1 h 07 min |
-| TPU 95A | [3MF](bundles/PanterLA-TPU-95A.3mf), [STEP](bundles/PanterLA-TPU-95A.step) | 20 | 1 | 10 h 09 min |
+| PETG | **[PanterLA-PETG.3mf](bundles/PanterLA-PETG.3mf)** | 15 | 3 | 21 h 17 min |
+| ABS | **[PanterLA-ABS.3mf](bundles/PanterLA-ABS.3mf)** | 2 | 1 | 1 h 07 min |
+| TPU 95A | **[PanterLA-TPU-95A.3mf](bundles/PanterLA-TPU-95A.3mf)** | 20 | 1 | 10 h 09 min |
 
-1. Drag the **3MF** into your slicer. The parts come in as separate objects. If the slicer says that the file is not its own
+1. Drag the file into your slicer. The parts come in as separate objects. If the slicer says that the file is not its own
    project, load the geometry only.
 2. Press **Arrange**: the slicer spreads the parts over as many plates as it needs. Leave auto-orient off.
 3. Choose the filament and the settings from the table below: the sets hold only the parts, no printer settings.
 
-The **STEP** sets are for slicers and CAD programs that prefer STEP. If all the parts come in as one object, use **Split to
-objects**, then **Arrange**.
-
-Every part as its own file: [all print files (ZIP)](PanterLA-print-files.zip), or one by one under [Files](#files).
+Every part as its own STEP file: [all print files (ZIP)](PanterLA-print-files.zip), or one by one under [Files](#files).
 
 ## How to print
 
