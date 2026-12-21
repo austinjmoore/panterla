@@ -71,16 +71,16 @@ The box sits inside the bath. The power jack and the pump button look out throug
 hold the box.
 
 <figure markdown="span">
-  ![Back wall of the drive box against the end wall of the bath, 12.5 mm below the top edge](../images/steps/end-wall-mark.png){ width="600" }
-  <figcaption>The end wall at the heater end, seen from inside the bath. Only the back wall of the box is drawn</figcaption>
+  ![Back wall of the drive box on the end wall of the bath, against the heater frame and 12.5 mm below the top edge](../images/steps/end-wall-mark.png){ width="600" }
+  <figcaption>The end wall at the heater end, seen from inside the bath, with the heater frame on the right. Only the back wall of the box is drawn</figcaption>
 </figure>
 
 **You need:** the empty box with its inserts, `MotorHousing-MountWedge`, a ruler, a marker, a 5 mm drill, a jigsaw or a rotary tool, a file and
 safety glasses.
 
 1. Lay the wedge on the back of the box, over the two brass inserts, with its thicker edge up. It makes up for the slope of the bath wall.
-2. Hold the box without lids against the end wall from inside. The top edge of the higher part, where the motor goes, is
-   **12.5 mm below the top edge of the bath**, and the box is about 13 mm from the front wall, the one with the rollers.
+2. Hold the box without lids against the end wall from inside and push it to the right **until it touches the heater frame**. The top
+   edge of the higher part, where the motor goes, is **12.5 mm below the top edge of the bath**.
 3. Check that the box is level: its top edge runs parallel to the top edge of the bath.
 4. Reach into the box and mark the two large round holes on the wall through its back. Draw along the top edge of the box too.
 5. Take the box away and draw a rectangle of **37 x 17 mm** around the two circles. The jack and the button go through it together with
@@ -90,10 +90,9 @@ safety glasses.
 8. Drill a hole in each corner of the rectangle, inside the line, then cut from hole to hole and file the edges smooth.
 
 <figure markdown="span">
-  ![Rectangular opening and two screw holes with their distances from the top edge and the front wall](../images/steps/end-wall-holes.png){ width="600" }
-  <figcaption>Distances in mm from the top edge of the bath and from the front wall, measured at the top. The hole on the far right is already there: it holds the frame</figcaption>
+  ![Rectangular opening and two screw holes with their distances from the top edge and the heater frame](../images/steps/end-wall-holes.png){ width="600" }
+  <figcaption>Distances in mm from the top edge of the bath and from the heater frame</figcaption>
 </figure>
-
 
 **Check:** both spacers, `MotorHousing-JackSpacer` and `MotorHousing-ButtonSpacer`, fit through the opening side by side. With the box held in
 place, you see the two round holes completely, and the brass inserts sit behind the screw holes.
