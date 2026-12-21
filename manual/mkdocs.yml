@@ -27,7 +27,6 @@ nav:
       - 2. Rollers: steps/rollers.md
       - 3. Drive box: steps/drive-box.md
       - 4. Drive box on the bath: steps/mount.md
-      - 5. Wiring: steps/wiring.md
 markdown_extensions:
   - admonition
   - attr_list

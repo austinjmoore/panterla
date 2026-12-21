@@ -35,4 +35,4 @@ a second colour needs a second spool.
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
   "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
 </script>
-<script type="module" src="../js/colours.js?v=f88840c5fd"></script>
+<script type="module" src="../js/colours.js?v=ceafcddacf"></script>

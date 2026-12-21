@@ -146,7 +146,7 @@ function start() {
     return [...found].map((i) => new THREE.Vector3().fromBufferAttribute(a, i));
   }
 
-  new GLTFLoader().load(new URL('../models/panterla-colours.glb?v=1b548cb0ae', import.meta.url).href, (gltf) => {
+  new GLTFLoader().load(new URL('../models/panterla-colours.glb?v=d3b763cb75', import.meta.url).href, (gltf) => {
     gltf.scene.traverse((o) => {
       if (!o.isMesh) return;
       // GLTFLoader drops '/' from node names; the material keeps the full name.

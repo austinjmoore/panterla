@@ -34,9 +34,10 @@ you go on.
 | [3.6 Put in the power jack and the button](drive-box.md#jack) | From outside, each with its spacer | draft |
 | [3.7 Connect the power](drive-box.md#power) | Three lever connectors | draft |
 | [3.8 Put in the fan and prepare its wires](drive-box.md#fan) | Into its slot, two screws, two twin ferrules | draft |
-| [3.9 Connect the controller and close its lid](drive-box.md#controller) | Power, fan and motor to the controller, test, lid and cover | draft |
-| [3.10 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
-| [3.11 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
-| [3.12 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
+| [3.9 Connect the controller and the motor](drive-box.md#controller) | Power, fan and motor to the controller, lids still open | draft |
+| [3.10 Check the wiring and test everything](drive-box.md#test) | All connections in one table, then power on, before any lid is closed | draft |
+| [3.11 Close the controller lid](drive-box.md#controller-lid) | Gasket, lid, two screws, two plugs, hinged cover | draft |
+| [3.12 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
+| [3.13 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
+| [3.14 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
 | **[4. Drive box on the bath](mount.md)** | Two screws from outside | draft |
-| **[5. Wiring overview](wiring.md)** | All connections in one table, to check them | draft |

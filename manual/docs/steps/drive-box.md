@@ -249,38 +249,84 @@ OmniJoin), two twin ferrules for 2 x 0.75 mm² and crimp pliers.
 **Check:** the fan turns freely, and no wire touches the blades. Two ferrules, one for plus and one for minus, are ready for the
 controller, and no wire comes out when you pull on it.
 
-## 3.9 Connect the controller and close its lid { #controller }
+## 3.9 Connect the controller and the motor { #controller }
+
+Everything stays **open** in this step. The lids go on only after the test in [step 3.10](#test).
+
+**You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, the motor, ferrules and crimp pliers.
+
+1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
+2. Lay the lid with the controller next to the box. Do not screw it on yet.
+3. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
+   controller.
+4. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
+   black to **A+**, blue to **A-**, green to **B+**, red to **B-**. If the cable ends in a plug, cut it off.
+
+**Check:** pull lightly on every wire at the controller. None comes out.
+
+## 3.10 Check the wiring and test everything { #test }
+
+Do this while both lids are still off: now you can reach every wire.
+
+!!! warning "Power supply unplugged"
+    Leave the power supply unplugged until you have compared every row of the table.
+
+**Compare every connection**
+
+| From | To | How |
+| --- | --- | --- |
+| Jack plus | Plus connector (3 ways) | Red wire |
+| Jack minus | Minus connector (3 ways) | Black wire |
+| Plus connector | Controller DC+ | Red wire, in one twin ferrule with the +24 V wire of the fan |
+| Minus connector | Controller DC- | Black wire, in one twin ferrule with the minus wire of the fan |
+| Plus connector | Button, first wire | The button's own wire |
+| Button, second wire | Pump plus | Pump connector (2 ways) |
+| Pump minus | Minus connector | The pump's own wire |
+| Motor black, blue, green, red | Controller A+, A-, B+, B- | One ferrule on each wire |
+
+1. Go through the table row by row and follow each wire with your finger.
+2. Look for bare copper outside a connector or a terminal, and for loose strands.
+3. If you have a multimeter, measure between DC+ and DC- on the controller: in continuity mode it must not beep
+   continuously. A short beep at the start is normal.
+
+**Switch it on**
+
+1. Lay the motor so that its shaft turns freely, and keep your fingers and all wires away from the fan.
+2. Plug the power supply into the jack. The display of the controller lights up and the fan runs.
+3. Start the motor on the controller. The shaft turns evenly. Change the speed and the direction once.
+4. Press the pump button for **one second** and press it again to stop: you hear the pump run. Do not let it run longer without water.
+5. Unplug the power supply.
+
+!!! danger "Something is hot, smells or stays dark"
+    Unplug the power supply at once and compare the table again. Do not close the lids before everything works.
+
+**Check:** the controller, the fan, the motor and the pump all worked, and the power supply is unplugged again.
+
+## 3.11 Close the controller lid { #controller-lid }
 
 <figure markdown="span">
   ![Controller, thin gasket, controller lid and lid gasket above the drive box](../images/steps/controller-lid.png){ width="560" }
   <figcaption>From the top: controller, its thin gasket, the controller lid, the lid gasket, the box</figcaption>
 </figure>
 
-**You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, `-CtlLidGasket`, `-CtlCoverStock`, two M3x8 screws, one M3x50 screw,
-two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
+**You need:** the lid with the controller, `MotorHousing-CtlLidGasket`, `-CtlCoverStock`, two M3x8 screws, one M3x50 screw and two plugs
+`ScrewPlug-FlushPlug`.
 
-1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
-2. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
-   controller.
-3. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
-   black to **A+**, blue to **A-**, green to **B+**, red to **B-**. If the cable ends in a plug, cut it off.
-4. Test it now, while everything is open: compare plus and minus once more, then plug in the power supply. The controller lights up, the fan
-   runs, and the motor turns when you start it. Unplug the power supply again.
-5. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
-6. Tighten the two M3x8 screws and press a plug onto each screw head.
-7. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
+1. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
+2. Tighten the two M3x8 screws and press a plug onto each screw head.
+3. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
    moves easily.
 
 **Check:** no wire is pinched under the lid, the gasket shows an even edge all around, and the cover opens and closes.
 
-## 3.10 Put in the motor { #motor }
+## 3.12 Put in the motor { #motor }
 
 <figure markdown="span">
   ![Motor with its white spacer above the open motor bay, two screws in front of the box](../images/steps/motor.png){ width="560" }
   <figcaption>The motor goes in from above with the white spacer on its front. The two M3x8 screws go in from the front</figcaption>
 </figure>
 
-**You need:** the motor that is already connected, `MotorHousing-MotorSpacer` (ABS), two M3x8 screws and a 2.5 mm hex key.
+**You need:** the motor that is already connected and tested, `MotorHousing-MotorSpacer` (ABS), two M3x8 screws and a 2.5 mm hex key.
 
 1. Lay the spacer on the motor's front face so that its round opening sits over the raised ring of the motor.
 2. Turn the motor so that its cable points to the lower corner, away from the lid.
@@ -291,7 +337,7 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 **Check:** the motor does not rock, the shaft turns freely by hand, and the screw heads do not stick out of the front.
 
-## 3.11 Close the motor lid { #lid }
+## 3.13 Close the motor lid { #lid }
 
 <figure markdown="span">
   ![Plugs, screws, motor lid and gasket above the four inserts of the box](../images/steps/motor-lid.png){ width="560" }
@@ -315,7 +361,7 @@ two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 **Check:** the lid lies flat, you see four plugs and no open screw hole, and the shaft still turns freely.
 
-## 3.12 Put on the star { #star }
+## 3.14 Put on the star { #star }
 
 <figure markdown="span">
   ![Star and orange guard ring in front of the motor shaft of the closed drive box](../images/steps/star.png){ width="560" }
