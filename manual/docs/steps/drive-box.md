@@ -327,8 +327,8 @@ Do this while both lids are still off: now you can reach every wire.
 
 The cover goes on last, over the screws and plugs of the controller lid.
 
-1. Lay the cover on the controller lid so that its hinge sits between the two ears of the box.
-2. Push the M3x50 screw through the ear and the hinge into the insert.
+1. Lay the cover on the controller lid so that the hole in its hinge lines up with the hole in the ear of the box.
+2. Push the M3x50 screw through both holes into the insert.
 3. Tighten it only so far that the cover still moves easily.
 
 **Check:** the cover opens and closes without catching on the controller or the plugs, and lies flat on the lid when closed.
