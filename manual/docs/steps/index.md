@@ -33,7 +33,7 @@ you go on.
 | [3.5 Put on the pump](drive-box.md#pump) | TPU holder, two screws and nuts, cable into the box | draft |
 | [3.6 Put in the power jack and the button](drive-box.md#jack) | From outside, each with its spacer | draft |
 | [3.7 Connect the power](drive-box.md#power) | Three lever connectors | draft |
-| [3.8 Put in the fan](drive-box.md#fan) | Screwed on from outside | draft |
+| [3.8 Put in the fan and prepare its wires](drive-box.md#fan) | Into its slot, two screws, two twin ferrules | draft |
 | [3.9 Connect the controller and close its lid](drive-box.md#controller) | Power, fan and motor to the controller, test, lid and cover | draft |
 | [3.10 Put in the motor](drive-box.md#motor) | Motor and spacer, two screws | draft |
 | [3.11 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |

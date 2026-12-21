@@ -182,15 +182,41 @@ the stop and close the lever. No ferrules here, one wire per opening.
 
 **Check:** pull every wire lightly. None comes out, and no bare copper is visible.
 
-## 3.8 Put in the fan { #fan }
+## 3.8 Put in the fan and prepare its wires { #fan }
 
-1. Cut the plug off the fan cable.
-2. Stand the fan inside the box against the short end wall with the slots, so that it blows **into the box**. The arrow on its frame
-   shows the direction.
-3. Screw it on **from outside** with its own two screws, through the two holes in the wall into the upper holes of the fan.
-4. Lead its cable through the opening in the middle wall into the controller bay.
+<figure markdown="span">
+  ![Fan above its slot at the end wall of the box, two screws outside](../images/steps/fan.png){ width="480" }
+  <figcaption>The fan goes down into its slot. The two screws go in from outside, left and right of the small hood</figcaption>
+</figure>
 
-**Check:** the fan turns freely, and no wire touches the blades.
+**You need:** the fan with everything from its box (two fan screws and the adaptor cable that ends in **bare wires**; Noctua calls it
+OmniJoin), two twin ferrules for 2 x 0.75 mm² and crimp pliers.
+
+**Screw in the fan**
+
+1. Slide the fan from above into its slot at the end wall, down to the stop. It must blow **into the box**: the arrow on its frame
+   shows the direction. Keep its cable free.
+2. Screw it on from outside with the **two screws from the fan box**, through the two holes in the wall. They cut their own thread in the
+   fan.
+
+**Prepare the wires**
+
+<figure markdown="span">
+  ![Red supply wire and yellow fan wire in one ferrule for DC+, two black wires in another for DC-](../images/steps/fan-wires.png){ width="640" }
+  <figcaption>Each fan wire shares one twin ferrule with its supply wire</figcaption>
+</figure>
+
+1. Plug the adaptor cable onto the fan plug. You do not cut anything off the fan.
+2. Lead the bare ends through the opening in the middle wall into the controller bay, next to the red and the black supply wire from
+   [step 3.7](#power).
+3. Find the two adaptor wires that continue the **yellow** (+24 V) and the **black** (minus) wire of the fan. Go by the position in the plug,
+   the colours of the adaptor can differ. If there are more wires, insulate their ends: the fan runs at full speed without them.
+4. Strip the ends to the length of the ferrule. The fan wires are thin: fold their stripped ends double.
+5. Put the **red supply wire and the +24 V fan wire** together into one twin ferrule and crimp it.
+6. Put the **black supply wire and the minus fan wire** together into the other one and crimp it.
+
+**Check:** the fan turns freely, and no wire touches the blades. Two ferrules, one for plus and one for minus, are ready for the
+controller, and no wire comes out when you pull on it.
 
 ## 3.9 Connect the controller and close its lid { #controller }
 
@@ -203,16 +229,15 @@ the stop and close the lever. No ferrules here, one wire per opening.
 two plugs `ScrewPlug-FlushPlug`, the motor, ferrules and crimp pliers.
 
 1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
-2. Crimp the **red wire and the yellow fan wire** into one twin ferrule, and the **black wire and the black fan wire** into another.
-   The fan wire is thin: fold its stripped end double first. The blue and the green fan wires stay unconnected; insulate their ends.
-3. Screw the red pair into **DC+** and the black pair into **DC-** of the controller.
-4. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
+2. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
+   controller.
+3. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
    black to **A+**, blue to **A-**, green to **B+**, red to **B-**. If the cable ends in a plug, cut it off.
-5. Test it now, while everything is open: compare plus and minus once more, then plug in the power supply. The controller lights up, the fan
+4. Test it now, while everything is open: compare plus and minus once more, then plug in the power supply. The controller lights up, the fan
    runs, and the motor turns when you start it. Unplug the power supply again.
-6. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
-7. Tighten the two M3x8 screws and press a plug onto each screw head.
-8. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
+5. Lay the lid gasket on the box. Push the two tongues of the lid into the slots in the back wall, then lower the front.
+6. Tighten the two M3x8 screws and press a plug onto each screw head.
+7. Hold the cover at its hinge and push the M3x50 screw through it into the insert. Tighten it only so far that the cover still
    moves easily.
 
 **Check:** no wire is pinched under the lid, the gasket shows an even edge all around, and the cover opens and closes.
