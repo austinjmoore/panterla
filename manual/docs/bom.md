@@ -42,6 +42,14 @@ Prices are approximate, December 2026, without shipping. Shop links are plain li
 | 30 | <img src="../images/parts/tpu-black.png" width="110" alt="TPU 95A, black"> | TPU 95A, black | 102 g needed: one 0.5 kg spool | 1 | ≈ €14 (0.5 kg) | |
 | | | **Total, approx.** | | | **≈ €608** | |
 
+## Supplementary materials
+
+Not in the total.
+
+| # | Picture | Part | What exactly | Need | Price, approx. | Where |
+| ---: | --- | --- | --- | ---: | ---: | --- |
+| 1 | <img src="../images/parts/dichtol-photo.jpg" width="110" alt="Sealer" title="Maker photo, Amazon.de"> | Sealer | DIAMANT dichtol WFT #1532, thin penetrating sealer for fine cracks and pores; makes printed parts watertight | 1 l | €59.99 | [Amazon.de](https://www.amazon.de/dp/B09XBPHTTM) |
+
 ## Print
 
 | File | Pieces | Material | Colour | Mass, g (100 % infill, all pieces) |
