@@ -18,9 +18,9 @@ theme:
       accent: custom
 nav:
   - Overview: index.md
+  - Colours: colours.md
   - Parts: bom.md
   - 3D printing: printing.md
-  - Colours: colours.md
   - Assembly:
       - 1. Motor into the housing: steps/motor.md
       - Wiring: steps/wiring.md

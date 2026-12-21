@@ -114,9 +114,18 @@ model-viewer {
 }
 
 /* Colour configurator */
-#pl-colours { height: 28rem; }
+#pl-viewer { height: min(30rem, 100vw, 75vh); background: #f5f5f5; border-radius: 8px; overflow: hidden; margin: 1em 0 0.6rem; }
+#pl-viewer canvas { display: block; cursor: grab; }
+#pl-viewer p { padding: 1rem; margin: 0; }
+.pl-show { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; }
+.pl-show label { display: inline-flex; align-items: center; gap: 0.3rem; cursor: pointer; }
+.pl-show input { width: 0.9rem; height: 0.9rem; accent-color: var(--nl-accent); }
+.pl-show button { margin-left: auto; border: 1px solid var(--nl-accent); border-radius: 1rem; padding: 0.1rem 0.8rem; cursor: pointer; }
 .pl-pickers { display: grid; gap: 0.6rem; margin: 1rem 0; }
 .pl-group span { color: var(--md-default-fg-color--light); font-size: 0.75rem; margin-left: 0.3rem; }
-.pl-swatches { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.3rem; }
-.pl-swatches button { width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 1px solid var(--nl-border); cursor: pointer; }
-.pl-swatches button.on { outline: 2px solid var(--nl-accent); outline-offset: 2px; }
+.pl-swatches { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-top: 0.3rem; }
+.pl-swatches button, .pl-own { width: 1.6rem; height: 1.6rem; border-radius: 50%; border: 1px solid var(--nl-border); cursor: pointer; }
+.pl-own { position: relative; overflow: hidden; background: conic-gradient(#f33, #fd3, #3c3, #3cf, #33f, #f3c, #f33); }
+.pl-own input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.pl-swatches .on { outline: 2px solid var(--nl-accent); outline-offset: 2px; }
+.pl-swatches output { font-size: 0.75rem; margin-left: 0.4rem; }
