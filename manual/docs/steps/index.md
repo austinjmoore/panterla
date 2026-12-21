@@ -41,3 +41,4 @@ you go on.
 | [3.13 Close the motor lid](drive-box.md#lid) | Gasket, lid, four screws, four plugs | draft |
 | [3.14 Put on the star](drive-box.md#star) | Guard ring on the star, star on the shaft | draft |
 | **[4. Drive box on the bath](mount.md)** | Two screws from outside | draft |
+| **[5. Voilà!](done.md)** | Put in the heater, the bottles and the tank, fill the water, develop | draft |

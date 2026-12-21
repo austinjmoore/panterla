@@ -24,3 +24,5 @@
 - The box does not move when you push it.
 - The star points along the bath, parallel to the roller rods.
 - The button can be pressed and the power plug goes in completely.
+
+Next: [5. Voilà!](done.md)
