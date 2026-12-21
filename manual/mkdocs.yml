@@ -33,4 +33,4 @@ extra_javascript:
   - path: https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js
     type: module
 extra_css:
-  - theme.css
+  - theme.css?v=54451b21fa

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Colours
 
 Pick the colour of the box and of each filament and see the machine before you print. Drag to turn, scroll or pinch to zoom.
@@ -14,9 +20,9 @@ Pick the colour of the box and of each filament and see the machine before you p
 
 <div class="pl-pickers" markdown="0">
   <div class="pl-group" data-material="box"><b>Box</b> <span>the five colours the shop sells</span><div class="pl-swatches"></div></div>
-  <div class="pl-group" data-material="printed-main"><b>PETG body parts</b> <span>frames, drive box, brackets, pump hanger</span><div class="pl-swatches"></div></div>
-  <div class="pl-group" data-material="printed-accent"><b>Accent parts</b> <span>controller lid and cover (PETG), star (ABS)</span><div class="pl-swatches"></div></div>
-  <div class="pl-group" data-material="printed-tpu"><b>TPU parts</b> <span>gaskets, tyres, pump holder, star socket, plugs</span><div class="pl-swatches"></div></div>
+  <div class="pl-group" data-material="printed-main"><b>PETG body parts</b> <span>frames, drive box, brackets</span><div class="pl-swatches"></div></div>
+  <div class="pl-group" data-material="printed-accent"><b>Accent parts</b> <span>controller lids, star (ABS)</span><div class="pl-swatches"></div></div>
+  <div class="pl-group" data-material="printed-tpu"><b>TPU parts</b> <span>gaskets, tyres, plugs</span><div class="pl-swatches"></div></div>
 </div>
 
 Filament colours differ from maker to maker: the last, rainbow circle opens a palette where you set exactly the colour of your
@@ -29,4 +35,4 @@ a second colour needs a second spool.
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
   "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
 </script>
-<script type="module" src="../js/colours.js"></script>
+<script type="module" src="../js/colours.js?v=f88840c5fd"></script>

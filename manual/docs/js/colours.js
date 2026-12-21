@@ -16,7 +16,7 @@ const BOX = [['Yellow', '#e0b040'], ['Blue', '#26409a'], ['Grey', '#5f5c63'], ['
 const colours = { box: '#e0b040', 'printed-main': '#1a1a1a', 'printed-accent': '#cc0000', 'printed-tpu': '#1a1a1a' };
 
 const holder = document.getElementById('pl-viewer');
-const parts = [];   // { module, group, mesh, lines }
+const parts = [];   // { module, group, mesh, lines, outline }
 let render = () => {};
 
 function paint(p, colour) {
@@ -64,7 +64,7 @@ document.querySelectorAll('.pl-group').forEach((g) => {
     own.appendChild(input);
     row.appendChild(own);
   }
-  row.appendChild(name);
+  g.querySelector('b').after(name);
 });
 
 function start() {
@@ -84,30 +84,69 @@ function start() {
   sun.target.position.set(0, 0, -1);
   scene.add(camera);
 
-  render = () => renderer.render(scene, camera);
-  controls.addEventListener('change', render);
-
   const centre = new THREE.Vector3();
   const home = new THREE.Vector3(-1, 1, 1).normalize();   // isometric, bottle side
-  let half = [0.3, 0.3];
-  function resize() {
+  const worldUp = new THREE.Vector3(0, 1, 0);
+
+  // Extent of the visible parts seen from direction d: [middle right, middle up, half width, half height].
+  function extent(d) {
+    const right = new THREE.Vector3().crossVectors(worldUp, d);
+    if (right.lengthSq() < 1e-6) right.setFromMatrixColumn(camera.matrixWorld, 0);
+    right.normalize();
+    const up = new THREE.Vector3().crossVectors(d, right);
+    let l = Infinity, r = -Infinity, b = Infinity, t = -Infinity;
+    parts.forEach((p) => {
+      if (!p.mesh.visible) return;
+      p.outline.forEach((q) => {
+        const x = q.dot(right), y = q.dot(up);
+        l = Math.min(l, x); r = Math.max(r, x); b = Math.min(b, y); t = Math.max(t, y);
+      });
+    });
+    return [(l + r) / 2 - centre.dot(right), (b + t) / 2 - centre.dot(up), (r - l) / 2, (t - b) / 2];
+  }
+
+  // The machine stays in the middle and fills the window; it only gets smaller where a turned view needs more room.
+  render = () => {
+    if (!parts.length) return;
     const w = holder.clientWidth, h = holder.clientHeight;
-    renderer.setSize(w, h);
-    const k = Math.max(half[0] / w, half[1] / h) * 1.06;
-    camera.left = -w * k; camera.right = w * k; camera.top = h * k; camera.bottom = -h * k;
+    const now = extent(camera.position.clone().sub(controls.target).normalize());
+    const k = Math.max(...[now, extent(home)].map((e) => Math.max(e[2] / w, e[3] / h))) * 1.05;
+    camera.left = now[0] - w * k; camera.right = now[0] + w * k;
+    camera.top = now[1] + h * k; camera.bottom = now[1] - h * k;
     camera.updateProjectionMatrix();
+    renderer.render(scene, camera);
+  };
+  controls.addEventListener('change', render);
+
+  function resize() {
+    renderer.setSize(holder.clientWidth, holder.clientHeight);
     render();
   }
   function reset() {
     controls.target.copy(centre);
     camera.position.copy(centre).addScaledVector(home, 3);
     camera.zoom = 1;
-    camera.updateProjectionMatrix();
     controls.update();
     render();
   }
 
-  new GLTFLoader().load(new URL('../models/panterla-colours.glb', import.meta.url).href, (gltf) => {
+  // The outermost points of a mesh: enough to measure its extent from any side.
+  function outline(geometry) {
+    const a = geometry.attributes.position, found = new Set(), n = 240;
+    for (let i = 0; i < n; i++) {   // directions spread evenly over a sphere
+      const y = 1 - 2 * (i + 0.5) / n, r = Math.sqrt(1 - y * y), f = i * 2.39996;
+      const x = r * Math.cos(f), z = r * Math.sin(f);
+      let best = -Infinity, at = 0;
+      for (let j = 0; j < a.count; j++) {
+        const d = a.array[3 * j] * x + a.array[3 * j + 1] * y + a.array[3 * j + 2] * z;
+        if (d > best) { best = d; at = j; }
+      }
+      found.add(at);
+    }
+    return [...found].map((i) => new THREE.Vector3().fromBufferAttribute(a, i));
+  }
+
+  new GLTFLoader().load(new URL('../models/panterla-colours.glb?v=1b548cb0ae', import.meta.url).href, (gltf) => {
     gltf.scene.traverse((o) => {
       if (!o.isMesh) return;
       // GLTFLoader drops '/' from node names; the material keeps the full name.
@@ -116,26 +155,14 @@ function start() {
         new THREE.MeshLambertMaterial({ color: o.material.color, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
       const lines = new LineSegments2(new LineSegmentsGeometry().fromEdgesGeometry(new THREE.EdgesGeometry(o.geometry, 32)),
         new LineMaterial({ linewidth: 1.1 }));
-      const p = { module, group, mesh, lines };
+      const p = { module, group, mesh, lines, outline: outline(o.geometry) };
       paint(p, colours[group] || '#' + o.material.color.getHexString());
       parts.push(p);
       scene.add(mesh, lines);
     });
     const box = new THREE.Box3();
     parts.forEach((p) => box.expandByObject(p.mesh));
-    // Turn about the middle of the box; size and height so that no side is cut off at any turn.
     box.getCenter(centre);
-    const sin = home.y, cos = Math.sqrt(1 - sin * sin);
-    let wide = 0, top = -Infinity, bottom = Infinity;
-    parts.forEach(({ mesh }) => {
-      const a = mesh.geometry.attributes.position;
-      for (let i = 0; i < a.count; i++) {
-        const r = Math.hypot(a.getX(i) - centre.x, a.getZ(i) - centre.z), y = (a.getY(i) - centre.y) * cos;
-        wide = Math.max(wide, r); top = Math.max(top, y + r * sin); bottom = Math.min(bottom, y - r * sin);
-      }
-    });
-    centre.y += (top + bottom) / 2 / cos;
-    half = [wide, (top - bottom) / 2];
     holder.replaceChildren(renderer.domElement);
     resize();
     reset();
