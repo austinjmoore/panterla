@@ -47,7 +47,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 
 ## What it is made of
 
-![The machine from the tank side](images/overview/machine-side.jpg){ width="49%" } ![The machine taken apart](images/overview/machine-exploded.jpg){ width="49%" }
+![The machine from the tank side](images/overview/machine-side.jpg){ width="49%" } ![The machine from the drive end](images/overview/machine-3.jpg){ width="49%" }
 
 - **Bath:** a plastic box with a lid holds the water, the sous vide stick and the circulation pump.
 - **Bottle frame:** printed frames stand on the bath floor and hold the six bottles and the heater.
@@ -55,7 +55,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 - **Drive box:** hangs on the bath wall; holds the motor, the controller, the pump button and the power jack, and turns the tank
   through a printed star coupling.
 
-![The drive box](images/overview/drive.jpg){ width="49%" } ![The drive box taken apart](images/overview/drive-exploded.jpg){ width="49%" }
+![The drive box](images/overview/drive.jpg){ width="49%" } ![The drive box from the back](images/overview/drive-back.jpg){ width="49%" }
 
 !!! warning "Work in progress"
     The manual is being written. Steps marked *draft* have not yet been followed on a real build.
