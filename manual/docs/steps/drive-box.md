@@ -313,6 +313,21 @@ Do this in [step 3.10](#test), after the first test has gone well.
 **Check with a full tank:** the tank turns without slipping. If it slips although it runs freely, turn the screw up in very small steps, up to
 0.8 A at most. After the first hour look at the box: the motor must sit as firmly as before, with no dents under its screws.
 
+**Rated current of the motor**
+
+The rated current is the most the motor may get for long, not the value to run it at. It is in the data sheet of the motor as *current per phase*.
+
+| | Current | Blue screw, from 0 towards 2 A |
+| --- | --- | --- |
+| **In PanterLA** | **0.7 A** | about one third of the way |
+| Upper limit in the printed box | 0.8 A | a little less than half of the way |
+| Rated current of the 17HE12-1204S | 1.2 A | a little more than half of the way |
+
+You set the rated current in the same way, by the scale or with the multimeter. Use it **only with the motor on the bench**, on a metal
+plate and away from printed parts, for example to test its full strength. Turn the screw **back to 0.7 A** before the motor goes into the box.
+
+If you use another motor, look up its rated current first and never go above it. The limit of 0.8 A for the printed box stays.
+
 ## 3.10 Check the wiring and test everything { #test }
 
 Do this while both lids are still off: now you can reach every wire.
