@@ -257,14 +257,21 @@ Everything stays **open** in this step. The lids go on only after the test in [s
 
 **You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, the motor, ferrules, a wire stripper and crimp pliers.
 
-1. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
-2. Lay the lid with the controller next to the box. Do not screw it on yet.
-3. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
-   controller.
-4. Lay the motor next to the box and lead its cable through the opening in the middle wall. Put a ferrule on each wire and connect:
-   black to **A+**, blue to **A-**, green to **B+**, red to **B-**. If the cable ends in a plug, cut it off.
+1. Set the controller while you can reach the back of its board, **before the first power-on**. Next to the heat sink are three small
+   switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Turn the blue current screw to about **0.7 A** on its 0 to 4 A scale: the motor
+   takes 1.2 A at most, and a higher setting can overheat it.
+2. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
+3. Lay the lid with the controller next to the box. Do not screw it on yet.
+4. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
+   controller. On the board, at the green terminal, DC+ is marked **VIN** and DC- is marked **GND**.
+5. Lay the motor next to the box and lead its cable through the opening in the middle wall. If the cable ends in a plug, cut it off.
+6. Put a ferrule on each motor wire. These wires are much thinner than the ferrule: strip about 3 cm, twist the strands and fold them
+   twice, so that four layers fill the ferrule, then crimp it.
+7. Connect the motor to the blue terminal: black to **A+**, blue to **A-**, green to **B+**, red to **B-**. Read the marks: the
+   terminals stand in the order **A+, A-, B-, B+**.
 
-**Check:** pull lightly on every wire at the controller. None comes out.
+**Check:** pull lightly on every wire at the controller. None comes out. The switches are OFF, ON, OFF, and the current screw is at
+about 0.7 A.
 
 ## 3.10 Check the wiring and test everything { #test }
 
@@ -279,8 +286,8 @@ Do this while both lids are still off: now you can reach every wire.
 | --- | --- | --- |
 | Jack plus | Plus connector (3 ways) | Red wire |
 | Jack minus | Minus connector (3 ways) | Black wire |
-| Plus connector | Controller DC+ | Red wire, in one twin ferrule with the +24 V wire of the fan |
-| Minus connector | Controller DC- | Black wire, in one twin ferrule with the minus wire of the fan |
+| Plus connector | Controller DC+ (VIN) | Red wire, in one twin ferrule with the +24 V wire of the fan |
+| Minus connector | Controller DC- (GND) | Black wire, in one twin ferrule with the minus wire of the fan |
 | Plus connector | Button, first wire | The button's own wire |
 | Button, second wire | Pump plus | Pump connector (2 ways) |
 | Pump minus | Minus connector | The pump's own wire |

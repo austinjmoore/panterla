@@ -52,10 +52,10 @@ take less. The mass is for all pieces, printed solid.
 
 | Picture | Part | File | Pieces | Time, each | Mass, g |
 | --- | --- | --- | ---: | ---: | ---: |
-| <img src="../images/print/BottleFrame-LeftBody.png" width="110" alt="Bottle frame, left end"> | Bottle frame, left end | [BottleFrame-LeftBody.step](print/BottleFrame-LeftBody.step) | 1 | 2 h 46 min | 88.5 |
+| <img src="../images/print/BottleFrame-LeftBody.png" width="110" alt="Bottle frame, far end"> | Bottle frame, far end | [BottleFrame-LeftBody.step](print/BottleFrame-LeftBody.step) | 1 | 2 h 46 min | 88.5 |
 | <img src="../images/print/BottleFrame-Body.png" width="110" alt="Bottle frame, middle module"> | Bottle frame, middle module | [BottleFrame-Body.step](print/BottleFrame-Body.step) | 2 | 2 h 54 min | 181.4 |
-| <img src="../images/print/BottleFrame-HeaterBody.png" width="110" alt="Heater frame, right end"> | Heater frame, right end | [BottleFrame-HeaterBody.step](print/BottleFrame-HeaterBody.step) | 1 | 2 h 28 min | 85.5 |
-| <img src="../images/print/StorageBox-LeftClampSpacer.png" width="110" alt="End spacer, left end of the bottle frame"> | End spacer, left end of the bottle frame | [StorageBox-LeftClampSpacer.step](print/StorageBox-LeftClampSpacer.step) | 1 | 8 min | 0.3 |
+| <img src="../images/print/BottleFrame-HeaterBody.png" width="110" alt="Heater frame, heater end"> | Heater frame, heater end | [BottleFrame-HeaterBody.step](print/BottleFrame-HeaterBody.step) | 1 | 2 h 28 min | 85.5 |
+| <img src="../images/print/StorageBox-LeftClampSpacer.png" width="110" alt="End spacer, far end of the bottle frame"> | End spacer, far end of the bottle frame | [StorageBox-LeftClampSpacer.step](print/StorageBox-LeftClampSpacer.step) | 1 | 8 min | 0.3 |
 | <img src="../images/print/MotorHousing-Box.png" width="110" alt="Drive box"> | Drive box | [MotorHousing-Box.step](print/MotorHousing-Box.step) | 1 | 5 h 41 min | 173.3 |
 | <img src="../images/print/MotorHousing-MotorLid.png" width="110" alt="Motor lid"> | Motor lid | [MotorHousing-MotorLid.step](print/MotorHousing-MotorLid.step) | 1 | 54 min | 23.6 |
 | <img src="../images/print/MotorHousing-ControllerLidStock.png" width="110" alt="Controller lid"> | Controller lid | [MotorHousing-ControllerLidStock.step](print/MotorHousing-ControllerLidStock.step) | 1 | 39 min | 14.8 |

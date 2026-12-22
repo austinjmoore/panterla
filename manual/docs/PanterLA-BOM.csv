@@ -15,7 +15,7 @@ Buy: Drive and electronics,13,Panel DC jack,"5.5 x 2.5 mm to match the supply pl
 Buy: Drive and electronics,14,"Lever connector, 3 ways","WAGO 221-413: one for plus, one for minus",2,€10.46 (pack),Amazon.de,https://www.amazon.de/dp/B01KI1I9QC
 Buy: Drive and electronics,15,"Lever connector, 2 ways",WAGO 221-412,1,€12.12 (pack),Amazon.de,https://www.amazon.de/dp/B0G59R3YXQ
 Buy: Drive and electronics,16,Wire,"Stranded copper 0.75 mm² (18 AWG), red and black twin cable; pull the pair apart for single wires",about 1 m,€18.99 (20 m roll),Amazon.de,https://www.amazon.de/dp/B0792YRG84
-Buy: Drive and electronics,17,Wire end ferrules,"For 0.75 mm² wire: the four motor wires in the controller terminals; crimp pliers needed; KNIPEX 97 99 906 box, 400 insulated ferrules","4, plus spares",€9.31 (box of 400),Amazon.de,https://www.amazon.de/dp/B077BRQ284
+Buy: Drive and electronics,17,Wire end ferrules,"0.75 mm² size: the four motor wires in the controller terminals; they are thin (AWG 26), so fold the stripped ends twice before crimping; crimp pliers needed; KNIPEX 97 99 906 box, 400 insulated ferrules","4, plus spares",€9.31 (box of 400),Amazon.de,https://www.amazon.de/dp/B077BRQ284
 Buy: Drive and electronics,18,Twin wire end ferrules,For two 0.75 mm² wires: supply and fan wire together in controller DC+ and DC-; use the grey 2 x 0.75 mm² size from the KNIPEX 97 99 908 box,"2, plus spares",€10.57 (box),Amazon.de,https://www.amazon.de/dp/B077BR29LB
 Buy: Fasteners and glue,19,"Screw M4x10, countersunk","Hex socket, ISO 10642 (DIN 7991), stainless A2; 2 for the drive box on the bath wall, 2 with nuts for the pump holder",4,"€8.99 (M4 kit: 20 each of M4x6 to M4x35 countersunk, nuts, washers, lock washers)","Amazon.de, M4 kit",https://www.amazon.de/dp/B0CR9SG6WK
 Buy: Fasteners and glue,20,"Screw M4x16, countersunk","Hex socket, ISO 10642 (DIN 7991), stainless A2; frames and roller brackets, each with a nut and lock washer",9,in the M4 kit,"Amazon.de, M4 kit",https://www.amazon.de/dp/B0CR9SG6WK
@@ -30,10 +30,10 @@ Buy: Fasteners and glue,25,"Epoxy glue, two-part","UHU Plus Schnellfest, 24 ml (
 Buy,,"Total, approx.",,,≈ €583,,
 Supplementary materials,1,Sealer,"DIAMANT dichtol WFT #1532, thin penetrating sealer for fine cracks and pores; makes printed parts watertight",1 l,€59.99,Amazon.de,https://www.amazon.de/dp/B09XBPHTTM
 Supplementary materials,2,Allen key set,"Wera 950 SPKL/9 SM N (05073593001), 1.5 to 10 mm; 2.5 mm for M4 countersunk, 2.5 mm for M3 socket heads",1 set,€28.80,Amazon.de,https://www.amazon.de/dp/B009ODV0OE
-Print: PETG,,"Bottle frame, left end","BottleFrame-LeftBody.step, 2 h 46 min each, 88.5 g in all",1,,,
+Print: PETG,,"Bottle frame, far end","BottleFrame-LeftBody.step, 2 h 46 min each, 88.5 g in all",1,,,
 Print: PETG,,"Bottle frame, middle module","BottleFrame-Body.step, 2 h 54 min each, 181.4 g in all",2,,,
-Print: PETG,,"Heater frame, right end","BottleFrame-HeaterBody.step, 2 h 28 min each, 85.5 g in all",1,,,
-Print: PETG,,"End spacer, left end of the bottle frame","StorageBox-LeftClampSpacer.step, 8 min each, 0.3 g in all",1,,,
+Print: PETG,,"Heater frame, heater end","BottleFrame-HeaterBody.step, 2 h 28 min each, 85.5 g in all",1,,,
+Print: PETG,,"End spacer, far end of the bottle frame","StorageBox-LeftClampSpacer.step, 8 min each, 0.3 g in all",1,,,
 Print: PETG,,Drive box,"MotorHousing-Box.step, 5 h 41 min each, 173.3 g in all",1,,,
 Print: PETG,,Motor lid,"MotorHousing-MotorLid.step, 54 min each, 23.6 g in all",1,,,
 Print: PETG,,Controller lid,"MotorHousing-ControllerLidStock.step, 39 min each, 14.8 g in all",1,,,

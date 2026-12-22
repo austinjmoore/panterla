@@ -8,13 +8,14 @@ by hand: lift the tank off, open it, pour, close it and lay it back.
 
 !!! danger "Water and mains power"
     The sous vide stick runs on mains power in the water. Plug it only into a socket protected by a residual current device (RCD).
-    Unplug it before you put your hands into the bath. Never run it or the pump without water.
+    **Unplug it before you put your hands into the water**, always. During the session your hands stay out of the water: you hold the
+    tank by its upper part and the bottles by their caps. Never run the stick or the pump without water.
 
 ## 6.1 Set up the controller once { #controller }
 
 The controller turns the tank **2 turns forward, pauses, 2 turns back, pauses**, again and again, and starts and stops as gently as it
 can. It keeps its settings when it is switched off, so you do this only once. The switches and the current are on the back of
-the controller board: set them before you [close the controller lid](drive-box.md#controller-lid). The settings you can change at
+the controller board: you set them in [step 3.9](drive-box.md#controller), before the lid is closed. The settings you can change at
 any time under the hinged cover. The values are those of the built machine; the controller manual is the ZK-SMC02 one.
 
 **Switches and current (power supply unplugged)**
@@ -61,7 +62,7 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
     reaches it runs along it into the motor.
 
     - **Your mark is the soft ring behind the star** (`DrumAdapter-StarGuard`): the water stays **below its lower edge**, always.
-      The shaft is about 3 cm above that edge.
+      The shaft is only about 1.5 cm above that edge.
     - In practice: the water covers the two steel rods of the rollers by **at most 1 cm**, measured with the tank, the bottles and
       the stick in the bath, and it reaches the **MIN** mark of the sous vide stick.
     - The level rises when you lay the tank in. Mark the right level on the inside of the bath once, fill to the mark every time,
@@ -91,17 +92,20 @@ Each step of your process is the same:
 
 1. **Pour in.** Stand the tank upright, open its lid and pour in the bottle of the next step. Close the lid.
 2. **Lay the tank on the rollers**, socket towards the turning star, and push it gently against the star until they catch. Start your
-   timer.
+   timer. Hold the tank by its upper part: only its underside is in the water, so your hands stay out of it.
 3. **Pour out.** At the end of the step lift the tank off the rollers, stand it upright, open the lid and pour the chemistry back
    into its bottle or into the waste, as your chemistry says.
 4. Go on with the next step.
+
+Something fell into the water, or you have to reach into it? Unplug the sous vide stick first.
 
 Times, temperatures, pre-wash and rinses come from the instructions of your chemistry. Treat the pouring time as part of each step,
 as the instructions do for rotary processing.
 
 ## 6.4 After the session { #after }
 
-1. Lift off the tank, press **RUN/STOP** on the controller, switch off the sous vide stick and the pump, and unplug the power supply.
+1. Lift off the tank, press **RUN/STOP** on the controller, switch off the sous vide stick and the pump, and unplug both the
+   stick and the power supply before you reach into the water.
 2. Rinse the tank, its lid and the reels, and leave them to dry.
 3. Lift off the rods with the tank, put everything into the bath, close its lid and put the machine away.
 

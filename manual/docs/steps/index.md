@@ -16,7 +16,7 @@ you go on.
 | [1.2 Test-fit the heater](frame.md#fit) | Check that your sous vide stick passes through the opening | draft |
 | [1.3 Print the bottle frames](frame.md#bottles) | Three parts, about 8.5 hours | draft |
 | [1.4 Join the four frames](frame.md#join) | 20 rivets made of filament | draft |
-| [1.5 Mark the holes on the bath wall](frame.md#mark) | Three marks at the back, one on the left, one on the right | draft |
+| [1.5 Mark the holes on the bath wall](frame.md#mark) | Three marks at the back, one at the heater end, one at the far end | draft |
 | [1.6 Drill the holes](frame.md#drill) | Five holes, 5 mm | draft |
 | [1.7 Screw the frame to the bath](frame.md#screw) | Five M4 screws and nuts: three at the back, one at each end | draft |
 | **[2. Rollers](rollers.md)** | | |
@@ -34,7 +34,7 @@ you go on.
 | [3.6 Put in the power jack and the button](drive-box.md#jack) | From outside, each with its spacer | draft |
 | [3.7 Connect the power](drive-box.md#power) | Three lever connectors | draft |
 | [3.8 Put in the fan and prepare its wires](drive-box.md#fan) | Into its slot, two screws, two twin ferrules | draft |
-| [3.9 Connect the controller and the motor](drive-box.md#controller) | Power, fan and motor to the controller, lids still open | draft |
+| [3.9 Connect the controller and the motor](drive-box.md#controller) | Switches and motor current, then power, fan and motor, lids still open | draft |
 | [3.10 Check the wiring and test everything](drive-box.md#test) | All connections in one table, then power on, before any lid is closed | draft |
 | [3.11 Close the controller lid](drive-box.md#controller-lid) | Gasket, lid, two screws, two plugs | draft |
 | [3.12 Put on the hinged cover](drive-box.md#hood) | One long screw through the hinge, over the closed lid | draft |

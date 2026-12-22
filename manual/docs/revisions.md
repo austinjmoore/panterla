@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 14 | 2026-12-22 | Corrections after a review. **Safety:** the motor shaft is only about 1.5 cm above the lower edge of the soft ring (the manual said 3 cm); the sous vide stick is unplugged whenever hands go into the water. **Drive box, step 3.9:** switches and motor current are set before the first power-on; the motor wires are folded to fill their ferrules; the marks on the controller terminals. The two ends of the machine are called heater end and far end everywhere. | Check the [water level](steps/use.md#ready) on your bath, and the current screw, the switches and the motor wires as in [3.9](steps/drive-box.md#controller) |
 | 13 | 2026-12-22 | A **Support me** button (Ko-fi) in the bottom corner of every page. | Nothing |
 | 12 | 2026-12-22 | How to support the project: [Ko-fi](https://ko-fi.com/nordiclab), in the Overview and the footer. | Nothing |
 | 11 | 2026-12-22 | **First release, PanterLA 1.0.** Print files, ready print sets and the parts list are also on the [release page](https://github.com/sasha-nordiclab/panterla/releases/tag/v1.0). | Nothing |

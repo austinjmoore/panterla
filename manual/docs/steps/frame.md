@@ -4,14 +4,15 @@
     Written from the CAD model; not yet checked on a real build.
 
 The frame holds the six bottles and the heater in the bath. It is made of four printed modules. Start with the smallest one, the
-heater frame: it shows in one short print whether your sous vide stick fits, before you print the rest.
+heater frame: it shows in one short print whether your sous vide stick fits, before you print the rest. In this manual the **heater end**
+is the end of the bath with the heater and the drive box, and the **far end** is the opposite one.
 
 **You need**
 
 | Part | Pieces | From |
 | --- | ---: | --- |
 | Heater frame, printed in PETG | 1 | [BottleFrame-HeaterBody.step](../print/BottleFrame-HeaterBody.step) |
-| Bottle frame, left end, printed in PETG | 1 | [BottleFrame-LeftBody.step](../print/BottleFrame-LeftBody.step) |
+| Bottle frame, far end, printed in PETG | 1 | [BottleFrame-LeftBody.step](../print/BottleFrame-LeftBody.step) |
 | Bottle frame, middle module, printed in PETG | 2 | [BottleFrame-Body.step](../print/BottleFrame-Body.step) |
 | Sous vide stick, sleeve at most Ø60 mm | 1 | [Parts](../bom.md) |
 | Bottle, 600 ml, for a test fit | 1 | [Parts](../bom.md) |
@@ -57,7 +58,7 @@ When the heater fits, print the other three modules.
 
 ## 1.3 Print the bottle frames { #bottles }
 
-1. Print one left end and two middle modules: PETG, 100 % infill, no supports, exactly as the files lie. It takes about 8.5 hours
+1. Print one far end and two middle modules: PETG, 100 % infill, no supports, exactly as the files lie. It takes about 8.5 hours
    and 270 g in all.
 2. Remove strings and burrs from the openings. Push a piece of 1.75 mm filament through every small hole in the side walls; clear
    the tight ones with a 2 mm drill.
@@ -67,8 +68,8 @@ When the heater fits, print the other three modules.
 ## 1.4 Join the four frames { #join }
 
 <figure markdown="span">
-  ![Left end, two middle modules and the heater frame in a row, plates down](../images/steps/frames-apart.png){ width="560" }
-  <figcaption>From front to back: left end, two middle modules, heater frame</figcaption>
+  ![Far end, two middle modules and the heater frame in a row, plates down](../images/steps/frames-apart.png){ width="560" }
+  <figcaption>From front to back: far end, two middle modules, heater frame</figcaption>
 </figure>
 
 The frames are riveted together with pieces of printing filament: no glue and no screws. Each piece goes through the holes of two
@@ -123,13 +124,13 @@ The frame does not stand on the bottom of the bath: it hangs on **five screws**,
    of the frame, so that it hangs level.
 4. Hold the frame there, or fix it with tape, and mark with a marker, through the holes in the frame:
     - **three holes in the rear wall** (2, 3 and 4 in the picture below);
-    - **one hole in the left end wall** (1), through the side of the heater frame;
-    - **one hole in the right end wall** (5), through the side of the last bottle frame.
-5. Take the frame out. There must be five marks: three at the back, one on the left, one on the right.
+    - **one hole in the end wall at the heater end** (1), through the side of the heater frame;
+    - **one hole in the end wall at the far end** (5), through the side of the last bottle frame.
+5. Take the frame out. There must be five marks: three at the back, one at the heater end, one at the far end.
 
 <figure markdown="span">
   ![The bath from above with the places of the five screws](../images/steps/five-screws.png){ width="560" }
-  <figcaption>From above: screw 1 in the left end wall, 2 to 4 in the rear wall, 5 in the right end wall</figcaption>
+  <figcaption>From above: screw 1 at the heater end, 2 to 4 in the rear wall, 5 at the far end</figcaption>
 </figure>
 
 **Check:** the three marks on the rear wall are in one line, about 48 mm below the top edge of the box.
@@ -150,8 +151,8 @@ The frame does not stand on the bottom of the bath: it hangs on **five screws**,
 </figure>
 
 1. Put the frame back into the box and push the five M4x16 screws through it **from the inside**: three through the rear
-   wall, one through the left and one through the right end wall. The heads sit in the recesses of the frame.
-2. On screw 5, at the end opposite the heater, put the thin printed spacer between the frame and the wall.
+   wall, one through the end wall at the heater end and one at the far end. The heads sit in the recesses of the frame.
+2. On screw 5, at the far end, put the thin printed spacer between the frame and the wall.
 3. On the outside, put a lock washer and a nut on each screw. Do them all up by hand first, then tighten them.
 
 The holes need no seal: they are above the water.
