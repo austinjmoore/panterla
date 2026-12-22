@@ -73,7 +73,7 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 ## Support the project
 
 PanterLA exists only thanks to the NordicLab community and its patrons. Their donations let me work on this project, live
-the way I do and make open projects independently, with no company or investor behind them. If you like this philosophy,
+the way I do and make open projects independently. If you like this philosophy,
 [become a monthly member or make a one-time donation on Ko-fi](https://ko-fi.com/nordiclab).
 
 ## Questions and problems
