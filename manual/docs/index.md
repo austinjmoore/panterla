@@ -57,8 +57,10 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 
 ![The drive box](images/overview/drive-box-front.jpg){ width="49%" } ![The drive box from the back](images/overview/drive-box-back.jpg){ width="49%" }
 
-!!! warning "Work in progress"
-    The manual is being written. Steps marked *draft* have not yet been followed on a real build.
+!!! warning "First release"
+    The author has built PanterLA and develops film with it; it now needs builds by other people to confirm it. If you build
+    one, tell us how it went in an [issue](https://github.com/sasha-nordiclab/panterla/issues). Steps marked *draft* are
+    written from the CAD model and have not yet been followed step by step on a real build.
 
 ## How to use this manual
 
