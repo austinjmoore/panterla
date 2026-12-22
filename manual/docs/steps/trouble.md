@@ -62,7 +62,7 @@ A few clicks when you lay the tank on the turning star are intended. They stop a
 | The sous vide stick does not start or reports an error | The water is below its **MIN** mark | Fill up to the [right level](use.md#ready), then look into the manual of the stick |
 | The water is near the motor shaft | Too much water, or the tank raised the level | Unplug everything and take water out until it is below the soft ring behind the star |
 | Water inside the drive box | It came in along the shaft or under a lid | Unplug everything, open the lids and let it dry completely. Check the gaskets, then repeat the [test](drive-box.md#test) before you close it |
-| Water drips outside the bath | A screw in the bath wall is loose or its seal is missing | Take water out, dry the place, check the seal and tighten the screw |
+| Water drips outside the bath | The water stands too high and reaches a hole in the bath wall | Unplug everything, take water out down to the [right level](use.md#ready) and dry the wall. If it still drips, find the hole and tighten its screw |
 
 ## Still stuck? { #ask }
 
