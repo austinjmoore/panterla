@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 13 | 2026-12-22 | A **Support me** button (Ko-fi) in the bottom corner of every page. | Nothing |
 | 12 | 2026-12-22 | How to support the project: [Ko-fi](https://ko-fi.com/nordiclab), in the Overview and the footer. | Nothing |
 | 11 | 2026-12-22 | **First release, PanterLA 1.0.** Print files, ready print sets and the parts list are also on the [release page](https://github.com/sasha-nordiclab/panterla/releases/tag/v1.0). | Nothing |
 | 10 | 2026-12-22 | Where to ask: questions and problems go to [GitHub issues](https://github.com/sasha-nordiclab/panterla/issues), linked in the footer of every page. | Nothing |
