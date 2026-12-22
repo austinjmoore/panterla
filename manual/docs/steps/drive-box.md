@@ -202,6 +202,12 @@ Now the parts inside the box. This is where everything goes:
 The connectors with levers (WAGO) sit in the pockets along the back wall. Strip each wire 11 mm, lift the lever, push the wire in up to
 the stop and close the lever. No ferrules here, one wire per opening.
 
+!!! warning "Plus and minus of the pump"
+    The pump has no protection against swapped wires: the wrong polarity can damage it. Check which of its wires is plus before you
+    connect it.
+
+All connections of the box are in the [wiring diagram](#test) in step 3.10.
+
 **You need:** the three lever connectors, red and black wire 0.75 mm², a wire stripper and cutters.
 
 | Connector | Wires |
@@ -257,6 +263,11 @@ Everything stays **open** in this step. The lids go on only after the test in [s
 
 **You need:** the controller, `MotorHousing-ControllerLidStock`, `-ZkGasket`, the motor, ferrules, a wire stripper and crimp pliers.
 
+<figure markdown="span">
+  ![Back of the controller: three switches at the top left, current screw right of the heat sink, motor and power terminals at the bottom](../images/steps/controller-board.svg){ width="640" }
+  <figcaption>The controller from the back. Drawing, not to scale: always go by the marks on your board</figcaption>
+</figure>
+
 1. Set the controller while you can reach the back of its board, **before the first power-on**. Next to the heat sink are three small
    switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Turn the blue current screw to about **0.7 A** on its 0 to 4 A scale: the motor
    takes 1.2 A at most, and a higher setting can overheat it.
@@ -282,6 +293,11 @@ Do this while both lids are still off: now you can reach every wire.
 
 **Compare every connection**
 
+<figure markdown="span">
+  ![Wiring diagram: power jack, pump button and pump on three lever connectors, controller with fan and motor](../images/steps/wiring.svg){ width="720" }
+  <figcaption>All wires of the drive box. The button switches the plus wire of the pump</figcaption>
+</figure>
+
 | From | To | How |
 | --- | --- | --- |
 | Jack plus | Plus connector (3 ways) | Red wire |
@@ -302,12 +318,15 @@ Do this while both lids are still off: now you can reach every wire.
 
 1. Lay the motor so that its shaft turns freely, and keep your fingers and all wires away from the fan.
 2. Plug the power supply into the jack. The display of the controller lights up and the fan runs.
-3. Start the motor on the controller. The shaft turns evenly. Change the speed and the direction once.
+3. Turn the knob of the controller slowly to one side, then to the other: the shaft turns evenly in both directions. A new controller
+   obeys only the knob, its **CW** and **CCW** buttons do nothing until you [set it up](use.md#controller). If yours is already set up,
+   press **CW** instead, and **RUN/STOP** to stop.
 4. Press the pump button for **one second** and press it again to stop: you hear the pump run. Do not let it run longer without water.
 5. Unplug the power supply.
 
 !!! danger "Something is hot, smells or stays dark"
-    Unplug the power supply at once and compare the table again. Do not close the lids before everything works.
+    Unplug the power supply at once and compare the table again. Do not close the lids before everything works. Common faults and their
+    causes are in [7. If something does not work](trouble.md).
 
 **Check:** the controller, the fan, the motor and the pump all worked, and the power supply is unplugged again.
 

@@ -15,13 +15,17 @@ already passed its test in [step 3.10](drive-box.md#test).
 4. Fill the bath with water to just over the steel rods, at most 1 cm above them; it must reach the **MIN** mark of the sous vide
    stick. The water must never come near the motor shaft: see the
    [water level](use.md#ready) rule.
-5. Plug in the power supply and start the motor: the tank turns evenly on the rollers and the water stays in the bath.
+5. Plug in the power supply. With a new controller, enter the settings of [step 6.1](use.md#controller) now: before that its buttons do
+   not start the motor.
+6. Press **CW**: the tank turns evenly on the rollers and the water stays in the bath.
+
+Something is not right? See [7. If something does not work](trouble.md).
 
 **Check:** the tank turns without rubbing on the bottle frame, and no water drips anywhere outside the bath.
 
 ## Now develop { #develop }
 
-Set up the controller once and develop your first film: [6. Using it](use.md).
+The controller is set up. Develop your first film: [6. Using it](use.md).
 
 <figure markdown="span">
   ![Your PanterLA, finished: tank on the rollers, six bottles, the sous vide stick and the drive box in one bath](../images/overview/machine-finished.jpg){ width="640" }

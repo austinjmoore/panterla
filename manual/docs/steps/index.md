@@ -48,3 +48,4 @@ you go on.
 | [6.2 Get ready](use.md#ready) | Water, bottles, pump on, warm-up, film in the tank | draft |
 | [6.3 Develop](use.md#develop) | Pour in, lay the tank on the turning star, pour out; the motor never stops | draft |
 | [6.4 After the session](use.md#after) | Switch off, rinse, pack away | draft |
+| **[7. If something does not work](trouble.md)** | Power, motor, tank, pump, water: what you see, why, and what to do | draft |
