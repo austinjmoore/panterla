@@ -70,6 +70,12 @@ work safer either: you still pick up the bottles and pour the chemistry by hand,
 4. Follow the chapters in order: [Assembly](steps/index.md).
 5. Built from an older version? [Revisions](revisions.md) says what to print again.
 
+## Support the project
+
+PanterLA exists only thanks to the NordicLab community and its patrons. Their donations let me work on this project, live
+the way I do and make open projects independently, with no company or investor behind them. If you like this philosophy,
+[become a monthly member or make a one-time donation on Ko-fi](https://ko-fi.com/nordiclab).
+
 ## Questions and problems
 
 Stuck at a step, found a mistake in the manual, or a part does not fit? [Open an issue on GitHub](https://github.com/sasha-nordiclab/panterla/issues): say which step

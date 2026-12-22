@@ -3,7 +3,7 @@ site_url: https://panterla.nordiclab.org/
 site_description: Open-source automatic film developing machine. Build manual, parts list and print files.
 repo_url: https://github.com/sasha-nordiclab/panterla
 edit_uri: ""
-copyright: 'Revision 11, 2026-12-22, <a href="https://panterla.nordiclab.org/revisions/">what changed</a>.<br>Questions or problems: <a href="https://github.com/sasha-nordiclab/panterla/issues">open an issue on GitHub</a>.<br>Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells PanterLA machines, kits and parts.'
+copyright: 'Revision 12, 2026-12-22, <a href="https://panterla.nordiclab.org/revisions/">what changed</a>.<br>Questions or problems: <a href="https://github.com/sasha-nordiclab/panterla/issues">open an issue on GitHub</a>. Made possible by NordicLab patrons: <a href="https://ko-fi.com/nordiclab">support on Ko-fi</a>.<br>Copyright 2026 sasha-nordiclab. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: non-commercial use only; only the author sells PanterLA machines, kits and parts.'
 theme:
   name: material
   custom_dir: overrides

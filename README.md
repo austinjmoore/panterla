@@ -9,6 +9,7 @@ that a sous vide stick keeps at process temperature.
 
 - **Build manual:** https://panterla.nordiclab.org/
 - **Questions and problems:** [open an issue](https://github.com/sasha-nordiclab/panterla/issues)
+- **Support the project:** [Ko-fi](https://ko-fi.com/nordiclab)
 
 ## What it does
 
@@ -65,6 +66,12 @@ possible, and it will not grow extra features.
 The manual lists every part with a link to a shop, every printed part with its file, and every step with pictures:
 [Parts](https://panterla.nordiclab.org/bom/), [3D printing](https://panterla.nordiclab.org/printing/),
 [Before you start](https://panterla.nordiclab.org/start/), [Assembly](https://panterla.nordiclab.org/steps/).
+
+## Support the project
+
+PanterLA exists only thanks to the NordicLab community and its patrons. Their donations let me work on this project, live
+the way I do and make open projects independently, with no company or investor behind them. If you like this philosophy,
+[become a monthly member or make a one-time donation on Ko-fi](https://ko-fi.com/nordiclab).
 
 ## Status
 
