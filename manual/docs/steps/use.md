@@ -26,7 +26,7 @@ The three small switches S1 to S3 and the blue current screw sit on the board of
 | --- | --- | --- | --- |
 | **OFF** | **ON** | **OFF** | **8**, so one turn of the motor is 1600 steps |
 
-Set the current screw to about **0.7 A**: enough to turn a full tank without overheating the printed box around the motor. How to do
+Set the current screw to **1.2 A**, the rated current of the motor. How to do
 it, by the scale or with a multimeter: [Motor current](drive-box.md#current).
 
 **Settings (power supply plugged in)**
@@ -86,8 +86,8 @@ it down and stops it. Do not turn the knob while it runs: in this mode the knob 
 
 !!! tip "The motor never stops"
     Leave the motor running for the whole session: you take the tank off and lay it back while the star turns. When the socket
-    meets the star, the motor may slip a few steps and click until the two catch each other. This is intended: the low current of the
-    motor and the slowest start and stop of [6.1](#controller) make it slip instead of pushing. Do not press RUN/STOP between the steps.
+    meets the star, the motor may slip a few steps and click until the two catch each other. This is intended: the slowest
+    start and stop of [6.1](#controller) let it slip instead of pushing. Do not press RUN/STOP between the steps.
 
 Each step of your process is the same:
 

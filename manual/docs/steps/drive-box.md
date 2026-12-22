@@ -269,7 +269,7 @@ Everything stays **open** in this step. The lids go on only after the test in [s
 </figure>
 
 1. Set the controller while you can reach the back of its board, **before the first power-on**. Next to the heat sink are three small
-   switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Set the blue current screw to about **0.7 A** as described in
+   switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Set the blue current screw to **1.2 A** as described in
    [Motor current](#current) below.
 2. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
 3. Lay the lid with the controller next to the box. Do not screw it on yet.
@@ -282,21 +282,22 @@ Everything stays **open** in this step. The lids go on only after the test in [s
    terminals stand in the order **A+, A-, B-, B+**.
 
 **Check:** pull lightly on every wire at the controller. None comes out. The switches are OFF, ON, OFF, and the current screw is at
-about 0.7 A.
+1.2 A.
 
 ### Motor current { #current }
 
-The current decides how strong the motor is and how hot it gets. A new controller can be set far too high for this motor.
+The current decides how strong the motor is and how hot it gets. PanterLA runs the motor at its rated current, **1.2 A** (17HE12-1204S). A new
+controller can be set much higher than that.
 
-!!! warning "Too much current softens the box"
-    The motor sits in printed PETG, which becomes soft at about 70 to 80 °C. The motor itself would survive that, the box would not. Stay at
-    about **0.7 A** and never go above **0.8 A**, even though the motor is rated for 1.2 A.
+!!! warning "The motor gets hot"
+    Never set more than 1.2 A, and do not touch the motor after a session. It sits in printed PETG, which becomes soft at about 70 to 80 °C:
+    keep the fan running whenever the machine has power, and check the motor mount after the first hour, as below.
 
 **With the scale on the board** (enough to start with)
 
 1. Unplug the power supply.
 2. With a small screwdriver turn the blue screw gently anticlockwise to its stop: this is **0**. Do not force it.
-3. Turn it clockwise. **2 A** is at the top of the scale, so 0.7 A is about **one third of the way from 0 to 2 A**, as in the drawing above.
+3. Turn it clockwise. **2 A** is at the top of the scale, so 1.2 A is **a little more than half of the way from 0 to 2 A**, as in the drawing above.
 
 **With a multimeter** (exact, the scale is coarse)
 
@@ -306,27 +307,14 @@ Do this in [step 3.10](#test), after the first test has gone well.
 2. Set the multimeter to **AC current** and plug its leads into **COM** and the **10 A** socket. Connect one lead to A+ and the other to the
    black wire, so that the current flows through the meter. Fix both so that they cannot slip off.
 3. Plug in the power supply and let the motor turn steadily at about 75 rpm.
-4. Turn the blue screw slowly until the meter shows **0.7 A**.
+4. Turn the blue screw slowly until the meter shows **1.2 A**.
 5. **Unplug the power supply first**, then take the meter out and put the black wire back into A+. If the meter comes off while the motor
    has power, the controller can be destroyed.
 
-**Check with a full tank:** the tank turns without slipping. If it slips although it runs freely, turn the screw up in very small steps, up to
-0.8 A at most. After the first hour look at the box: the motor must sit as firmly as before, with no dents under its screws.
+**Check with a full tank:** the tank turns without slipping. After the first hour unplug the power supply and
+look at the box: the motor must sit as firmly as before, with no dents under its screws. If the plastic has become soft, turn the current down.
 
-**Rated current of the motor**
-
-The rated current is the most the motor may get for long, not the value to run it at. It is in the data sheet of the motor as *current per phase*.
-
-| | Current | Blue screw, from 0 towards 2 A |
-| --- | --- | --- |
-| **In PanterLA** | **0.7 A** | about one third of the way |
-| Upper limit in the printed box | 0.8 A | a little less than half of the way |
-| Rated current of the 17HE12-1204S | 1.2 A | a little more than half of the way |
-
-You set the rated current in the same way, by the scale or with the multimeter. Use it **only with the motor on the bench**, on a metal
-plate and away from printed parts, for example to test its full strength. Turn the screw **back to 0.7 A** before the motor goes into the box.
-
-If you use another motor, look up its rated current first and never go above it. The limit of 0.8 A for the printed box stays.
+If you use another motor, set the current to the *current per phase* in its data sheet and never above it.
 
 ## 3.10 Check the wiring and test everything { #test }
 
