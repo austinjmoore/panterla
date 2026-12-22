@@ -5,6 +5,7 @@ says which parts to print again.
 
 | Revision | Date | What changed | What to do |
 | --- | --- | --- | --- |
+| 16 | 2026-12-22 | **Motor current:** how to set it, by the scale or with a multimeter ([3.9](steps/drive-box.md#current)). The limit is now 0.8 A, because more heat softens the printed box; revision 15 allowed up to 1 A when the tank slips. | If you set the current above 0.8 A, turn it back to 0.7 A |
 | 15 | 2026-12-22 | New chapter [7. If something does not work](steps/trouble.md). **Drive box:** a wiring diagram in step 3.10 and a drawing of the controller board in 3.9; a new controller obeys only its knob until it is set up, so the test in 3.10 uses the knob and chapter 5 sets the controller up before the motor is started; the pump can be damaged by swapped wires. | Nothing |
 | 14 | 2026-12-22 | Corrections after a review. **Safety:** the motor shaft is only about 1.5 cm above the lower edge of the soft ring (the manual said 3 cm); the sous vide stick is unplugged whenever hands go into the water. **Drive box, step 3.9:** switches and motor current are set before the first power-on; the motor wires are folded to fill their ferrules; the marks on the controller terminals. The two ends of the machine are called heater end and far end everywhere. | Check the [water level](steps/use.md#ready) on your bath, and the current screw, the switches and the motor wires as in [3.9](steps/drive-box.md#controller) |
 | 13 | 2026-12-22 | A **Support me** button (Ko-fi) in the bottom corner of every page. | Nothing |

@@ -29,7 +29,8 @@ You also need:
 | Fine sandpaper | [3.4](steps/drive-box.md#leg) |
 | Disposable gloves | [3.4](steps/drive-box.md#leg), epoxy |
 | Safety glasses | drilling and cutting |
-| Multimeter (optional) | [3.10](steps/drive-box.md#test), a short circuit check before the first power-on |
+| Small screwdriver | [3.9](steps/drive-box.md#current), the current screw of the controller |
+| Multimeter (optional) | [3.9](steps/drive-box.md#current), the motor current; [3.10](steps/drive-box.md#test), a short circuit check before the first power-on |
 
 ## What you should be able to do
 

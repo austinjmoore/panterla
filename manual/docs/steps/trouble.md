@@ -27,7 +27,7 @@ Find what you see in the tables and try the causes from top to bottom.
 | It does not make 2 full turns each way, or makes more | The switches and `F-09` do not match | Switches OFF, ON, OFF; `F-09` = `160`, `F-02` and `F-04` = `3200` |
 | It knocks at every change of direction | Start and stop are too hard | Set `F-12` to `001` |
 | The speed is suddenly different | Somebody turned the knob while the motor was running | Set `F-03` and `F-05` to `75.0` again |
-| It is too hot to touch | The current is set too high | Turn the current screw back to about 0.7 A, never above the 1.2 A of the motor |
+| It is too hot to touch | The current is set too high | Stop the machine: a hot motor softens the printed box. Set the current to about 0.7 A, never above 0.8 A ([Motor current](drive-box.md#current)) |
 
 It does not matter which way the motor turns first: it goes both ways.
 
@@ -39,7 +39,7 @@ A few clicks when you lay the tank on the turning star are intended. They stop a
 | --- | --- | --- |
 | It clicks on and on, the tank does not turn | The tank is not pushed against the star | Push it gently towards the star until they catch |
 | | The tank rubs on something or lies unevenly | Unplug, turn the tank by hand and set the tyres again ([2.5](rollers.md#tank)) |
-| | The current is set too low | Turn the current screw up a little, up to 1 A |
+| | The current is set too low | Turn the current screw up in very small steps, up to 0.8 A at most ([Motor current](drive-box.md#current)) |
 | The star turns, but the socket slips on the tank | The socket does not sit completely on its four pegs | Dry the end of the tank and press the socket onto the pegs again ([3.3](drive-box.md#wall)) |
 | The motor turns, the star does not | The flat sides of star and shaft do not match | Put the star on again ([3.15](drive-box.md#star)) |
 | The tank wanders along the rods | No tyre stops at the raised ring | Set one tyre on each rod against the ring ([2.5](rollers.md#tank)) |

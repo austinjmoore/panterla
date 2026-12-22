@@ -269,8 +269,8 @@ Everything stays **open** in this step. The lids go on only after the test in [s
 </figure>
 
 1. Set the controller while you can reach the back of its board, **before the first power-on**. Next to the heat sink are three small
-   switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Turn the blue current screw to about **0.7 A** on its 0 to 4 A scale: the motor
-   takes 1.2 A at most, and a higher setting can overheat it.
+   switches: **1 OFF, 2 ON, 3 OFF** (8 microsteps). Set the blue current screw to about **0.7 A** as described in
+   [Motor current](#current) below.
 2. Lay the thin gasket under the rim of the controller and press the controller into the lid from above until it snaps in.
 3. Lay the lid with the controller next to the box. Do not screw it on yet.
 4. Take the two ferrules you prepared in [step 3.8](#fan). Screw the **plus pair into DC+** and the **minus pair into DC-** of the
@@ -283,6 +283,35 @@ Everything stays **open** in this step. The lids go on only after the test in [s
 
 **Check:** pull lightly on every wire at the controller. None comes out. The switches are OFF, ON, OFF, and the current screw is at
 about 0.7 A.
+
+### Motor current { #current }
+
+The current decides how strong the motor is and how hot it gets. A new controller can be set far too high for this motor.
+
+!!! warning "Too much current softens the box"
+    The motor sits in printed PETG, which becomes soft at about 70 to 80 °C. The motor itself would survive that, the box would not. Stay at
+    about **0.7 A** and never go above **0.8 A**, even though the motor is rated for 1.2 A.
+
+**With the scale on the board** (enough to start with)
+
+1. Unplug the power supply.
+2. With a small screwdriver turn the blue screw gently anticlockwise to its stop: this is **0**. Do not force it.
+3. Turn it clockwise. **2 A** is at the top of the scale, so 0.7 A is about **one third of the way from 0 to 2 A**, as in the drawing above.
+
+**With a multimeter** (exact, the scale is coarse)
+
+Do this in [step 3.10](#test), after the first test has gone well.
+
+1. Unplug the power supply and take the black motor wire out of **A+**.
+2. Set the multimeter to **AC current** and plug its leads into **COM** and the **10 A** socket. Connect one lead to A+ and the other to the
+   black wire, so that the current flows through the meter. Fix both so that they cannot slip off.
+3. Plug in the power supply and let the motor turn steadily at about 75 rpm.
+4. Turn the blue screw slowly until the meter shows **0.7 A**.
+5. **Unplug the power supply first**, then take the meter out and put the black wire back into A+. If the meter comes off while the motor
+   has power, the controller can be destroyed.
+
+**Check with a full tank:** the tank turns without slipping. If it slips although it runs freely, turn the screw up in very small steps, up to
+0.8 A at most. After the first hour look at the box: the motor must sit as firmly as before, with no dents under its screws.
 
 ## 3.10 Check the wiring and test everything { #test }
 

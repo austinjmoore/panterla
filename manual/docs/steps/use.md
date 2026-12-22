@@ -26,7 +26,8 @@ The three small switches S1 to S3 and the blue current screw sit on the board of
 | --- | --- | --- | --- |
 | **OFF** | **ON** | **OFF** | **8**, so one turn of the motor is 1600 steps |
 
-Set the current screw low, to about **0.7 A** on its 0 to 4 A scale: enough to turn a full tank, and the motor stays only warm.
+Set the current screw to about **0.7 A**: enough to turn a full tank without overheating the printed box around the motor. How to do
+it, by the scale or with a multimeter: [Motor current](drive-box.md#current).
 
 **Settings (power supply plugged in)**
 
