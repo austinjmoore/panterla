@@ -2,7 +2,7 @@
 
 **Budget:** about €583 for all parts and filament; about €672 with the supplementary materials (sealer, Allen keys). If you already have a JOBO 1500-series tank and reels, take off about €160 (tank €79.90, four reels €79.60): about €423 for the machine, €512 with the supplementary materials. These totals are what the parts cost in the EU, December 2026, without shipping; there is no US total yet.
 
-**Buying in the US:** the shop links below go to sellers that serve the US, with two exceptions: for the bath (1) and the pump (3) no US seller was found, so they link to the European shops. Prices in dollars were read on the shop pages in December 2026 or earlier that autumn. A price marked "in the EU" is the original euro price, for orientation only. Except for the fan (10), the Amazon.com links were picked by listing title: stock, price and seller were not checked, so read the listing before you order.
+**Buying in the US:** the shop links below go to sellers that serve the US, with two exceptions: the original bath box (1) and the pump (3) have no known US seller, so they link to European shops. The bath also lists an untested US candidate. Prices in dollars were read on the shop pages in December 2026 or earlier that autumn. A price marked "in the EU" is the original euro price, for orientation only. Except for the fan (10), the Amazon.com links were picked by listing title: stock, price and seller were not checked, so read the listing before you order.
 
 **Printed parts:** the files, settings and print times are on the [3D printing](printing.md) page.
 
