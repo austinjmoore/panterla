@@ -2,7 +2,7 @@
 
 Measures how much turning force two rings of magnets pass across a gap before they slip. No motor, electronics or water needed.
 
-![Exploded view, from the bottom: test stand, shim, tank ring, lever](exploded.svg)
+![Exploded view seen from below. From the bottom up: test stand, shim, tank ring, lever](exploded.svg)
 
 ## What you need
 
