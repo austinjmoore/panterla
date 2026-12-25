@@ -16,30 +16,36 @@ It does **not** switch the sous vide stick. No mains voltage comes near this boa
 | Block | Choice | Why |
 | --- | --- | --- |
 | Processor | ESP32-S3-WROOM-1 | Built-in USB for programming, Wi-Fi for reading logs (off by default) |
-| Motor driver | [TMC2209](https://www.analog.com/en/products/tmc2209.html), QFN-28, JLCPCB [C2150710](https://jlcpcb.com/partdetail/2242757-TMC2209_LAT/C2150710) | Quiet; current set in software; cuts the current when the motor stands still |
+| Motor interface | Level shifting for speed (PWM), direction and pulse feedback, plus a switched 24 V feed | The motor has its own driver inside, so the board needs none |
 | 3.3 V supply | AP63203WU, JLCPCB [C780769](https://jlcpcb.com/partdetail/DiodesIncorporated-AP63203WU7/C780769) | Takes 24 V directly; 2 A output against the 0.5 A the processor module needs |
 | Temperature | Two DS18B20 waterproof probes | Cheap, sealed, and long wires are fine |
 | Display and input | 128 x 64 OLED, rotary knob with push, one start/stop button | Usable without a phone |
 | Pump switch | N-channel MOSFET with flyback diode, 2 A | Leave unpopulated if the pump goes |
 | Sound | Small buzzer | Step alarms |
 
-TMC2209 and AP63203 are parts JLCPCB can assemble. Stock and prices have not been checked.
+JLCPCB can assemble the AP63203. Its stock and price have not been checked.
 
 ## Power
 
 - 24 V DC, 2 A supply, through the present 5.5 x 2.5 mm jack.
 - Reverse polarity protection, a resettable fuse and a surge clamp at the input.
-- At least 100 µF next to the motor driver. The driver is specified to 29 V, so the surge clamp alone may not protect it: check this in the
-  schematic.
+- At least 100 µF next to the motor connector.
 
 ## Motor
 
-- Motor: STEPPERONLINE 17HE15-1504S, 1.5 A, 2.3 Ω per phase.
-- Sense resistors 0.15 Ω, which cap the current near 1.3 A RMS.
-- Start at 1.0 A RMS when turning and half of that when standing still. Estimated motor heat: about 4.6 W turning, 1.2 W standing.
-  The present setup makes about 7 W.
-- The motor must be stronger than the magnetic drive, so that the magnets slip first. Set the final current after the bench test.
-- The driver's enable input is pulled to "off", so the motor stays off until the firmware is running.
+A brushless geared motor replaces the stepper. Turning the tank needs steady torque at about 75 rpm, not exact positions, and the
+stepper's one advantage was a ready-made controller that this board replaces.
+
+- **Candidate:** [NFP-JGB37-3525-CE, 24 V, 50:1](https://microdcmotors.com/product/dc-electric-gear-motors-model-nfp-jgb37-3525-ce): rated 85 rpm
+  and 0.7 Nm at up to 0.4 A, about $28. Speed, direction and pulse wires; driver built in.
+- **Why brushless:** the motor reverses well over 1,000 times an hour, which is hard on brushes.
+- **Torque:** the rating is about three times the estimated slip torque of the magnetic drive, so the magnets slip before the motor stalls.
+- **Reversing:** slow to a stop, wait, change direction, then speed up. Never switch direction at speed: play in the gears would knock.
+- **Counting turns:** use the motor's pulse output. Being a few degrees out does not matter.
+- **Safe start:** the 24 V feed to the motor stays off until the firmware is running.
+
+Check on a sample before the box is modelled: body length (not stated by the seller), noise, how slowly it runs smoothly, how it behaves
+when reversed, and pulses per turn. The output shaft is off centre, which the box must allow for.
 
 ## Temperature
 
@@ -53,9 +59,9 @@ but keeps metal and cable out of the developer.
 
 | Function | GPIO |
 | --- | --- |
-| Motor STEP, DIR, ENABLE | 4, 5, 6 |
-| Motor driver UART TX, RX | 17, 18 |
-| Motor driver DIAG | 7 |
+| Motor speed (PWM), direction | 4, 5 |
+| Motor 24 V feed | 6 |
+| Motor pulse input | 7 |
 | Display SDA, SCL | 8, 9 |
 | Knob A, B, push | 10, 11, 12 |
 | Start/stop button | 13 |

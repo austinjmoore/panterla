@@ -15,5 +15,7 @@ A modified version of [PanterLA](https://github.com/sasha-nordiclab/panterla) by
 3. Fix the board outline and connector positions to suit the box, then draw the schematic and layout.
 4. Write and test the firmware.
 
-The smaller changes from the review (longer motor, drill templates, screws in place of rivets and epoxy) go in with step 2,
+The stepper gives way to a brushless geared motor; see the [board specification](control-board/README.md#motor).
+
+The smaller changes from the review (drill templates, screws in place of rivets and epoxy) go in with step 2,
 because they touch the same parts. Whether the pump stays depends on a water test with the sous vide stick alone.
