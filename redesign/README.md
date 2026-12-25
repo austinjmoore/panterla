@@ -6,13 +6,13 @@ A modified version of [PanterLA](https://github.com/sasha-nordiclab/panterla) by
 | Folder | What | State |
 | --- | --- | --- |
 | [magnetic-drive](magnetic-drive/README.md) | Bench test for turning the tank through a solid wall | Ready to print |
-| [rollers](rollers/README.md) | Pool cleaner bearings in place of the printed tyres | Ready to try |
+| [rollers](rollers/README.md) | Pool cleaner bearings with thin TPU tires, in place of the solid printed tyres | Ready to try |
 | [control-board](control-board/README.md) | Specification for a board that replaces the ZK-SMC02 | Draft, no schematic yet |
 
 ## Order of work
 
 1. Print the magnetic drive test and measure when it slips.
-2. Use that result to set the wall thickness and motor position, then model the new drive box.
+2. Use that result to set the wall thickness and motor position (2.4 mm higher if the new rollers are used), then model the new drive box.
 3. Fix the board outline and connector positions to suit the box, then draw the schematic and layout.
 4. Write and test the firmware.
 
