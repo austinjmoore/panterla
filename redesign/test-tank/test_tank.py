@@ -13,9 +13,12 @@ OUT = HERE / "print"
 # Pipe: 4 inch schedule 40 ABS, cut square
 PIPE_OD, PIPE_ID = 114.3, 102.4
 
-# Core that carries the reels. MEASURE THESE with the fit gauge and your own reels.
-CORE_D = 24.4                  # JOBO's own core is about 24.5 (one forum measurement)
-REELS_LEN = 176.0              # stacked length of the reels
+# Core that carries the reels. NordicLab's OpenReel Jobo 35/120 has a 25.3 hole, is 90 across and
+# 42.5 high when set for 35 mm film (measured in its STEP files), so four are 170 long.
+REEL_BORE, REEL_D, REEL_H = 25.3, 90.0, 42.5
+FILM_R = 18.25                 # hub of the reel: no film sits closer to the axis than this
+CORE_D = 24.5                  # JOBO's own core is about 24.5 (one forum measurement)
+REELS_LEN = 176.0              # room for the reels; the collar takes up what is left
 COLLAR_LEN = 8.0
 
 # Magnets, as in ../magnetic-drive/coupling_test.py
@@ -105,7 +108,7 @@ def gasket():
 def gauge():
     """Three steps to try in the hole of a reel."""
     g = wp()
-    for i, d in enumerate((24.9, 24.6, 24.3)):
+    for i, d in enumerate((25.1, 24.8, 24.5)):
         g = g.union(wp(i * 10).circle(d / 2).extrude(10))
     return g.cut(wp().circle(8).extrude(30))
 

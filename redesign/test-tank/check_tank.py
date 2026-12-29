@@ -23,9 +23,12 @@ inside = t.wp(-t.RECESS).circle(t.PIPE_ID / 2).extrude(t.INSIDE + t.RECESS)
 for name in ("drive cap", "hose cap", "core", "collar"):
     inside = inside.cut(parts[name])
 R = t.PIPE_ID / 2
-for depth in (25, 30, 32, 34, 36, 38, 40):
+need = R - t.FILM_R
+print(f"Four reels: {4 * t.REEL_H:.0f} mm in {t.REELS_LEN:.0f} mm; play on the core {t.REEL_BORE - t.CORE_D:.1f} mm; "
+      f"{R - t.REEL_D / 2:.1f} mm to the pipe; all film is wet from {need:.0f} mm depth")
+for depth in (25, 30, need, 34, 36, 37, 38, 40):
     box = cq.Workplane().box(300, 300, 600).translate((0, -R + depth - 150, 0))
-    print(f"depth {depth} mm: {inside.intersect(box).val().Volume() / 1000:.0f} mL, wets film beyond {R - depth:.0f} mm from the axis")
+    print(f"depth {depth:.0f} mm: {inside.intersect(box).val().Volume() / 1000:.0f} mL, wets film beyond {R - depth:.0f} mm from the axis")
 
 # Light: random rays through the port in its own plane set must all meet plastic
 rng = np.random.default_rng(1)
@@ -64,6 +67,7 @@ def ordered(wire):
 
 S, OX, OY = 3.0, 190, 235
 COL = {"drive cap": "#e9b872", "hose cap": "#e9b872", "pipe": "#8a8f98", "core": "#6fa8dc", "collar": "#93c47d"}
+SHIFT = 4 * t.REEL_H - t.REELS_LEN        # the collar slides up to the last reel
 X = lambda z: OX + S * z
 Y = lambda y: OY - S * y
 out = []
@@ -72,17 +76,18 @@ def rect(z0, z1, y0, y1, fill, extra="", stroke="#333"):
 rect(-t.RECESS, t.INSIDE, -R, -R + 37, "#cfe3f7", 'fill-opacity="0.6"', "none")
 n_reels, z0 = 4, t.CORE_START + t.ROTOR_T
 for i in range(n_reels):
-    w = t.REELS_LEN / n_reels
+    w = t.REEL_H
     for sgn in (1, -1):
-        a, b = sorted((sgn * t.CORE_D / 2, sgn * 47))
-        rect(z0 + i * w + 1, z0 + (i + 1) * w - 1, a, b, "none", 'stroke-dasharray="5 4"')
+        a, b = sorted((sgn * t.REEL_BORE / 2, sgn * t.REEL_D / 2))
+        rect(z0 + i * w + 0.5, z0 + (i + 1) * w - 0.5, a, b, "none", 'stroke-dasharray="5 4"')
 plane = cq.Workplane("YZ").rect(400, 1200).extrude(0.01)
 for name, part in parts.items():
     for f in part.intersect(plane).faces("<X").vals():
         d = ""
         for w in [f.outerWire(), *f.innerWires()]:
             q = ordered(w)
-            d += "M" + "L".join(f"{X(v.z):.1f} {Y(v.y):.1f}" for v in q) + "Z"
+            dz = SHIFT if name == "collar" else 0
+            d += "M" + "L".join(f"{X(v.z + dz):.1f} {Y(v.y):.1f}" for v in q) + "Z"
         out.append(f'<path d="{d}" fill="{COL[name]}" fill-rule="evenodd" stroke="#333" stroke-width="0.8"/>')
 cap_out = -t.DRIVE_T
 rect(cap_out - 1, cap_out, -6, 6, "#c27ba0")                         # shim
@@ -104,7 +109,7 @@ label("hose", 845, 395, t.INSIDE + t.HOSE_T - 2, -t.PORT_OUT)
 label("magnets, 6 mm apart", 90, 455, -3, -t.MAG_R)
 label("core and magnet disc", 300, 455, 40, -10)
 label("reels", 470, 455, 110, -30)
-label("TPU collar", 640, 455, t.INSIDE - 5, -17)
+label("TPU collar", 640, 455, t.INSIDE - 11, -17)
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 475" font-family="sans-serif" font-size="14">'
        '<rect width="900" height="475" fill="#fff"/>' + "".join(out) + "</svg>")
 (t.HERE / "section.svg").write_text(svg)

@@ -6,16 +6,15 @@ been printed or tested yet.
 
 ![Section through the tank. A ring outside the drive cap turns the core and the reels inside through the wall. Hose at the bottom, air vent at the top](section.svg)
 
-## Before you print the big parts
+## Reels
 
-Print [TestTank-ReelGauge.step](print/TestTank-ReelGauge.step) first and measure your own JOBO 1501 reels. The sizes used here are partly from
-a forum post.
+The tank is sized for NordicLab's printable **OpenReel Jobo 35/120**, a free download from the [NordicLab shop](https://ko-fi.com/nordiclab/shop).
+Its files are not copied here. Measured in the STEP files, set for 35 mm film: 25.3 mm hole, 90 mm across, 42.5 mm high.
 
-1. Try the three steps of the gauge (24.3, 24.6 and 24.9 mm) in the hole of a reel. The right one slides in without rattling.
-2. Push all the reels together and measure the length of the stack. The model allows 176 mm for four.
-
-If 24.3 mm is not the best fit, or your stack is not 172 to 176 mm long, change `CORE_D` and `REELS_LEN` at the top of
-[test_tank.py](test_tank.py) and run it again. It also prints the new pipe length.
+- **To print:** four of part A and four of part B, about 240 cm3 (300 g) of PETG in all. NordicLab says they print without supports.
+- **Real JOBO 1501 reels** should fit too, because OpenReel is made to work with JOBO tanks, but that is not checked. Try the
+  [gauge](print/TestTank-ReelGauge.step) (24.5, 24.8 and 25.1 mm steps) in one first: the 24.5 mm step must slide in. Four together may be
+  up to 176 mm long. Otherwise change `CORE_D` and `REELS_LEN` in [test_tank.py](test_tank.py) and run it again.
 
 ## What you need
 
@@ -43,7 +42,7 @@ Print every part as the file lies, without supports. Use at least 5 walls and 40
 2. **Core:** glue 12 magnets into the disc, alternating north and south, and fill the pockets level with epoxy. Bare magnets rust in chemistry.
 3. **Drive cap:** glue the dowel into the hole in the outer face. It must not go through.
 4. **Hose cap:** cut the threads with a 1/8 NPT tap, or ease the fittings in with PTFE tape. Stop when they feel firm.
-5. Slide the reels on the core and push the collar against the last one.
+5. Slide the reels on the core and push the collar firmly against the last one. Its grip is what makes the reels turn with the core.
 6. Lay a gasket in each cap. Join drive cap, core, pipe and hose cap, with one port straight **down** and the other straight up.
 7. Fit the four rods and tighten the nuts evenly, a little at a time, until the gaskets are just squeezed.
 8. Outside, put one shim and then the magnet ring on the dowel, magnets towards the tank, and the lever on the ring.
@@ -71,8 +70,9 @@ Run [check_tank.py](check_tank.py) to repeat these.
 
 - The parts do not overlap, apart from the collar, which is meant to grip.
 - The magnets sit 6 mm apart through the wall, the distance the magnetic drive test is built around.
-- 500 mL lies about 37 mm deep and reaches film down to about 14 mm from the axis. The core itself is 12 mm, so all film should be reached.
-  Reels and film take up room too, which raises the level.
+- 500 mL lies about 37 mm deep. All film is wet from 33 mm, because the hub of the reel keeps film at least 18 mm from the axis. That takes
+  about 430 mL, and less in practice, because the reels take up room and raise the level.
+- Four OpenReels take 170 of the 176 mm, with 0.8 mm of play on the core and 6 mm to the pipe.
 - No straight line passes through a port. Light that bounces around the bends is what test 6 looks for.
 
 ## Limits of this version
