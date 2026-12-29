@@ -6,8 +6,15 @@ A modified version of [PanterLA](https://github.com/sasha-nordiclab/panterla) by
 | Folder | What | State |
 | --- | --- | --- |
 | [magnetic-drive](magnetic-drive/README.md) | Bench test for turning the tank through a solid wall | Ready to print |
-| [rollers](rollers/README.md) | Pool cleaner bearings with thin TPU tires, in place of the solid printed tyres | Ready to try |
-| [control-board](control-board/README.md) | Specification for a board that replaces the ZK-SMC02 | Draft, no schematic yet |
+| [test-tank](test-tank/README.md) | Bench test of a still tank with reels that turn inside | Print the gauge first |
+| [rollers](rollers/README.md) | Pool cleaner bearings with thin TPU tires, in place of the solid printed tyres | On hold |
+| [control-board](control-board/README.md) | Specification for a board that replaces the ZK-SMC02 | On hold; needs a pump, valves and a larger supply |
+
+## Direction since 29 December 2026
+
+The redesign is now heading for an automatic machine: the tank stays still, magnets turn the reels inside it, and a pump and valves move the
+liquids. The [test tank](test-tank/README.md) comes first. **On hold until it works:** the rollers (do not buy the bearings yet), the drive box and
+the control board schematic. The order below is the earlier, hand-poured plan.
 
 ## Order of work
 
